@@ -13,8 +13,12 @@ rp=RobotFileParser(BASE+'/robots.txt')
 rp.read()
 def get(url):
     if not rp.can_fetch(agent,url): raise RuntimeError('robots disallows '+url)
-    time.sleep(1)
-    r=s.get(url,timeout=30);r.raise_for_status();return r
+    time.sleep(30)
+    r=s.get(url,timeout=30)
+    if r.status_code==429:
+        print('Rate limited; Retry-After:',r.headers.get('Retry-After','unspecified'),flush=True)
+        raise SystemExit(75)
+    r.raise_for_status();return r
 def soup(url): return BeautifulSoup(get(url).text,'html.parser')
 def cards(doc,url):
     out={}
@@ -31,16 +35,26 @@ first=soup(LIST)
 m=re.search(r'(\d+)\s*/\s*(\d+)\s*ページ',first.get_text(' ',strip=True))
 if not m: raise RuntimeError('Cannot verify pagination')
 total=int(m[2]);data={}
-for p in range(1,total+1):
+Path('catalog').mkdir(exist_ok=True)
+checkpoint=Path('catalog/rebuilt-listing.json')
+state=json.loads(checkpoint.read_text()) if checkpoint.exists() else {}
+data={c['dexNo']:c for c in state.get('characters',[])}
+start=state.get('next_page',1)
+for p in range(start,total+1):
     u=LIST if p==1 else LIST+f'page/{p}/'
     batch=cards(first if p==1 else soup(u),u)
     if not batch:raise RuntimeError(f'Empty page {p}')
-    data.update(batch);print('page',p,total,len(data),flush=True)
+    data.update(batch)
+    checkpoint.write_text(json.dumps({'pages':total,'next_page':p+1,'characters':list(data.values())},ensure_ascii=False))
+    print('page',p,total,len(data),flush=True)
 Path('catalog').mkdir(exist_ok=True)
-Path('catalog/rebuilt-listing.json').write_text(json.dumps({'pages':total,'characters':list(data.values())},ensure_ascii=False))
+
 # Preserve every listing record until evolution relationships are verified.
 profiles={}
+progress=Path('catalog/rebuilt.json')
+finished={c['dexNo']:c for c in json.loads(progress.read_text()).get('characters',[]) } if progress.exists() else {}
 for c in data.values():
+    if c['dexNo'] in finished and finished[c['dexNo']].get('icon'): continue
     u=urldefrag(c['source_url'])[0]
     if u not in profiles:
         try:
@@ -62,5 +76,6 @@ for c in data.values():
         if not ext:raise ValueError('unsupported image')
         path=Path(f'catalog/icons/{n}.{ext}');path.parent.mkdir(exist_ok=True);path.write_bytes(r.content);c['icon']=str(path)
     except Exception as e: c['image_error']=str(e);print('image error',n,e,flush=True)
-Path('catalog/rebuilt.json').write_text(json.dumps({'pages':total,'characters':list(data.values())},ensure_ascii=False))
-print('records',len(data),'images',sum('icon' in c for c in data.values()))
+    finished[n]=c
+    progress.write_text(json.dumps({'pages':total,'characters':list(finished.values())},ensure_ascii=False))
+print('records',len(data),'images',sum('icon' in c for c in finished.values()))

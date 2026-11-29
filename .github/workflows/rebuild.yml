@@ -1,6 +1,11 @@
 name: Rebuild catalog
 on:
   workflow_dispatch:
+    inputs:
+      listing_only:
+        description: 'Collect listing only (no image downloads)'
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency:
@@ -16,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
-      - run: timeout 300m python -u scripts/rebuild.py
+      - run: timeout 300m python -u scripts/rebuild.py ${{ inputs.listing_only && '--listing-only' || '' }}
         continue-on-error: true
       - run: |
           git config user.name github-actions

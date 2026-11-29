@@ -1,0 +1,25 @@
+name: Rebuild catalog
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalog-rebuild
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python -u scripts/rebuild.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add catalog/rebuilt*.json catalog/icons
+          git diff --cached --quiet || git commit -m "Rebuild catalog from source"
+          git push

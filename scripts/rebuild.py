@@ -1,4 +1,4 @@
-import json,re,time
+import json,re,time,sys
 from pathlib import Path
 from urllib.parse import urljoin,urldefrag
 from urllib.robotparser import RobotFileParser
@@ -54,6 +54,7 @@ for p in range(start,total+1):
 Path('catalog').mkdir(exist_ok=True)
 
 # Preserve every listing record until evolution relationships are verified.
+if '--listing-only' in sys.argv: raise SystemExit(0)
 profiles={}
 progress=Path('catalog/rebuilt.json')
 finished={c['dexNo']:c for c in json.loads(progress.read_text()).get('characters',[]) } if progress.exists() else {}

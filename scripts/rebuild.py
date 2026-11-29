@@ -13,7 +13,7 @@ rp=RobotFileParser(BASE+'/robots.txt')
 rp.read()
 def get(url):
     if not rp.can_fetch(agent,url): raise RuntimeError('robots disallows '+url)
-    time.sleep(30)
+    time.sleep(5)
     r=s.get(url,timeout=30)
     if r.status_code==429:
         print('Rate limited; Retry-After:',r.headers.get('Retry-After','unspecified'),flush=True)
@@ -29,7 +29,11 @@ def cards(doc,url):
         if not m or not f: continue
         n=int(m[1]);name=t[:f.start()].strip()
         if re.match(r'^\S\s+\S',name):name=name.split(' ',1)[1]
-        out[n]={'dexNo':n,'name':name,'element':f[2],'formation':f[1],'source_url':urljoin(url,a['href'])}
+        out[n]={'dexNo':n,'name':name,'element':f[2],'formation':f[1],'source_url':urljoin(url,a['href']),'listing_text':t}
+        im=a.select_one('img')
+        if im:
+            src=im.get('data-src') or im.get('src') or ''
+            if src and not src.startswith('data:'):out[n]['image_source']=urljoin(url,src)
     return out
 first=soup(LIST)
 m=re.search(r'(\d+)\s*/\s*(\d+)\s*ページ',first.get_text(' ',strip=True))
@@ -55,20 +59,7 @@ progress=Path('catalog/rebuilt.json')
 finished={c['dexNo']:c for c in json.loads(progress.read_text()).get('characters',[]) } if progress.exists() else {}
 for c in data.values():
     if c['dexNo'] in finished and finished[c['dexNo']].get('icon'): continue
-    u=urldefrag(c['source_url'])[0]
-    if u not in profiles:
-        try:
-            doc=soup(u);lines=list(doc.stripped_strings)
-            acq=next((lines[i+1] for i,x in enumerate(lines[:-1]) if x=='入手方法'),'')
-            imgs={}
-            for im in doc.select('img'):
-                src=im.get('data-src') or im.get('src') or ''
-                match=re.search(r'/icon/(\d+)\.(?:webp|png|jpg)',src)
-                if match:imgs[int(match[1])]=urljoin(u,src)
-            profiles[u]=(acq,imgs)
-        except Exception as e:print('profile error',u,e,flush=True);profiles[u]=('',{})
-    acq,imgs=profiles[u];c['acquisition']=acq
-    n=c['dexNo'];url=imgs.get(n,BASE+f'/monst/wp-content/uploads/monst-lab/icon/{n}.webp')
+    n=c['dexNo'];url=c.get('image_source') or BASE+f'/monst/wp-content/uploads/monst-lab/icon/{n}.webp'
     try:
         r=get(url)
         if not r.headers.get('Content-Type','').startswith('image/'):raise ValueError('not image')

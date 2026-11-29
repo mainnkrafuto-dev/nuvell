@@ -10,10 +10,15 @@ s=requests.Session()
 agent='nuvell-catalog/1.0'
 s.headers['User-Agent']=agent
 rp=RobotFileParser(BASE+'/robots.txt')
-rp.read()
+robots=s.get(BASE+'/robots.txt',timeout=30)
+if robots.status_code == 404:
+    rp.parse([])
+else:
+    robots.raise_for_status()
+    rp.parse(robots.text.splitlines())
 def get(url):
     if not rp.can_fetch(agent,url): raise RuntimeError('robots disallows '+url)
-    time.sleep(5)
+    time.sleep(10)
     r=s.get(url,timeout=30)
     if r.status_code==429:
         print('Rate limited; Retry-After:',r.headers.get('Retry-After','unspecified'),flush=True)

@@ -491,7 +491,8 @@
       {
         "dexNo": 7481,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7481.webp",
-        "anchor_text": "真獣神化：マサムネ：使命の閃刃"
+        "anchor_text": "真獣神化：マサムネ：使命の閃刃",
+        "icon": "catalog/branches/7481.webp"
       },
       {
         "dexNo": 7480,

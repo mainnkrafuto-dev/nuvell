@@ -475,7 +475,8 @@
       {
         "dexNo": 7607,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7607.webp",
-        "anchor_text": "獣神化前：ゲキリン"
+        "anchor_text": "獣神化前：ゲキリン",
+        "icon": "catalog/branches/7607.webp"
       }
     ]
   }

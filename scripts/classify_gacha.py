@@ -19,6 +19,19 @@ r=s.get(url,timeout=30);r.raise_for_status()
 doc=BeautifulSoup(r.text,'html.parser')
 def norm(x): return re.sub(r'[\s・]','',unicodedata.normalize('NFKC',x)).casefold()
 names=set()
+diagnostic=[]
+for im in doc.select('img[alt]'):
+    for parent in list(im.parents)[:4]:
+        if parent.select_one('input[type=checkbox]'):
+            if im['alt'].strip():
+                heads=[]
+                for ancestor in list(im.parents)[:9]:
+                    h=ancestor.find_previous(['h2','h3','h4','h5'])
+                    heads.append({'tag':ancestor.name,'class':ancestor.get('class',[]),'heading':h.get_text(' ',strip=True) if h else ''})
+                diagnostic.append({'name':im['alt'],'headings':heads})
+            break
+Path('catalog/gacha-structure.json').write_text(json.dumps(diagnostic,ensure_ascii=False))
+
 for im in doc.select('img[alt]'):
     for parent in list(im.parents)[:4]:
         if parent.select_one('input[type=checkbox]'):

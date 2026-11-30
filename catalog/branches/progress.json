@@ -877,7 +877,8 @@
       {
         "dexNo": 5817,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5817.webp",
-        "anchor_text": "獣神化：高鳴る正月へ導く者 モーセ"
+        "anchor_text": "獣神化：高鳴る正月へ導く者 モーセ",
+        "icon": "catalog/branches/5817.webp"
       },
       {
         "dexNo": 4518,

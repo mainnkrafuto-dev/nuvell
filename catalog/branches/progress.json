@@ -343,7 +343,8 @@
       {
         "dexNo": 8196,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8196.webp",
-        "anchor_text": "真獣神化前：エル"
+        "anchor_text": "真獣神化前：エル",
+        "icon": "catalog/branches/8196.webp"
       }
     ]
   }

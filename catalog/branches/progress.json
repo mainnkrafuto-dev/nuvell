@@ -104,7 +104,8 @@
       {
         "dexNo": 9067,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9067.webp",
-        "anchor_text": "獣神化前：ミライ"
+        "anchor_text": "獣神化前：ミライ",
+        "icon": "catalog/branches/9067.webp"
       }
     ]
   }

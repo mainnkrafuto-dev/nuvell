@@ -1,9 +1,15 @@
 {
   "counts": {
-    "unresolved": 2712,
-    "seasonal": 456,
-    "limited": 209,
-    "regular": 562
+    "unresolved:none": 2712,
+    "matched:seasonal": 453,
+    "user_confirmed:seasonal": 1,
+    "matched:limited": 164,
+    "matched:regular": 547,
+    "variant_matched:limited": 43,
+    "user_confirmed:limited": 2,
+    "variant_matched:seasonal": 1,
+    "variant_matched:regular": 15,
+    "matched_alias:seasonal": 1
   },
   "characters": [
     {

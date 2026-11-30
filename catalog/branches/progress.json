@@ -60,7 +60,8 @@
       {
         "dexNo": 9292,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9292.webp",
-        "anchor_text": "獣神化前：アルカ"
+        "anchor_text": "獣神化前：アルカ",
+        "icon": "catalog/branches/9292.webp"
       }
     ]
   }

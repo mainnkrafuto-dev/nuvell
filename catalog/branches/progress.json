@@ -1405,7 +1405,8 @@
       {
         "dexNo": 931,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/931.webp",
-        "anchor_text": "神化：破壊の熾天使 ウリエル"
+        "anchor_text": "神化：破壊の熾天使 ウリエル",
+        "icon": "catalog/branches/931.webp"
       },
       {
         "dexNo": 930,

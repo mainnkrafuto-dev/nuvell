@@ -64,5 +64,25 @@
         "icon": "catalog/branches/9292.webp"
       }
     ]
+  },
+  "9202": {
+    "target": "エボニー＆アイボリー",
+    "existing": 9204,
+    "name": "エボニー＆アイボリー",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/9202/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 9203,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9203.webp",
+        "anchor_text": "真獣神化：エボニー＆アイボリー：ストレンジバディ"
+      },
+      {
+        "dexNo": 9202,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9202.webp",
+        "anchor_text": "真獣神化前：エボニー＆アイボリー"
+      }
+    ]
   }
 }

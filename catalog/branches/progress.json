@@ -1187,7 +1187,8 @@
       {
         "dexNo": 2770,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2770.webp",
-        "anchor_text": "神化：気高き魂の守護者 アルフォンス"
+        "anchor_text": "神化：気高き魂の守護者 アルフォンス",
+        "icon": "catalog/branches/2770.webp"
       },
       {
         "dexNo": 2769,

@@ -1375,7 +1375,8 @@
       {
         "dexNo": 8003,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8003.webp",
-        "anchor_text": "真獣神化：変革する神の光 ウリエル"
+        "anchor_text": "真獣神化：変革する神の光 ウリエル",
+        "icon": "catalog/branches/8003.webp"
       },
       {
         "dexNo": 4893,

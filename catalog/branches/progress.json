@@ -1007,7 +1007,8 @@
       {
         "dexNo": 3661,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3661.webp",
-        "anchor_text": "神化：歌を紡ぎし者 小野小町"
+        "anchor_text": "神化：歌を紡ぎし者 小野小町",
+        "icon": "catalog/branches/3661.webp"
       },
       {
         "dexNo": 3660,

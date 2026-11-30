@@ -523,5 +523,25 @@
         "icon": "catalog/branches/7441.webp"
       }
     ]
+  },
+  "7366": {
+    "target": "マギア",
+    "existing": 7368,
+    "name": "マギア",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/7366/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7367,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7367.webp",
+        "anchor_text": "真獣神化：マギア：純白の魔法少女"
+      },
+      {
+        "dexNo": 7366,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7366.webp",
+        "anchor_text": "真獣神化前：マギア"
+      }
+    ]
   }
 }

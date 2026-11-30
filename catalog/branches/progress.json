@@ -1359,7 +1359,8 @@
       {
         "dexNo": 1288,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1288.webp",
-        "anchor_text": "進化前：シンジ&初号機"
+        "anchor_text": "進化前：シンジ&初号機",
+        "icon": "catalog/branches/1288.webp"
       }
     ]
   }

@@ -673,7 +673,8 @@
       {
         "dexNo": 6700,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6700.webp",
-        "anchor_text": "獣神化前：ファウスト"
+        "anchor_text": "獣神化前：ファウスト",
+        "icon": "catalog/branches/6700.webp"
       }
     ]
   }

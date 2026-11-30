@@ -1,0 +1,22 @@
+{
+  "9531": {
+    "target": "カグヤ",
+    "existing": 9533,
+    "name": "カグヤ",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/9531/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 9532,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9532.webp",
+        "anchor_text": "真獣神化：想い実る「恋の少女」カグヤ"
+      },
+      {
+        "dexNo": 9531,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9531.webp",
+        "anchor_text": "真獣神化前：カグヤ"
+      }
+    ]
+  }
+}

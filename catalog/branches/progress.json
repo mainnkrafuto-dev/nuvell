@@ -695,7 +695,8 @@
       {
         "dexNo": 6566,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6566.webp",
-        "anchor_text": "獣神化前：鹿目まどか"
+        "anchor_text": "獣神化前：鹿目まどか",
+        "icon": "catalog/branches/6566.webp"
       }
     ]
   }

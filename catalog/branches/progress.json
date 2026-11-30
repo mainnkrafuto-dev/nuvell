@@ -409,7 +409,8 @@
       {
         "dexNo": 7991,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7991.webp",
-        "anchor_text": "真獣神化前：久遠"
+        "anchor_text": "真獣神化前：久遠",
+        "icon": "catalog/branches/7991.webp"
       }
     ]
   }

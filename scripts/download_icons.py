@@ -1,4 +1,4 @@
-import json,time,io
+import json,time,io,subprocess
 from pathlib import Path
 from urllib.robotparser import RobotFileParser
 import requests
@@ -20,7 +20,7 @@ report_path=Path('catalog/icon-test.json')
 report=json.loads(report_path.read_text())['characters'] if report_path.exists() else []
 done={c['dexNo'] for c in report if Path(c['icon']).is_file()}
 items=[c for c in items if c['dexNo'] not in done][:400]
-for c in items:
+for i,c in enumerate(items,1):
     u=c['image_source']
     if not rp.can_fetch(s.headers['User-Agent'],u): raise RuntimeError('robots disallows image')
     time.sleep(5)
@@ -34,3 +34,5 @@ for c in items:
     else: im.save(path,'WEBP',lossless=True)
     report.append({'dexNo':c['dexNo'],'icon':str(path),'width':im.width,'height':im.height})
     Path('catalog/icon-test.json').write_text(json.dumps({'characters':report},ensure_ascii=False))
+    if i % 100 == 0:
+        subprocess.run(['bash','scripts/publish_icons.sh'],check=True)

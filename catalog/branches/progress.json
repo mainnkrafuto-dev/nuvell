@@ -541,7 +541,8 @@
       {
         "dexNo": 7366,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7366.webp",
-        "anchor_text": "真獣神化前：マギア"
+        "anchor_text": "真獣神化前：マギア",
+        "icon": "catalog/branches/7366.webp"
       }
     ]
   }

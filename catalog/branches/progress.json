@@ -1169,5 +1169,35 @@
         "icon": "catalog/branches/3086.webp"
       }
     ]
+  },
+  "2768": {
+    "target": "エドワード・エルリック",
+    "existing": 6812,
+    "name": "エルリック兄弟",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/2768/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 6811,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6811.webp",
+        "anchor_text": "獣神化：鋼の心を持つ錬金術師 エドワード"
+      },
+      {
+        "dexNo": 2770,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2770.webp",
+        "anchor_text": "神化：気高き魂の守護者 アルフォンス"
+      },
+      {
+        "dexNo": 2769,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2769.webp",
+        "anchor_text": "進化：鋼の錬金術師 エドワード"
+      },
+      {
+        "dexNo": 2768,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2768.webp",
+        "anchor_text": "進化前：エルリック兄弟"
+      }
+    ]
   }
 }

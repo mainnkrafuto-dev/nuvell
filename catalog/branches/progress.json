@@ -387,7 +387,8 @@
       {
         "dexNo": 8046,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8046.webp",
-        "anchor_text": "獣神化前：三途"
+        "anchor_text": "獣神化前：三途",
+        "icon": "catalog/branches/8046.webp"
       }
     ]
   }

@@ -985,7 +985,8 @@
       {
         "dexNo": 3814,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3814.webp",
-        "anchor_text": "進化：情愛の新春天使 マナ"
+        "anchor_text": "進化：情愛の新春天使 マナ",
+        "icon": "catalog/branches/3814.webp"
       }
     ]
   }

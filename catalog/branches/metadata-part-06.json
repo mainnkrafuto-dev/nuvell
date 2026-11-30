@@ -1,0 +1,178 @@
+[
+  {
+    "dexNo": 8681,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8681.webp",
+    "anchor_text": "獣神化：争いを生む「不和の女神」エリス",
+    "icon": "catalog/branches/8681.webp",
+    "name": "エリス",
+    "groupName": "エリス",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8680/#f8681",
+    "existingDexNo": 8682,
+    "element": "火",
+    "race": "神",
+    "shot": "貫通",
+    "battleType": "砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "mine",
+      "block",
+      "magic-circle"
+    ]
+  },
+  {
+    "dexNo": 8884,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8884.webp",
+    "anchor_text": "獣神化：ジュゲム：不滅の男",
+    "icon": "catalog/branches/8884.webp",
+    "name": "ジュゲム",
+    "groupName": "ジュゲム",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8883/#f8884",
+    "existingDexNo": 8885,
+    "element": "光",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "mine",
+      "block",
+      "slow-floor"
+    ]
+  },
+  {
+    "dexNo": 8928,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8928.webp",
+    "anchor_text": "真獣神化：リンネ：六道武装之神巫",
+    "icon": "catalog/branches/8928.webp",
+    "name": "リンネ",
+    "groupName": "リンネ",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8927/#f8928",
+    "existingDexNo": 8929,
+    "element": "闇",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "超パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "wind",
+      "block",
+      "slow-floor"
+    ]
+  },
+  {
+    "dexNo": 9068,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9068.webp",
+    "anchor_text": "獣神化：ミライ：セキュリティAI",
+    "icon": "catalog/branches/9068.webp",
+    "name": "ミライ",
+    "groupName": "ミライ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/9067/#f9068",
+    "existingDexNo": 9069,
+    "element": "木",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "block",
+      "transfer-wall",
+      "slow-floor"
+    ]
+  },
+  {
+    "dexNo": 9203,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9203.webp",
+    "anchor_text": "真獣神化：エボニー＆アイボリー：ストレンジバディ",
+    "icon": "catalog/branches/9203.webp",
+    "name": "エボニー＆アイボリー",
+    "groupName": "エボニー＆アイボリー",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/9202/#f9203",
+    "existingDexNo": 9204,
+    "element": "水",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "超砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "mine",
+      "slow-wall",
+      "transfer-wall",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 9293,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9293.webp",
+    "anchor_text": "獣神化：審判を下す「箱庭の魔女」アルカ",
+    "icon": "catalog/branches/9293.webp",
+    "name": "アルカ",
+    "groupName": "アルカ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/9292/#f9293",
+    "existingDexNo": 9294,
+    "element": "闇",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "warp",
+      "wind",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 9432,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9432.webp",
+    "anchor_text": "獣神化：サクリファイス：復讐代行",
+    "icon": "catalog/branches/9432.webp",
+    "name": "サクリファイス",
+    "groupName": "サクリファイス",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/9431/#f9432",
+    "existingDexNo": 9433,
+    "element": "水",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "block",
+      "slow-wall",
+      "transfer-wall"
+    ]
+  },
+  {
+    "dexNo": 9532,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9532.webp",
+    "anchor_text": "真獣神化：想い実る「恋の少女」カグヤ",
+    "icon": "catalog/branches/9532.webp",
+    "name": "カグヤ",
+    "groupName": "カグヤ",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/9531/#f9532",
+    "existingDexNo": 9533,
+    "element": "光",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "超砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "mine",
+      "transfer-wall",
+      "slow-floor"
+    ]
+  }
+]

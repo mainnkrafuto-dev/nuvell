@@ -611,5 +611,25 @@
         "icon": "catalog/branches/7049.webp"
       }
     ]
+  },
+  "6870": {
+    "target": "メモリー",
+    "existing": 6872,
+    "name": "メモリー",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/6870/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 6871,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6871.webp",
+        "anchor_text": "獣神化：愛しき記憶の「返還者」 メモリー"
+      },
+      {
+        "dexNo": 6870,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6870.webp",
+        "anchor_text": "獣神化前：メモリー"
+      }
+    ]
   }
 }

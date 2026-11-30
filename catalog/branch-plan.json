@@ -92,6 +92,36 @@
       "shot": "貫通",
       "battleType": "超スピード",
       "race": "魔族"
+    },
+    {
+      "name": "ファウスト",
+      "dexNo": 6701,
+      "element": "火",
+      "shot": "貫通",
+      "battleType": "パワー",
+      "race": "聖騎士",
+      "gimmicks": [
+        "ワープ",
+        "減速壁"
+      ]
+    },
+    {
+      "name": "ガブリエル",
+      "dexNo": 7309,
+      "element": "木",
+      "shot": "反射",
+      "battleType": "超砲撃",
+      "race": "妖精",
+      "gimmicks": [
+        "地雷",
+        "魔法陣",
+        "ダメージウォール",
+        "ワープ"
+      ]
+    },
+    {
+      "name": "サクリファイス",
+      "dexNo": 9432
     }
   ],
   "notes": [
@@ -99,6 +129,26 @@
     "Exclude unrelated same-name characters; keep illustration variants separate and verify actual available branches",
     "鹿目まどかα is separate",
     "Detail requests hit HTTP 429; resume slowly",
-    "Do not modify live catalog until verified"
+    "Do not modify live catalog until verified",
+    "All missing final branch icons must be downloaded separately; previous chat candidates remain unverified until source checked."
+  ],
+  "verified": [
+    {
+      "name": "カグヤ",
+      "dexNo": 9532,
+      "element": "光",
+      "formation": "真獣神化",
+      "shot": "貫通",
+      "battleType": "超砲撃",
+      "race": "亜人",
+      "gimmicks": [
+        "重力バリア",
+        "地雷",
+        "転送壁",
+        "減速床"
+      ],
+      "source_url": "https://game.technophere.com/monst/char/9531/#f9532",
+      "imageStatus": "pending"
+    }
   ]
 }

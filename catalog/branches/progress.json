@@ -855,7 +855,8 @@
       {
         "dexNo": 4650,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4650.webp",
-        "anchor_text": "進化：天魔調伏の魔法童女 風神雷神"
+        "anchor_text": "進化：天魔調伏の魔法童女 風神雷神",
+        "icon": "catalog/branches/4650.webp"
       },
       {
         "dexNo": 4649,

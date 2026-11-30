@@ -1255,7 +1255,8 @@
       {
         "dexNo": 1744,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1744.webp",
-        "anchor_text": "神化：楽園の守護者 ガブリエル"
+        "anchor_text": "神化：楽園の守護者 ガブリエル",
+        "icon": "catalog/branches/1744.webp"
       },
       {
         "dexNo": 1743,

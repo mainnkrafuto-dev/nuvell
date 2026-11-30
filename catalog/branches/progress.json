@@ -967,7 +967,8 @@
       {
         "dexNo": 5059,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5059.webp",
-        "anchor_text": "獣神化：新春をもたらす情愛の天使 マナ"
+        "anchor_text": "獣神化：新春をもたらす情愛の天使 マナ",
+        "icon": "catalog/branches/5059.webp"
       },
       {
         "dexNo": 5060,

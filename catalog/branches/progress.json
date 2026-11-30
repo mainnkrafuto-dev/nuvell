@@ -923,7 +923,8 @@
       {
         "dexNo": 4239,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4239.webp",
-        "anchor_text": "進化前：ツタンカーメン"
+        "anchor_text": "進化前：ツタンカーメン",
+        "icon": "catalog/branches/4239.webp"
       }
     ]
   }

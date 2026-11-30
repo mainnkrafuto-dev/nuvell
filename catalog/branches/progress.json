@@ -739,7 +739,8 @@
       {
         "dexNo": 6455,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6455.webp",
-        "anchor_text": "獣神化前：ちはや"
+        "anchor_text": "獣神化前：ちはや",
+        "icon": "catalog/branches/6455.webp"
       }
     ]
   }

@@ -316,5 +316,14 @@
         "icon": "catalog/branches/8333.webp"
       }
     ]
+  },
+  "8200": {
+    "target": "アビス",
+    "existing": 8200,
+    "name": "アビス(新春)",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/8200/",
+    "status": "pending_review",
+    "candidates": []
   }
 }

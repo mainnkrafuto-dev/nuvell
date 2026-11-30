@@ -453,7 +453,8 @@
       {
         "dexNo": 7770,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7770.webp",
-        "anchor_text": "真獣神化前：ナイトメア"
+        "anchor_text": "真獣神化前：ナイトメア",
+        "icon": "catalog/branches/7770.webp"
       }
     ]
   }

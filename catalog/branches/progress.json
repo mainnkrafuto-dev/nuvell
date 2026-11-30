@@ -809,5 +809,25 @@
         "icon": "catalog/branches/5959.webp"
       }
     ]
+  },
+  "5806": {
+    "target": "カノン",
+    "existing": 5808,
+    "name": "カノン",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/5806/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 5807,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5807.webp",
+        "anchor_text": "獣神化：「覚醒天使」 カノン"
+      },
+      {
+        "dexNo": 5806,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5806.webp",
+        "anchor_text": "獣神化前：カノン"
+      }
+    ]
   }
 }

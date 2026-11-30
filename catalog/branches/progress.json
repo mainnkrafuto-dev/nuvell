@@ -228,5 +228,25 @@
         "icon": "catalog/branches/8680.webp"
       }
     ]
+  },
+  "8657": {
+    "target": "ニケ",
+    "existing": 8659,
+    "name": "ニケ",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/8657/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 8658,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8658.webp",
+        "anchor_text": "真獣神化：ニケ：ビクトリアス・フォーム"
+      },
+      {
+        "dexNo": 8657,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8657.webp",
+        "anchor_text": "真獣神化前：ニケ"
+      }
+    ]
   }
 }

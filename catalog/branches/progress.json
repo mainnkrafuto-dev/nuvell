@@ -699,5 +699,25 @@
         "icon": "catalog/branches/6566.webp"
       }
     ]
+  },
+  "6553": {
+    "target": "アルスラーン",
+    "existing": 6555,
+    "name": "アルスラーン",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/6553/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 6554,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6554.webp",
+        "anchor_text": "獣神化：赤き雷光の「獅子皇」 アルスラーン"
+      },
+      {
+        "dexNo": 6553,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6553.webp",
+        "anchor_text": "獣神化前：アルスラーン"
+      }
+    ]
   }
 }

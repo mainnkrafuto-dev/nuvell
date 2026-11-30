@@ -1,0 +1,7070 @@
+{
+  "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/56720",
+  "checker_names": 1103,
+  "matched": 1177,
+  "unresolved": 2761,
+  "characters": [
+    {
+      "dexNo": 9583,
+      "name": "ルルネーヴェα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9581,
+      "name": "リリネーヴェα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9579,
+      "name": "エリスα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9559,
+      "name": "ルーデウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9555,
+      "name": "ロキシー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9553,
+      "name": "エリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9549,
+      "name": "マクスウェル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9539,
+      "name": "ヴァスコダガマ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9537,
+      "name": "伊能忠敬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9535,
+      "name": "鄭和",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9533,
+      "name": "カグヤ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9515,
+      "name": "ジン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9514,
+      "name": "ユル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9512,
+      "name": "アサ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9506,
+      "name": "ガブちゃん",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9482,
+      "name": "レグルス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9478,
+      "name": "シリウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9469,
+      "name": "スバル＆エミリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9467,
+      "name": "ラインハルト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9465,
+      "name": "ラム＆レム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9456,
+      "name": "アンダーワールドトラベラーズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9446,
+      "name": "マザーグース",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9444,
+      "name": "紅楼夢",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9442,
+      "name": "平家物語",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9433,
+      "name": "サクリファイス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9418,
+      "name": "音ノ木坂3年",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9411,
+      "name": "音ノ木坂1年",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9408,
+      "name": "音ノ木坂2年",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9386,
+      "name": "凪誠士郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9382,
+      "name": "潔世一",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9380,
+      "name": "糸師凛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9375,
+      "name": "ツクモ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9373,
+      "name": "カーミラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9361,
+      "name": "ユグドラシルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9359,
+      "name": "風火輪α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9357,
+      "name": "アンドロイドダイナーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9323,
+      "name": "禪院真希",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9319,
+      "name": "脹相",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9317,
+      "name": "乙骨憂太",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9299,
+      "name": "カレズマ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9294,
+      "name": "アルカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9273,
+      "name": "グロース",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9271,
+      "name": "ルルイエテキスト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9269,
+      "name": "トゥールスチャ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9252,
+      "name": "シカマル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9248,
+      "name": "カカシ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9244,
+      "name": "自来也",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9240,
+      "name": "ナルト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9238,
+      "name": "ヤマト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9236,
+      "name": "サスケ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9234,
+      "name": "サクラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9216,
+      "name": "スカアハα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9214,
+      "name": "モンタナα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9212,
+      "name": "えびすα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9204,
+      "name": "エボニー＆アイボリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9179,
+      "name": "南雲",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9175,
+      "name": "神々廻",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9173,
+      "name": "大佛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9156,
+      "name": "琴吹紬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9154,
+      "name": "田井中律",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9152,
+      "name": "琴吹紬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9150,
+      "name": "秋山澪",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9148,
+      "name": "平沢唯",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9130,
+      "name": "ナイトホークα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9128,
+      "name": "パンドラα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9126,
+      "name": "立花道雪α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9116,
+      "name": "チェンソーマン＆ビーム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9114,
+      "name": "マキマ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9112,
+      "name": "レゼ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9095,
+      "name": "アイリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9080,
+      "name": "ダクネス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9076,
+      "name": "アクア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9074,
+      "name": "めぐみん",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9069,
+      "name": "ミライ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9055,
+      "name": "佐久間象山",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9053,
+      "name": "岡田以蔵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9051,
+      "name": "久坂玄瑞",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9041,
+      "name": "東方萌萌美人",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9031,
+      "name": "有馬かな",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9030,
+      "name": "黒川あかね",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9028,
+      "name": "アクア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9026,
+      "name": "ルビー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9024,
+      "name": "有馬かな",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9022,
+      "name": "MEMちょ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9019,
+      "name": "MEMちょ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9017,
+      "name": "黒川あかね",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9013,
+      "name": "アイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8991,
+      "name": "カナウ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8989,
+      "name": "トウコ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8987,
+      "name": "ティノ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8967,
+      "name": "フリーレン＆ヒンメル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8961,
+      "name": "フェルン＆シュタルク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8959,
+      "name": "フリーレン＆フェルン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8943,
+      "name": "ブラフマーストラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8941,
+      "name": "風火輪",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8939,
+      "name": "アスカロン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8929,
+      "name": "リンネ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8917,
+      "name": "カルマロックスター",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8897,
+      "name": "シェリル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8895,
+      "name": "ランカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8891,
+      "name": "ワルキューレ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8885,
+      "name": "ジュゲム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8869,
+      "name": "ジャヒーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8867,
+      "name": "パスカルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8865,
+      "name": "ジャックザリッパーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8847,
+      "name": "クロノス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8842,
+      "name": "十代",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8840,
+      "name": "遊戯＆闇遊戯",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8838,
+      "name": "遊星",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8828,
+      "name": "アガスティア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8816,
+      "name": "アグリッピナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8814,
+      "name": "スカアハ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8812,
+      "name": "ムーラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8808,
+      "name": "宇髄天元",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8803,
+      "name": "伊黒小芭内",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8801,
+      "name": "栗花落カナヲ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8799,
+      "name": "不死川実弥",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8797,
+      "name": "炭治郎＆義勇",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8795,
+      "name": "我妻善逸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8773,
+      "name": "ガーベラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8771,
+      "name": "スカドクサス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8769,
+      "name": "ストレリチア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8747,
+      "name": "ジジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8743,
+      "name": "モモ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8739,
+      "name": "オカルン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8721,
+      "name": "アンドロイドダイナー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8694,
+      "name": "戦場ヶ原ひたぎ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8692,
+      "name": "忍野忍",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8688,
+      "name": "羽川翼",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8682,
+      "name": "エリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8669,
+      "name": "リリネーヴェ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8667,
+      "name": "バービッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8665,
+      "name": "ルルネーヴェ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8659,
+      "name": "ニケ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8638,
+      "name": "ジョーカー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8636,
+      "name": "クイーン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8630,
+      "name": "パンサー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8614,
+      "name": "ラクリィα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8612,
+      "name": "マムルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8610,
+      "name": "Two for all α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8604,
+      "name": "シュウジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8593,
+      "name": "ニャアン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8587,
+      "name": "マチュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8585,
+      "name": "シュウジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8565,
+      "name": "ヤバい女子高生たち",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8552,
+      "name": "いろは",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8537,
+      "name": "ナイトホーク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8535,
+      "name": "チハ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8533,
+      "name": "アイオワ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8531,
+      "name": "メビウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8515,
+      "name": "壬氏",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8513,
+      "name": "猫猫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8494,
+      "name": "チヨα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8492,
+      "name": "物干し竿α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8490,
+      "name": "三途α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8482,
+      "name": "伊地知虹夏",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8480,
+      "name": "山田リョウ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8478,
+      "name": "喜多郁代",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8472,
+      "name": "エトワール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8463,
+      "name": "アルファルド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8461,
+      "name": "フォーマルハウト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8459,
+      "name": "カストル＆ポルックス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8434,
+      "name": "コナン＆キッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8430,
+      "name": "平次＆和葉",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8426,
+      "name": "新一＆蘭",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8407,
+      "name": "リリエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8398,
+      "name": "ミリエラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8396,
+      "name": "リリエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8392,
+      "name": "ノキエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8377,
+      "name": "ラファエルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8375,
+      "name": "フーコーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8373,
+      "name": "源為朝α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8352,
+      "name": "アーニャ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8349,
+      "name": "ルルーシュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8343,
+      "name": "枢木スザク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8341,
+      "name": "紅月カレン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8335,
+      "name": "ルネサンス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8323,
+      "name": "立花道雪",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8321,
+      "name": "大友宗麟",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8319,
+      "name": "島津豊久",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8306,
+      "name": "ヒナタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8297,
+      "name": "ルミナス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8296,
+      "name": "ディアブロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8294,
+      "name": "ミリム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8292,
+      "name": "ヴェルドラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8266,
+      "name": "レントゲン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8264,
+      "name": "セルシウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8262,
+      "name": "ラムゼー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8257,
+      "name": "盤古",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8231,
+      "name": "ジョルノ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8225,
+      "name": "ブチャラティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8223,
+      "name": "ミスタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8210,
+      "name": "アンキレー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8208,
+      "name": "アダマスハルパー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8206,
+      "name": "物干し竿",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8198,
+      "name": "エル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8184,
+      "name": "マジカルメルルンず",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8165,
+      "name": "白井黒子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8163,
+      "name": "食蜂操祈",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8157,
+      "name": "御坂美琴",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8153,
+      "name": "ヴァニタス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8139,
+      "name": "塚原卜伝α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8137,
+      "name": "オデュッセイアα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8135,
+      "name": "ナイトメアα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8122,
+      "name": "アイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8113,
+      "name": "夜桜凶一郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8107,
+      "name": "夜桜二刃",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8105,
+      "name": "太陽＆六美",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8101,
+      "name": "ディアボロス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8088,
+      "name": "ルピナス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8086,
+      "name": "マリーゴールド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8084,
+      "name": "サワロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8077,
+      "name": "中野五月",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8075,
+      "name": "中野四葉",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8073,
+      "name": "中野三玖",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8071,
+      "name": "中野二乃",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8069,
+      "name": "中野一花",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8055,
+      "name": "アイーダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8053,
+      "name": "トゥーランドット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8051,
+      "name": "ドンジョヴァンニ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8048,
+      "name": "三途",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8027,
+      "name": "シーブック",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8023,
+      "name": "スレッタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8019,
+      "name": "ドモン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7993,
+      "name": "久遠",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7973,
+      "name": "ペンシルゴン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7971,
+      "name": "オイカッツォ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7967,
+      "name": "サンラク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7949,
+      "name": "犬飼現八",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7947,
+      "name": "犬村大角",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7945,
+      "name": "雛衣",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7941,
+      "name": "ルミナス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7925,
+      "name": "佐倉杏子α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7923,
+      "name": "暁美ほむらα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7921,
+      "name": "鹿目まどかα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7907,
+      "name": "島左近α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7905,
+      "name": "モールスα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7903,
+      "name": "ゲキリンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7884,
+      "name": "ルビー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7882,
+      "name": "黒川あかね",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7881,
+      "name": "アクア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7879,
+      "name": "MEMちょ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7877,
+      "name": "有馬かな",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7875,
+      "name": "アイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9009,
+      "name": "アクア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7872,
+      "name": "MEMちょ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9008,
+      "name": "有馬かな",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7868,
+      "name": "黒川あかね",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9007,
+      "name": "ルビー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7855,
+      "name": "さよならグラビティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7843,
+      "name": "モンテクリスト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7828,
+      "name": "むーすたん",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7826,
+      "name": "ラクリィ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7824,
+      "name": "マムル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7802,
+      "name": "保科宗四郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7800,
+      "name": "四ノ宮キコル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7794,
+      "name": "日比野カフカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7780,
+      "name": "モンゴルフィエ姉妹α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7778,
+      "name": "モスコミュールα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7776,
+      "name": "ダルタニャンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7772,
+      "name": "ナイトメア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7736,
+      "name": "星霜",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7727,
+      "name": "サルワ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7725,
+      "name": "タローマティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7723,
+      "name": "ジャヒー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7702,
+      "name": "金木研",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7696,
+      "name": "鈴屋什造",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7694,
+      "name": "霧嶋董香",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7676,
+      "name": "アルビレオα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7674,
+      "name": "テセウスα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7672,
+      "name": "メモリーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8957,
+      "name": "フリーレン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8956,
+      "name": "フェルン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8955,
+      "name": "シュタルク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7648,
+      "name": "源為朝",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7646,
+      "name": "富田勢源",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7644,
+      "name": "塚原卜伝",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7636,
+      "name": "アイリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7634,
+      "name": "ジョーカー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7622,
+      "name": "森羅日下部",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7620,
+      "name": "アーサー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7614,
+      "name": "新門紅丸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7609,
+      "name": "ゲキリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7596,
+      "name": "羅生門",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7594,
+      "name": "金枝篇",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7592,
+      "name": "オデュッセイア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7573,
+      "name": "シン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7571,
+      "name": "キラ＆ラクス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7569,
+      "name": "アスラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7560,
+      "name": "月下老人",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7554,
+      "name": "タルタロス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7545,
+      "name": "ジョワユーズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7543,
+      "name": "冷艶鋸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7541,
+      "name": "薄墨",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7522,
+      "name": "脹相",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9313,
+      "name": "伏黒恵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9312,
+      "name": "冥冥",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9311,
+      "name": "釘崎野薔薇",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7493,
+      "name": "ビーマ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7491,
+      "name": "ラーマ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7489,
+      "name": "シーター",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7482,
+      "name": "マサムネ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7463,
+      "name": "水戸光圀",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7451,
+      "name": "ヨルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7449,
+      "name": "ロイドα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7447,
+      "name": "アーニャα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7443,
+      "name": "ギルティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7427,
+      "name": "緒方洪庵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7425,
+      "name": "大久保利通",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7423,
+      "name": "篤姫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7409,
+      "name": "オリヴィエ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7405,
+      "name": "アイリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7402,
+      "name": "シャドウ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7400,
+      "name": "アルファ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7396,
+      "name": "ベータ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7390,
+      "name": "クリムト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7376,
+      "name": "クロッカス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7374,
+      "name": "スノードロップ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7372,
+      "name": "ヒヤシンス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7368,
+      "name": "マギア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8221,
+      "name": "ポルナレフ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8220,
+      "name": "花京院典明",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8219,
+      "name": "空条承太郎SC",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7291,
+      "name": "龍宮寺堅",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7289,
+      "name": "三ツ谷隆",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7283,
+      "name": "佐野万次郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7273,
+      "name": "新島八重",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7260,
+      "name": "モールス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7258,
+      "name": "フーコー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7256,
+      "name": "モンゴルフィエ姉妹",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7235,
+      "name": "王騎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7233,
+      "name": "羌瘣",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7229,
+      "name": "信",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7205,
+      "name": "アスナα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7203,
+      "name": "アリスα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7201,
+      "name": "シノンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7195,
+      "name": "サトリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7182,
+      "name": "モスコミュール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7180,
+      "name": "シードル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7178,
+      "name": "泡盛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8793,
+      "name": "炭治郎＆禰豆子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8792,
+      "name": "甘露寺蜜璃",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8791,
+      "name": "時透無一郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7128,
+      "name": "キルユアアイドル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7108,
+      "name": "プロキオン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7106,
+      "name": "アルビレオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7104,
+      "name": "アルデバラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7099,
+      "name": "牡丹",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7098,
+      "name": "亜左弔兵衛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7096,
+      "name": "佐切",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7094,
+      "name": "画眉丸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7078,
+      "name": "アカマナフ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7076,
+      "name": "アンラマンユ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7074,
+      "name": "タルウィ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7069,
+      "name": "ミューズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7057,
+      "name": "ローレライα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7055,
+      "name": "アルセーヌα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7053,
+      "name": "小桐さくのα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7051,
+      "name": "キリンジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7040,
+      "name": "シャルルマーニュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7000,
+      "name": "ローラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6998,
+      "name": "アストルフォ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6996,
+      "name": "ブラダマンテ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6985,
+      "name": "オニャンコポン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6968,
+      "name": "ハンジ＆リヴァイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6964,
+      "name": "ジャン＆コニー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6962,
+      "name": "ミカサ＆アルミン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6941,
+      "name": "ブーゲンビリアα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6939,
+      "name": "アルスラーンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6937,
+      "name": "ウボサスラα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6932,
+      "name": "白銀御行",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6930,
+      "name": "早坂愛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6928,
+      "name": "四宮かぐや",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6918,
+      "name": "島左近",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6916,
+      "name": "ねね",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6914,
+      "name": "福島正則",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6907,
+      "name": "ヴェルドラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6897,
+      "name": "ミリム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8286,
+      "name": "シオン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8285,
+      "name": "リムル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8284,
+      "name": "ベニマル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6872,
+      "name": "メモリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6858,
+      "name": "解体新書",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6856,
+      "name": "スノッリのエッダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6854,
+      "name": "白蛇伝",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6836,
+      "name": "メイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6821,
+      "name": "リザ＆ロイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6817,
+      "name": "オリヴィエ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6815,
+      "name": "ホーエンハイム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9042,
+      "name": "鍾馗",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6798,
+      "name": "サトゥルヌス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6796,
+      "name": "ディアナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6794,
+      "name": "ネプトゥーヌス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6785,
+      "name": "アスラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6784,
+      "name": "スレッタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8017,
+      "name": "アムロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8016,
+      "name": "キラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8015,
+      "name": "バナージ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6751,
+      "name": "ハーメルンパイプ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6749,
+      "name": "ガラティーン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6747,
+      "name": "浄玻璃鏡",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6738,
+      "name": "ヤクモ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6712,
+      "name": "エミリアα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6710,
+      "name": "レムα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6708,
+      "name": "ラムα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6702,
+      "name": "ファウスト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6688,
+      "name": "テセウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6686,
+      "name": "坂上田村麻呂",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6684,
+      "name": "ゲオルギオス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6681,
+      "name": "バビロン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6666,
+      "name": "テュール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6664,
+      "name": "ミーミル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6662,
+      "name": "ヨルズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6643,
+      "name": "マキマ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9110,
+      "name": "チェンソーマン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9109,
+      "name": "早川アキ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9108,
+      "name": "パワー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6626,
+      "name": "シュレディンガー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6611,
+      "name": "電堂りるる",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6609,
+      "name": "小桐さくの",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6607,
+      "name": "須ノ花蓮治郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6601,
+      "name": "ナイトメア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6570,
+      "name": "暁美ほむら",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6568,
+      "name": "鹿目まどか",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6561,
+      "name": "佐倉杏子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6555,
+      "name": "アルスラーン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6539,
+      "name": "スピリタス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6537,
+      "name": "プルケ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6535,
+      "name": "ピニャコラーダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6507,
+      "name": "ワイルドタイガー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6505,
+      "name": "ブルーローズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6503,
+      "name": "ファイヤーエンブレム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6482,
+      "name": "サンジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6480,
+      "name": "サボ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6474,
+      "name": "ゾロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6472,
+      "name": "ヤマト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6468,
+      "name": "エース",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6466,
+      "name": "ルフィ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6457,
+      "name": "ちはや",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6444,
+      "name": "東海道中膝栗毛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6442,
+      "name": "マビノギオン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6440,
+      "name": "死者の書",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7332,
+      "name": "ウェザーリポート",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7331,
+      "name": "空条承太郎SO",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7330,
+      "name": "空条徐倫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6390,
+      "name": "えび天娘",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6369,
+      "name": "シュブニグラス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9575,
+      "name": "ウボサスラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6365,
+      "name": "イドーラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6363,
+      "name": "アビス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6344,
+      "name": "オフィーリアα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6342,
+      "name": "フランクリンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6340,
+      "name": "オニャンコポンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6309,
+      "name": "ジャックザリッパー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6296,
+      "name": "ブーゲンビリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6294,
+      "name": "プロテア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6292,
+      "name": "デイゴ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6286,
+      "name": "アーニャ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6284,
+      "name": "ロイド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6282,
+      "name": "ヨル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6276,
+      "name": "聖徳太子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6264,
+      "name": "小野妹子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6262,
+      "name": "中臣鎌足",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9169,
+      "name": "額田王",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6255,
+      "name": "ジン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6241,
+      "name": "ウォッカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8424,
+      "name": "赤井秀一",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8423,
+      "name": "安室透",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8422,
+      "name": "コナン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6210,
+      "name": "エルマルーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6208,
+      "name": "アナスタシアα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6206,
+      "name": "李信α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6201,
+      "name": "ルナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6186,
+      "name": "浅井長政",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6184,
+      "name": "お市",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9525,
+      "name": "ルイスフロイス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6157,
+      "name": "栗花落カナヲ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7145,
+      "name": "宇髄天元",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7144,
+      "name": "禰豆子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7143,
+      "name": "煉獄杏寿郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9307,
+      "name": "ポラリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6125,
+      "name": "ヘパイストス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9123,
+      "name": "イリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6121,
+      "name": "アポロン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6109,
+      "name": "ピリカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6085,
+      "name": "忍田真史",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6083,
+      "name": "烏丸京介",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6081,
+      "name": "木崎レイジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7738,
+      "name": "劉邦",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8503,
+      "name": "包青天",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8984,
+      "name": "ニーチェ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6052,
+      "name": "キェルケゴール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9346,
+      "name": "プラトン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6036,
+      "name": "乙骨憂太",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6024,
+      "name": "ヴォーパルソードα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6022,
+      "name": "ラプラスα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6020,
+      "name": "ベネットα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6004,
+      "name": "カドゥケウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9295,
+      "name": "クラウソラス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9045,
+      "name": "大千鳥",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8570,
+      "name": "ネオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9300,
+      "name": "骸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8920,
+      "name": "ニュートンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8919,
+      "name": "神農α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8918,
+      "name": "マルタα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5961,
+      "name": "帰蝶",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9337,
+      "name": "ウィンディ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5945,
+      "name": "カーム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8605,
+      "name": "ハリケーン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5918,
+      "name": "道蓮",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5916,
+      "name": "ファウスト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5914,
+      "name": "麻倉葉",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5912,
+      "name": "ホロホロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5903,
+      "name": "アンドロメダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8910,
+      "name": "ハムレット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9000,
+      "name": "コーディリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9035,
+      "name": "オフィーリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8788,
+      "name": "浜路",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5872,
+      "name": "犬田小文吾",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8951,
+      "name": "犬山道節",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9106,
+      "name": "えびす",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5832,
+      "name": "エルザ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9459,
+      "name": "エミリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9458,
+      "name": "レム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9457,
+      "name": "ラム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5808,
+      "name": "カノン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8824,
+      "name": "ブラックリリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9261,
+      "name": "グロリオサ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8602,
+      "name": "アネモネ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5766,
+      "name": "石田雨竜",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5764,
+      "name": "井上織姫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5760,
+      "name": "浦原喜助",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5739,
+      "name": "那須与一α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5737,
+      "name": "アザトースα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5735,
+      "name": "十文字雷葉α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7476,
+      "name": "アナスタシア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8709,
+      "name": "王翦",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8809,
+      "name": "李信",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8954,
+      "name": "韓非",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5632,
+      "name": "ポップ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5630,
+      "name": "ダイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5628,
+      "name": "マァム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5607,
+      "name": "終末運命共同隊",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8651,
+      "name": "レイデル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8723,
+      "name": "ガリーナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8677,
+      "name": "エルマルー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9405,
+      "name": "浦女2年生",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9404,
+      "name": "浦女1年生",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9403,
+      "name": "浦女3年生",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9496,
+      "name": "風神雷神α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9495,
+      "name": "コカゲα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9494,
+      "name": "犬塚信乃α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9100,
+      "name": "ピムス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8856,
+      "name": "ベネット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8722,
+      "name": "アブドゥーグ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8580,
+      "name": "バサラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7737,
+      "name": "項羽",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9547,
+      "name": "レグルス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8567,
+      "name": "アルタイル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9168,
+      "name": "ミラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5496,
+      "name": "禪院真希",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9310,
+      "name": "五条悟",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9309,
+      "name": "七海建人",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5477,
+      "name": "釘崎野薔薇",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5475,
+      "name": "伏黒恵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9308,
+      "name": "虎杖悠仁",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5460,
+      "name": "アムリタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8421,
+      "name": "スマッシュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9063,
+      "name": "マスターコーヴ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9097,
+      "name": "ブレイク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5426,
+      "name": "アリスα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5424,
+      "name": "モーツァルトα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5422,
+      "name": "ゼフォンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5401,
+      "name": "クウガ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5397,
+      "name": "新1号",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5393,
+      "name": "電王",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7561,
+      "name": "オニャンコポン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8246,
+      "name": "ユノー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8660,
+      "name": "メルクリウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8452,
+      "name": "フォルトゥナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5372,
+      "name": "ラム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5359,
+      "name": "モノノケ少女",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8553,
+      "name": "物乃具姫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8488,
+      "name": "梃子場亜流太",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8420,
+      "name": "十文字雷葉",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7558,
+      "name": "西施",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8258,
+      "name": "神農",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6075,
+      "name": "空閑遊真",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6074,
+      "name": "迅悠一",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6073,
+      "name": "小南桐絵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8365,
+      "name": "フランクリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9577,
+      "name": "パスカル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8999,
+      "name": "ニュートン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9104,
+      "name": "ヴォーパルソード",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8417,
+      "name": "トライデント",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8626,
+      "name": "打出の小槌",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9304,
+      "name": "アルセーヌ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7467,
+      "name": "アロンズロッドα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7466,
+      "name": "フォーミュラα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7465,
+      "name": "カメハメハα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6899,
+      "name": "まほろば",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8065,
+      "name": "タイガーアイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8331,
+      "name": "ペリドット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8245,
+      "name": "タンザナイト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5188,
+      "name": "アーサー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5186,
+      "name": "エリザベス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5182,
+      "name": "マーリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5180,
+      "name": "エスカノール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8155,
+      "name": "源頼光",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8367,
+      "name": "マルタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8566,
+      "name": "ペルセウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8787,
+      "name": "コカゲ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7915,
+      "name": "ミソラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8734,
+      "name": "ヒナタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7316,
+      "name": "閻魔",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6960,
+      "name": "リヴァイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6959,
+      "name": "ミカサ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6958,
+      "name": "エレン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7313,
+      "name": "ハレルヤ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9488,
+      "name": "数珠丸恒次",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8148,
+      "name": "牡丹",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9434,
+      "name": "ジャスミン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7817,
+      "name": "ラベンダー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4989,
+      "name": "常闇踏陰",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4985,
+      "name": "八百万百",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4981,
+      "name": "切島鋭児郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9487,
+      "name": "大典太光世",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8579,
+      "name": "孫悟空α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8578,
+      "name": "大和α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8577,
+      "name": "ワトソンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7135,
+      "name": "ラプラス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7604,
+      "name": "アユタヤ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7537,
+      "name": "モヘンジョダロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8364,
+      "name": "マチュピチュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4907,
+      "name": "アリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4905,
+      "name": "ベルクーリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4903,
+      "name": "ユージオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7130,
+      "name": "幕末リザレクション",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7721,
+      "name": "大谷吉継",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8049,
+      "name": "島津義弘",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7994,
+      "name": "真田昌幸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9485,
+      "name": "童子切安綱",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4848,
+      "name": "ルシファー＆カエサル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4846,
+      "name": "アーサー&ソロモン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4842,
+      "name": "ノア&パンドラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8371,
+      "name": "ヨグソトース",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7717,
+      "name": "ニャルラトホテプ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8281,
+      "name": "アザトース",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6734,
+      "name": "アミダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9486,
+      "name": "三日月宗近",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8187,
+      "name": "オペコ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7939,
+      "name": "ペリノア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8006,
+      "name": "アラウィン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4788,
+      "name": "フビライハン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7043,
+      "name": "王昭君",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4760,
+      "name": "ゲンドウ＆冬月",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4756,
+      "name": "アスカ＆マリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4752,
+      "name": "シンジ＆レイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7895,
+      "name": "ケロンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7894,
+      "name": "ハーレーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7893,
+      "name": "神威α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9484,
+      "name": "鬼丸国綱",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8253,
+      "name": "スルガト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8133,
+      "name": "レビィ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7691,
+      "name": "ゼフォン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4663,
+      "name": "エルザ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4659,
+      "name": "グレイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4657,
+      "name": "ナツ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6589,
+      "name": "風神雷神",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7901,
+      "name": "司馬昭",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8041,
+      "name": "王元姫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7838,
+      "name": "鄧艾",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6147,
+      "name": "胡蝶しのぶ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4597,
+      "name": "我妻善逸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6146,
+      "name": "冨岡義勇",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6145,
+      "name": "竈門炭治郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7892,
+      "name": "那須与一",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7583,
+      "name": "宝蔵院胤栄",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7589,
+      "name": "足利義輝",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9195,
+      "name": "武則天",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7042,
+      "name": "楊貴妃",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7656,
+      "name": "ドローン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7637,
+      "name": "シャトル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7900,
+      "name": "フォーミュラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7640,
+      "name": "ブリューナク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7819,
+      "name": "アロンズロッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7392,
+      "name": "バルムンク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9489,
+      "name": "ビナー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7307,
+      "name": "エクスカリバー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8013,
+      "name": "グングニルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8012,
+      "name": "太公望α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8011,
+      "name": "グリム兄弟α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6226,
+      "name": "アベル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7485,
+      "name": "ミネルヴァ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7254,
+      "name": "ユピテル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7639,
+      "name": "マルス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4436,
+      "name": "ネテロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4432,
+      "name": "カイト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4430,
+      "name": "ジン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8504,
+      "name": "テンペスト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7386,
+      "name": "グラバー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7048,
+      "name": "陸奥宗光",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7070,
+      "name": "桂小五郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7363,
+      "name": "ルイスキャロルα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7362,
+      "name": "アリババα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7361,
+      "name": "伏姫α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6988,
+      "name": "カエサル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7502,
+      "name": "シトリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6934,
+      "name": "アクアマリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7269,
+      "name": "トパーズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5517,
+      "name": "月麗",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6278,
+      "name": "西王母",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9194,
+      "name": "媽祖",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7369,
+      "name": "フィン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7197,
+      "name": "オスカー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7086,
+      "name": "ディルムッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4281,
+      "name": "神威",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4274,
+      "name": "高杉晋助＆鬼兵隊",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4270,
+      "name": "近藤勲＆バブルス王女",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4266,
+      "name": "土方十四郎＆沖田総悟",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9341,
+      "name": "メタトロンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9340,
+      "name": "ムーα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9339,
+      "name": "サンダルフォンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6593,
+      "name": "ツタンカーメン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7250,
+      "name": "レストレード",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7473,
+      "name": "ワトソン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7176,
+      "name": "ベイカーズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4979,
+      "name": "緑谷出久",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4978,
+      "name": "轟焦凍",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4977,
+      "name": "爆豪勝己",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7129,
+      "name": "ディーヴァ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7769,
+      "name": "ハイビスカス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7170,
+      "name": "アンスリウム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6791,
+      "name": "プルメリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6138,
+      "name": "ホームズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6949,
+      "name": "フツヌシ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6851,
+      "name": "サルタヒコ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7213,
+      "name": "オオクニヌシ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4100,
+      "name": "シモン＆カミナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4098,
+      "name": "ガロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4096,
+      "name": "纏流子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7173,
+      "name": "犬塚信乃",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7791,
+      "name": "伏姫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6908,
+      "name": "犬坂毛野",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5758,
+      "name": "黒崎一護",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5757,
+      "name": "朽木ルキア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5756,
+      "name": "日番谷冬獅郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7116,
+      "name": "ギャラルホルン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7102,
+      "name": "ケラウノス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6808,
+      "name": "グングニル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8731,
+      "name": "ザドキエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6788,
+      "name": "清少納言",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6843,
+      "name": "グリム兄弟",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6994,
+      "name": "ルイスキャロル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6935,
+      "name": "黄飛虎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7317,
+      "name": "普賢＆文殊",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7253,
+      "name": "姫発",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6987,
+      "name": "ワタツミ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7136,
+      "name": "タージマハル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7172,
+      "name": "ヴェルサイユ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7196,
+      "name": "オオサカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8832,
+      "name": "遊戯",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8831,
+      "name": "海馬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8830,
+      "name": "城之内",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7219,
+      "name": "雑賀孫市",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7275,
+      "name": "千利休",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7134,
+      "name": "加藤清正",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6760,
+      "name": "リゲル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6991,
+      "name": "ベテルギウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7169,
+      "name": "ベガ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7139,
+      "name": "華佗",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7047,
+      "name": "曹丕",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6873,
+      "name": "張遼",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9301,
+      "name": "ソロモン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8729,
+      "name": "ラミエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8727,
+      "name": "カマエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6629,
+      "name": "タナトス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6438,
+      "name": "ヒュプノス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6909,
+      "name": "トリトン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6458,
+      "name": "アンバー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7071,
+      "name": "トルマリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6952,
+      "name": "ガーネット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3726,
+      "name": "セーラームーン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3723,
+      "name": "セーラーヴィーナス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3719,
+      "name": "セーラーマーキュリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6852,
+      "name": "チェシャ猫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6604,
+      "name": "ネム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9430,
+      "name": "ブレーメン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9338,
+      "name": "イゾルデ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6703,
+      "name": "ベディヴィア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6657,
+      "name": "ケイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5848,
+      "name": "小野小町",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3634,
+      "name": "トウヤ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3630,
+      "name": "ソラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3628,
+      "name": "カナタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3603,
+      "name": "ミッキー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3600,
+      "name": "チップ＆デール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3598,
+      "name": "ドナルド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6258,
+      "name": "紫陽花",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6360,
+      "name": "向日葵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9267,
+      "name": "椿",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5816,
+      "name": "モーセ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3549,
+      "name": "比古清十郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3547,
+      "name": "相楽左之助",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3543,
+      "name": "緋村剣心",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6493,
+      "name": "ヌアザ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6594,
+      "name": "ルー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6533,
+      "name": "ブリギッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4899,
+      "name": "キリト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4898,
+      "name": "シノン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4897,
+      "name": "アスナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9401,
+      "name": "ヒメジ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6176,
+      "name": "シュリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7101,
+      "name": "ノイシュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8568,
+      "name": "デビルズパンク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5963,
+      "name": "ムソルグスキー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8622,
+      "name": "ワーグナー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6551,
+      "name": "ビゼー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5853,
+      "name": "前田利家＆まつ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6839,
+      "name": "毛利元就",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6202,
+      "name": "ザビエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8925,
+      "name": "石川五右衛門",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6733,
+      "name": "藤園イチト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8857,
+      "name": "フォルテ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9527,
+      "name": "三千院ホトリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3345,
+      "name": "エリザベス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4295,
+      "name": "桂小太郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4294,
+      "name": "坂田銀時",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4293,
+      "name": "神楽",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8726,
+      "name": "カマエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8728,
+      "name": "ラミエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3311,
+      "name": "フィン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3305,
+      "name": "レイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8730,
+      "name": "ザドキエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8733,
+      "name": "メタトロン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8732,
+      "name": "サンダルフォン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6378,
+      "name": "アロンダイト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6403,
+      "name": "天沼矛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6585,
+      "name": "打神鞭",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8193,
+      "name": "弁財天",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9263,
+      "name": "アキレウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5986,
+      "name": "オルフェウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6223,
+      "name": "アルテミス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8181,
+      "name": "クエリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5888,
+      "name": "パーシィ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8252,
+      "name": "アリナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3153,
+      "name": "ノクティス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3151,
+      "name": "セシル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3147,
+      "name": "ユウナ&ティーダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8909,
+      "name": "イシュタル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9036,
+      "name": "マルドゥーク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6676,
+      "name": "アヌ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9143,
+      "name": "一休",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8583,
+      "name": "金太郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9161,
+      "name": "乙姫",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7861,
+      "name": "マナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8606,
+      "name": "吉田松陰",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8714,
+      "name": "高杉晋作",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9369,
+      "name": "ペリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8278,
+      "name": "リバティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8763,
+      "name": "エンパイア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9138,
+      "name": "アップル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4441,
+      "name": "キルア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4440,
+      "name": "ゴン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4439,
+      "name": "クラピカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8735,
+      "name": "オニキス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5956,
+      "name": "クリスタル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5664,
+      "name": "アレキサンドライト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2961,
+      "name": "御坂美琴",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9395,
+      "name": "モネ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6111,
+      "name": "雪舟",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8683,
+      "name": "フェルメール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7468,
+      "name": "ミロク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5935,
+      "name": "リチャード1世",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7988,
+      "name": "カメハメハ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8408,
+      "name": "ハンニバル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5178,
+      "name": "メリオダス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5177,
+      "name": "キング",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5176,
+      "name": "バン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8103,
+      "name": "ガネーシャ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9226,
+      "name": "インドラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7444,
+      "name": "サラスヴァティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8474,
+      "name": "アルビダ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8861,
+      "name": "ティーチ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8545,
+      "name": "ロバーツ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9345,
+      "name": "ランスロット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9343,
+      "name": "ランスロットX",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2827,
+      "name": "忍野忍",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2822,
+      "name": "羽川翼",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2820,
+      "name": "戦場ヶ原ひたぎ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8878,
+      "name": "長宗我部元親",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8453,
+      "name": "森蘭丸",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9353,
+      "name": "竹中半兵衛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6813,
+      "name": "リンヤオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6812,
+      "name": "エルリック兄弟",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6810,
+      "name": "ロイマスタング",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7858,
+      "name": "Two for all",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8001,
+      "name": "背徳ピストルズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7555,
+      "name": "芙蓉",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8952,
+      "name": "水仙",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8502,
+      "name": "紫苑",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8007,
+      "name": "ノストラダムス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9454,
+      "name": "紫式部",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8332,
+      "name": "ゲーテ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8708,
+      "name": "イソップ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8249,
+      "name": "P-47",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8877,
+      "name": "パンターG",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7472,
+      "name": "大和",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6597,
+      "name": "オベロン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8080,
+      "name": "ティターニア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9501,
+      "name": "パック",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2615,
+      "name": "雷禅",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2612,
+      "name": "黄泉蔵馬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2608,
+      "name": "躯",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8981,
+      "name": "コロンブス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8448,
+      "name": "マゼラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8473,
+      "name": "マルコポーロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6990,
+      "name": "ワルプルギス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5304,
+      "name": "ヘイムダル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8523,
+      "name": "ウルズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6045,
+      "name": "スクルド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8009,
+      "name": "ジェーン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8154,
+      "name": "巴御前",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8888,
+      "name": "エリザベス1世",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7934,
+      "name": "アトゥム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7995,
+      "name": "トート",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8370,
+      "name": "ネフティス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2488,
+      "name": "ギルガメッシュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3142,
+      "name": "クラウド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2484,
+      "name": "ライトニング",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 3141,
+      "name": "スコール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8511,
+      "name": "パーシヴァル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8185,
+      "name": "グィネヴィア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8953,
+      "name": "ガウェイン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8546,
+      "name": "アンソニーD",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7684,
+      "name": "ベビーアーク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9070,
+      "name": "モグディガー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5865,
+      "name": "ヘンゼルグレーテル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9196,
+      "name": "オズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7506,
+      "name": "メイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8279,
+      "name": "パンドラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7222,
+      "name": "如意棒",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8310,
+      "name": "ミョルニル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7938,
+      "name": "岩融",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2354,
+      "name": "オルタナティブドラゴン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7536,
+      "name": "孫尚香",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6279,
+      "name": "趙雲",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5298,
+      "name": "諸葛亮",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2606,
+      "name": "飛影",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2309,
+      "name": "蔵馬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2605,
+      "name": "浦飯幽助",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7720,
+      "name": "真珠",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8581,
+      "name": "瑠璃",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8132,
+      "name": "珊瑚",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8576,
+      "name": "アポロX",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8574,
+      "name": "アポロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7961,
+      "name": "ダンテ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7535,
+      "name": "シェイクスピア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8282,
+      "name": "アンデルセン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7690,
+      "name": "ナイチンゲール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7692,
+      "name": "ゴッホ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8649,
+      "name": "レンブラント",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5805,
+      "name": "葛飾北斎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2191,
+      "name": "ロキ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2179,
+      "name": "アイアンマン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2175,
+      "name": "キャプテンアメリカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2173,
+      "name": "スパイダーマン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6992,
+      "name": "アレス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8582,
+      "name": "ペルセポネ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7890,
+      "name": "ポセイドン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9005,
+      "name": "キスキルリラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8128,
+      "name": "茶々",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8218,
+      "name": "豊臣秀吉",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8829,
+      "name": "前田慶次",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2091,
+      "name": "ウルトラマン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2086,
+      "name": "ウルトラセブン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 2084,
+      "name": "ウルトラマンタロウ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7421,
+      "name": "イージス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6953,
+      "name": "ゲイボルグ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7670,
+      "name": "天叢雲",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9145,
+      "name": "ノア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8079,
+      "name": "楊セン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6437,
+      "name": "太公望",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8386,
+      "name": "ナタ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7563,
+      "name": "ベルスター",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6462,
+      "name": "リコル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6603,
+      "name": "スキッティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1973,
+      "name": "アルデバラン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1970,
+      "name": "星矢",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1967,
+      "name": "紫龍",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1965,
+      "name": "氷河",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6548,
+      "name": "ローザ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6528,
+      "name": "アイリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6532,
+      "name": "ダリア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8736,
+      "name": "ロビンフッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6696,
+      "name": "タケミカヅチ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7324,
+      "name": "アメノウズメ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7315,
+      "name": "ヤタガラス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6840,
+      "name": "ショコラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9099,
+      "name": "ナチョス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6404,
+      "name": "ラザニー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8412,
+      "name": "柳生十兵衛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5977,
+      "name": "宮本武蔵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7562,
+      "name": "佐々木小次郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1840,
+      "name": "キャミィ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1838,
+      "name": "レインボーミカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1836,
+      "name": "ケン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6552,
+      "name": "サキュバス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7611,
+      "name": "マモン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5302,
+      "name": "アザゼル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6459,
+      "name": "ファントム",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6433,
+      "name": "ドンキホーテ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7218,
+      "name": "フリーズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7065,
+      "name": "大喬小喬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7274,
+      "name": "周瑜",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6405,
+      "name": "曹操",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7314,
+      "name": "神威",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7310,
+      "name": "ガブリエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9492,
+      "name": "ダルタニャン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6407,
+      "name": "ジキル＆ハイド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6904,
+      "name": "ダイヤモンド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7420,
+      "name": "エメラルド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7610,
+      "name": "ルビー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5624,
+      "name": "デッドラビッツ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4750,
+      "name": "カヲルシ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4749,
+      "name": "アスウリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4748,
+      "name": "レイ天草",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7898,
+      "name": "アルキメデス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8336,
+      "name": "ゲンナイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6759,
+      "name": "ガリレオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8767,
+      "name": "ベートーヴェンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8766,
+      "name": "リボンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8765,
+      "name": "茨木童子α",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7280,
+      "name": "妲己",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7820,
+      "name": "トール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6926,
+      "name": "ニーベルンゲン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8044,
+      "name": "ブリュンヒルデ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6272,
+      "name": "ムー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8096,
+      "name": "アトランティス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6866,
+      "name": "ナスカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1528,
+      "name": "ジョーカー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6624,
+      "name": "マッドハッター",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8678,
+      "name": "ドロシー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8524,
+      "name": "ケロン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7142,
+      "name": "サタンα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7141,
+      "name": "ノンノα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7140,
+      "name": "テキーラα",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7445,
+      "name": "クロノス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6377,
+      "name": "ヘラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7845,
+      "name": "プロメテウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1833,
+      "name": "ベガ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1426,
+      "name": "リュウ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1832,
+      "name": "ガイル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1831,
+      "name": "春麗",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6745,
+      "name": "アリババ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6874,
+      "name": "シェヘラザード",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6731,
+      "name": "シンドバッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6452,
+      "name": "卑弥呼",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6704,
+      "name": "源義経",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6677,
+      "name": "弁慶",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7669,
+      "name": "静御前",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8509,
+      "name": "ねずみ小僧",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8409,
+      "name": "怪傑ゾロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7957,
+      "name": "ビリーザキッド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4747,
+      "name": "レイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 4744,
+      "name": "アスカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9038,
+      "name": "桜",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9550,
+      "name": "蒲公英",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7686,
+      "name": "鈴蘭",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7137,
+      "name": "天草四郎",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7364,
+      "name": "三蔵法師",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6203,
+      "name": "猪八戒",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7417,
+      "name": "孫悟空",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9491,
+      "name": "オセロー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6143,
+      "name": "ジュリエット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6032,
+      "name": "ロミオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6178,
+      "name": "ティアラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8510,
+      "name": "ガリバー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7685,
+      "name": "シンデレラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6338,
+      "name": "安倍晴明",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5962,
+      "name": "茨木童子",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6110,
+      "name": "出雲",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8889,
+      "name": "ケットシー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8147,
+      "name": "ウンディーネ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6306,
+      "name": "サラマンダー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9232,
+      "name": "ポルトス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9376,
+      "name": "アラミス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9504,
+      "name": "アトス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7437,
+      "name": "劉備",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6175,
+      "name": "関羽",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6656,
+      "name": "張飛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7131,
+      "name": "ルシファー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 1014,
+      "name": "グレイ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7919,
+      "name": "スピカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7044,
+      "name": "デネブ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8315,
+      "name": "シリウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9071,
+      "name": "ジークフリート",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6627,
+      "name": "クーフーリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7788,
+      "name": "ギルガメッシュ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6224,
+      "name": "ジャンヌダルク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8004,
+      "name": "ウリエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6655,
+      "name": "機光院チヨ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7501,
+      "name": "ジェラルド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7370,
+      "name": "桜木イヴ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8921,
+      "name": "ラファエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6729,
+      "name": "ミカエル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8418,
+      "name": "クレオパトラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9402,
+      "name": "アラジン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5466,
+      "name": "リボン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6682,
+      "name": "ラプンツェル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6142,
+      "name": "チンギスハン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7357,
+      "name": "徳川家康",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7960,
+      "name": "上杉謙信",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6222,
+      "name": "武田信玄",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5905,
+      "name": "モーツァルト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6402,
+      "name": "バッハ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6118,
+      "name": "ベートーヴェン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8337,
+      "name": "ハデス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8862,
+      "name": "ヘラクレス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5332,
+      "name": "アテナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8102,
+      "name": "パールヴァティ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5303,
+      "name": "カーリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8983,
+      "name": "ブラフマー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8010,
+      "name": "猿飛佐助",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8684,
+      "name": "霧隠才蔵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5619,
+      "name": "服部半蔵",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6012,
+      "name": "サタン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6106,
+      "name": "ベルゼブブ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6986,
+      "name": "ベルフェゴール",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8283,
+      "name": "ラー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6723,
+      "name": "アヌビス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8416,
+      "name": "オシリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7323,
+      "name": "ロキ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7891,
+      "name": "ユグドラシル",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6358,
+      "name": "ヴェルダンディ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7888,
+      "name": "ナポレオン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6218,
+      "name": "モンストブライト",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9004,
+      "name": "モンストクローバー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6047,
+      "name": "モンストローズ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6598,
+      "name": "アリス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6660,
+      "name": "西郷隆盛",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6786,
+      "name": "おりょう",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5086,
+      "name": "坂本龍馬",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8014,
+      "name": "ハーメルン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7418,
+      "name": "ローレライ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9162,
+      "name": "ノンノ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7590,
+      "name": "ギムレット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6256,
+      "name": "テキーラ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7391,
+      "name": "ウォッカ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5436,
+      "name": "ロイゼ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8248,
+      "name": "リンツー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8737,
+      "name": "ゼウス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8180,
+      "name": "ヴァルキリー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5885,
+      "name": "オーディン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9342,
+      "name": "ランスロットX",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6900,
+      "name": "織田信長X",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8575,
+      "name": "アポロX",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7318,
+      "name": "モンタナ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7460,
+      "name": "コルセア",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9200,
+      "name": "ヒカリ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7321,
+      "name": "ナナミ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6902,
+      "name": "織田信長",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7438,
+      "name": "真田幸村",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 6595,
+      "name": "アーサー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5007,
+      "name": "マーリン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 9344,
+      "name": "ランスロット",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8725,
+      "name": "アグナムートX",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8625,
+      "name": "エクリプス",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8573,
+      "name": "アポロ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5090,
+      "name": "ハーレーX",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 5089,
+      "name": "ハーレー",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7792,
+      "name": "ワールド",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7322,
+      "name": "ストライク",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 7918,
+      "name": "ハンターキング",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8487,
+      "name": "スサノオ",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 8724,
+      "name": "アグナムート",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    },
+    {
+      "dexNo": 174,
+      "name": "ジン",
+      "classification_candidate": "gacha",
+      "match": "exact_name"
+    }
+  ]
+}

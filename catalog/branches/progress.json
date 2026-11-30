@@ -435,5 +435,25 @@
         "icon": "catalog/branches/7841.webp"
       }
     ]
+  },
+  "7770": {
+    "target": "ナイトメア",
+    "existing": 7772,
+    "name": "ナイトメア",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/7770/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7771,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7771.webp",
+        "anchor_text": "真獣神化：ナイトメア：ドリームスタイル"
+      },
+      {
+        "dexNo": 7770,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7770.webp",
+        "anchor_text": "真獣神化前：ナイトメア"
+      }
+    ]
   }
 }

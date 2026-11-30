@@ -156,7 +156,8 @@
       {
         "dexNo": 8928,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8928.webp",
-        "anchor_text": "真獣神化：リンネ：六道武装之神巫"
+        "anchor_text": "真獣神化：リンネ：六道武装之神巫",
+        "icon": "catalog/branches/8928.webp"
       },
       {
         "dexNo": 8927,

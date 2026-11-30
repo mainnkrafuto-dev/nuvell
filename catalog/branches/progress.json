@@ -1159,7 +1159,8 @@
       {
         "dexNo": 3087,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3087.webp",
-        "anchor_text": "進化：情愛の天使 マナ"
+        "anchor_text": "進化：情愛の天使 マナ",
+        "icon": "catalog/branches/3087.webp"
       },
       {
         "dexNo": 3086,

@@ -1221,7 +1221,8 @@
       {
         "dexNo": 2401,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2401.webp",
-        "anchor_text": "進化：新春の大天使 ガブリエル"
+        "anchor_text": "進化：新春の大天使 ガブリエル",
+        "icon": "catalog/branches/2401.webp"
       }
     ]
   }

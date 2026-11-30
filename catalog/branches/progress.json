@@ -246,7 +246,8 @@
       {
         "dexNo": 8657,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8657.webp",
-        "anchor_text": "真獣神化前：ニケ"
+        "anchor_text": "真獣神化前：ニケ",
+        "icon": "catalog/branches/8657.webp"
       }
     ]
   }

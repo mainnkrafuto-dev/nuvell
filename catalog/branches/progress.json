@@ -1341,7 +1341,8 @@
       {
         "dexNo": 1290,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1290.webp",
-        "anchor_text": "神化：シンジ&カヲル&第13号機"
+        "anchor_text": "神化：シンジ&カヲル&第13号機",
+        "icon": "catalog/branches/1290.webp"
       },
       {
         "dexNo": 1291,

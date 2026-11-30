@@ -166,5 +166,14 @@
         "icon": "catalog/branches/8927.webp"
       }
     ]
+  },
+  "8887": {
+    "target": "キリンジ",
+    "existing": 8887,
+    "name": "キリンジ(MV)",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/8887/",
+    "status": "pending_review",
+    "candidates": []
   }
 }

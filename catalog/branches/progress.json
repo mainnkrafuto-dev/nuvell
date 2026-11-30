@@ -849,7 +849,8 @@
       {
         "dexNo": 4651,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4651.webp",
-        "anchor_text": "神化：五穀豊穣をもたらす者 風神雷神"
+        "anchor_text": "神化：五穀豊穣をもたらす者 風神雷神",
+        "icon": "catalog/branches/4651.webp"
       },
       {
         "dexNo": 4650,

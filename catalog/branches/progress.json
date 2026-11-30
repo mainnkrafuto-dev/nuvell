@@ -1063,7 +1063,8 @@
       {
         "dexNo": 3646,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3646.webp",
-        "anchor_text": "進化：聖告の大天使 ガブリエル MV"
+        "anchor_text": "進化：聖告の大天使 ガブリエル MV",
+        "icon": "catalog/branches/3646.webp"
       }
     ]
   }

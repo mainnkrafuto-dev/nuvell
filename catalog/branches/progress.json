@@ -1301,7 +1301,8 @@
       {
         "dexNo": 1684,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1684.webp",
-        "anchor_text": "進化：デッドラビッツLtd.壱"
+        "anchor_text": "進化：デッドラビッツLtd.壱",
+        "icon": "catalog/branches/1684.webp"
       },
       {
         "dexNo": 1683,

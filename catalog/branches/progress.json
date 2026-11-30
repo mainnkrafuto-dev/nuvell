@@ -949,5 +949,40 @@
         "icon": "catalog/branches/3975.webp"
       }
     ]
+  },
+  "3814": {
+    "target": "マナ",
+    "existing": 7863,
+    "name": "マナ（新春）",
+    "formation": "獣神化・改",
+    "url": "https://game.technophere.com/monst/char/3814/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7862,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7862.webp",
+        "anchor_text": "獣神化・改：おせちを堪能せし情愛の天使 マナ"
+      },
+      {
+        "dexNo": 5059,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5059.webp",
+        "anchor_text": "獣神化：新春をもたらす情愛の天使 マナ"
+      },
+      {
+        "dexNo": 5060,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5060.webp",
+        "anchor_text": "獣神化：新年を想う解放者 マナ・アニマ"
+      },
+      {
+        "dexNo": 3815,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3815.webp",
+        "anchor_text": "神化：新しき年の解放者 マナ・アニマ"
+      },
+      {
+        "dexNo": 3814,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3814.webp",
+        "anchor_text": "進化：情愛の新春天使 マナ"
+      }
+    ]
   }
 }

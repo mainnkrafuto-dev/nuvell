@@ -655,5 +655,25 @@
         "icon": "catalog/branches/6736.webp"
       }
     ]
+  },
+  "6700": {
+    "target": "ファウスト",
+    "existing": 6702,
+    "name": "ファウスト",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/6700/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 6701,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6701.webp",
+        "anchor_text": "獣神化：誓約の「錬金術師」 ファウスト"
+      },
+      {
+        "dexNo": 6700,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6700.webp",
+        "anchor_text": "獣神化前：ファウスト"
+      }
+    ]
   }
 }

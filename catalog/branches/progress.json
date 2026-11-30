@@ -108,5 +108,14 @@
         "icon": "catalog/branches/9067.webp"
       }
     ]
+  },
+  "9003": {
+    "target": "ジュゲム",
+    "existing": 9003,
+    "name": "ジュゲムSWC",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/9003/",
+    "status": "pending_review",
+    "candidates": []
   }
 }

@@ -1387,7 +1387,8 @@
       {
         "dexNo": 4894,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4894.webp",
-        "anchor_text": "獣神化・改：神の炎を賜り地獄を開く者 ウリエル"
+        "anchor_text": "獣神化・改：神の炎を賜り地獄を開く者 ウリエル",
+        "icon": "catalog/branches/4894.webp"
       },
       {
         "dexNo": 2239,

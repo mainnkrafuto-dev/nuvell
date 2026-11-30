@@ -16,6 +16,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
       - run: timeout 19500 python -u scripts/collect_traits.py
       - if: always()
         run: |

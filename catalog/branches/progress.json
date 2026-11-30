@@ -721,5 +721,25 @@
         "icon": "catalog/branches/6553.webp"
       }
     ]
+  },
+  "6455": {
+    "target": "ちはや",
+    "existing": 6457,
+    "name": "ちはや",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/6455/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 6456,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6456.webp",
+        "anchor_text": "獣神化：変革を起こす「詠い手」 ちはや"
+      },
+      {
+        "dexNo": 6455,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6455.webp",
+        "anchor_text": "獣神化前：ちはや"
+      }
+    ]
   }
 }

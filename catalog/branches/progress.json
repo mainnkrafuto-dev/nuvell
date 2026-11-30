@@ -1329,7 +1329,8 @@
       {
         "dexNo": 2935,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2935.webp",
-        "anchor_text": "獣神化：覚醒 碇シンジ"
+        "anchor_text": "獣神化：覚醒 碇シンジ",
+        "icon": "catalog/branches/2935.webp"
       },
       {
         "dexNo": 2936,

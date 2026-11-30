@@ -651,7 +651,8 @@
       {
         "dexNo": 6736,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6736.webp",
-        "anchor_text": "獣神化前：ヤクモ"
+        "anchor_text": "獣神化前：ヤクモ",
+        "icon": "catalog/branches/6736.webp"
       }
     ]
   }

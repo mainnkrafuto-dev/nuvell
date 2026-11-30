@@ -272,5 +272,25 @@
         "icon": "catalog/branches/8550.webp"
       }
     ]
+  },
+  "8529": {
+    "target": "メビウス",
+    "existing": 8531,
+    "name": "メビウス",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/8529/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 8530,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8530.webp",
+        "anchor_text": "真獣神化：夢世界の「便利屋」メビウス"
+      },
+      {
+        "dexNo": 8529,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8529.webp",
+        "anchor_text": "真獣神化前：メビウス"
+      }
+    ]
   }
 }

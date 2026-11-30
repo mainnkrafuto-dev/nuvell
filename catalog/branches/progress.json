@@ -457,5 +457,25 @@
         "icon": "catalog/branches/7770.webp"
       }
     ]
+  },
+  "7607": {
+    "target": "ゲキリン",
+    "existing": 7609,
+    "name": "ゲキリン",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/7607/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7608,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7608.webp",
+        "anchor_text": "獣神化：「激怒」の龍娘 ゲキリン"
+      },
+      {
+        "dexNo": 7607,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7607.webp",
+        "anchor_text": "獣神化前：ゲキリン"
+      }
+    ]
   }
 }

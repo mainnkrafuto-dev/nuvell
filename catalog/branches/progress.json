@@ -337,7 +337,8 @@
       {
         "dexNo": 8197,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8197.webp",
-        "anchor_text": "真獣神化：エル：堕天モード"
+        "anchor_text": "真獣神化：エル：堕天モード",
+        "icon": "catalog/branches/8197.webp"
       },
       {
         "dexNo": 8196,

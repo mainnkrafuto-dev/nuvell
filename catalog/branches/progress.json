@@ -761,7 +761,8 @@
       {
         "dexNo": 6361,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6361.webp",
-        "anchor_text": "獣神化前：アビス"
+        "anchor_text": "獣神化前：アビス",
+        "icon": "catalog/branches/6361.webp"
       }
     ]
   }

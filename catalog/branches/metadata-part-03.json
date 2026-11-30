@@ -1,0 +1,171 @@
+[
+  {
+    "dexNo": 6362,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6362.webp",
+    "anchor_text": "獣神化：深淵の「調律者」アビス",
+    "icon": "catalog/branches/6362.webp",
+    "name": "アビス",
+    "groupName": "アビス",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6361/#f6362",
+    "existingDexNo": 6363,
+    "element": "闇",
+    "race": "魔王",
+    "shot": "貫通",
+    "battleType": "スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "mine",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 6456,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6456.webp",
+    "anchor_text": "獣神化：変革を起こす「詠い手」 ちはや",
+    "icon": "catalog/branches/6456.webp",
+    "name": "ちはや",
+    "groupName": "ちはや",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6455/#f6456",
+    "existingDexNo": 6457,
+    "element": "水",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "mine",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 6554,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6554.webp",
+    "anchor_text": "獣神化：赤き雷光の「獅子皇」 アルスラーン",
+    "icon": "catalog/branches/6554.webp",
+    "name": "アルスラーン",
+    "groupName": "アルスラーン",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6553/#f6554",
+    "existingDexNo": 6555,
+    "element": "火",
+    "race": "聖騎士",
+    "shot": "貫通",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "slow-wall",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 6567,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6567.webp",
+    "anchor_text": "獣神化：弓の魔法少女 鹿目まどか",
+    "icon": "catalog/branches/6567.webp",
+    "name": "鹿目まどか",
+    "groupName": "まどか",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6566/#f6567",
+    "existingDexNo": 6568,
+    "element": "光",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "magic-circle",
+      "transfer-wall",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 6701,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6701.webp",
+    "anchor_text": "獣神化：誓約の「錬金術師」 ファウスト",
+    "icon": "catalog/branches/6701.webp",
+    "name": "ファウスト",
+    "groupName": "ファウスト",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6700/#f6701",
+    "existingDexNo": 6702,
+    "element": "火",
+    "race": "聖騎士",
+    "shot": "貫通",
+    "battleType": "パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "slow-wall"
+    ]
+  },
+  {
+    "dexNo": 6737,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6737.webp",
+    "anchor_text": "獣神化：ヤクモ：大荒神武装",
+    "icon": "catalog/branches/6737.webp",
+    "name": "ヤクモ",
+    "groupName": "ヤクモ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6736/#f6737",
+    "existingDexNo": 6738,
+    "element": "木",
+    "race": "聖騎士",
+    "shot": "反射",
+    "battleType": "スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "mine",
+      "block",
+      "magic-circle"
+    ]
+  },
+  {
+    "dexNo": 6871,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6871.webp",
+    "anchor_text": "獣神化：愛しき記憶の「返還者」 メモリー",
+    "icon": "catalog/branches/6871.webp",
+    "name": "メモリー",
+    "groupName": "メモリー",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/6870/#f6871",
+    "existingDexNo": 6872,
+    "element": "闇",
+    "race": "ロボット",
+    "shot": "貫通",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "damage-wall",
+      "magic-circle"
+    ]
+  },
+  {
+    "dexNo": 7050,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7050.webp",
+    "anchor_text": "獣神化：乱世を翔る「革命家」 キリンジ",
+    "icon": "catalog/branches/7050.webp",
+    "name": "キリンジ",
+    "groupName": "キリンジ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7049/#f7050",
+    "existingDexNo": 7051,
+    "element": "光",
+    "race": "聖騎士",
+    "shot": "反射",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "warp",
+      "block"
+    ]
+  }
+]

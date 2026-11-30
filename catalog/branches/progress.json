@@ -425,7 +425,8 @@
       {
         "dexNo": 7842,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7842.webp",
-        "anchor_text": "獣神化：巌窟の「復讐者」 モンテ・クリスト"
+        "anchor_text": "獣神化：巌窟の「復讐者」 モンテ・クリスト",
+        "icon": "catalog/branches/7842.webp"
       },
       {
         "dexNo": 7841,

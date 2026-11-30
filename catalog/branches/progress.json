@@ -144,5 +144,25 @@
     "url": "https://game.technophere.com/monst/char/8930/",
     "status": "captured",
     "candidates": []
+  },
+  "8927": {
+    "target": "リンネ",
+    "existing": 8929,
+    "name": "リンネ",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/8927/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 8928,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8928.webp",
+        "anchor_text": "真獣神化：リンネ：六道武装之神巫"
+      },
+      {
+        "dexNo": 8927,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8927.webp",
+        "anchor_text": "真獣神化前：リンネ"
+      }
+    ]
   }
 }

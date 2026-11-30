@@ -1,4 +1,4 @@
-import json,re,time
+import json,re,time,random
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -52,7 +52,7 @@ else:r.raise_for_status();rp.parse(r.text.splitlines())
 for u,ns in pages.items():
     if u in visited or all(n in found and found[n]['abilityRows'] for n in ns):continue
     if not rp.can_fetch(agent,u):print('robots disallows',u,flush=True);continue
-    time.sleep(60)
+    time.sleep(random.uniform(30,60))
     r=s.get(u,timeout=30)
     if r.status_code==429:
         retry=r.headers.get('Retry-After','')

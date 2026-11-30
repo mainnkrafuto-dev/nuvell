@@ -240,7 +240,8 @@
       {
         "dexNo": 8658,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8658.webp",
-        "anchor_text": "真獣神化：ニケ：ビクトリアス・フォーム"
+        "anchor_text": "真獣神化：ニケ：ビクトリアス・フォーム",
+        "icon": "catalog/branches/8658.webp"
       },
       {
         "dexNo": 8657,

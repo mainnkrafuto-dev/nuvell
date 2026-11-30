@@ -325,5 +325,25 @@
     "url": "https://game.technophere.com/monst/char/8200/",
     "status": "captured",
     "candidates": []
+  },
+  "8196": {
+    "target": "エル",
+    "existing": 8198,
+    "name": "エル",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/8196/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 8197,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8197.webp",
+        "anchor_text": "真獣神化：エル：堕天モード"
+      },
+      {
+        "dexNo": 8196,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8196.webp",
+        "anchor_text": "真獣神化前：エル"
+      }
+    ]
   }
 }

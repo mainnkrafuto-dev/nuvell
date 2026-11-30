@@ -431,7 +431,8 @@
       {
         "dexNo": 7841,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7841.webp",
-        "anchor_text": "獣神化前：モンテ・クリスト"
+        "anchor_text": "獣神化前：モンテ・クリスト",
+        "icon": "catalog/branches/7841.webp"
       }
     ]
   }

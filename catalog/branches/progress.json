@@ -1311,5 +1311,50 @@
         "icon": "catalog/branches/1683.webp"
       }
     ]
+  },
+  "1288": {
+    "target": "シンジ",
+    "existing": 4746,
+    "name": "カヲル＆シンジ",
+    "formation": "獣神化・改",
+    "url": "https://game.technophere.com/monst/char/1288/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 4745,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4745.webp",
+        "anchor_text": "獣神化・改：新たなる世界 碇シンジ"
+      },
+      {
+        "dexNo": 2935,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2935.webp",
+        "anchor_text": "獣神化：覚醒 碇シンジ"
+      },
+      {
+        "dexNo": 2936,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2936.webp",
+        "anchor_text": "獣神化：魂の聯弾 渚カヲル&碇シンジ"
+      },
+      {
+        "dexNo": 1290,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1290.webp",
+        "anchor_text": "神化：シンジ&カヲル&第13号機"
+      },
+      {
+        "dexNo": 1291,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1291.webp",
+        "anchor_text": "神化：カヲル&シンジ&第13号機"
+      },
+      {
+        "dexNo": 1289,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1289.webp",
+        "anchor_text": "進化：シンジ&覚醒初号機"
+      },
+      {
+        "dexNo": 1288,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1288.webp",
+        "anchor_text": "進化前：シンジ&初号機"
+      }
+    ]
   }
 }

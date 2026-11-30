@@ -889,7 +889,8 @@
       {
         "dexNo": 4517,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4517.webp",
-        "anchor_text": "進化：迎春を示す者 モーセ"
+        "anchor_text": "進化：迎春を示す者 モーセ",
+        "icon": "catalog/branches/4517.webp"
       }
     ]
   }

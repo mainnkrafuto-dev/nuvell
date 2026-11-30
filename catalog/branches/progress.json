@@ -1045,5 +1045,25 @@
         "icon": "catalog/branches/3647.webp"
       }
     ]
+  },
+  "3646": {
+    "target": "ガブリエル",
+    "existing": 7312,
+    "name": "ガブリエルMV",
+    "formation": "獣神化・改",
+    "url": "https://game.technophere.com/monst/char/3646/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 4187,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4187.webp",
+        "anchor_text": "獣神化：壮美なる聖告の大天使 ガブリエル MV"
+      },
+      {
+        "dexNo": 3646,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3646.webp",
+        "anchor_text": "進化：聖告の大天使 ガブリエル MV"
+      }
+    ]
   }
 }

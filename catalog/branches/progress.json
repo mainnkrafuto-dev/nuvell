@@ -403,7 +403,8 @@
       {
         "dexNo": 7992,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7992.webp",
-        "anchor_text": "真獣神化：久遠：死神＜シロフォニスト＞"
+        "anchor_text": "真獣神化：久遠：死神＜シロフォニスト＞",
+        "icon": "catalog/branches/7992.webp"
       },
       {
         "dexNo": 7991,

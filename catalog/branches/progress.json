@@ -911,7 +911,8 @@
       {
         "dexNo": 4241,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4241.webp",
-        "anchor_text": "神化：雄麗なる君主 ツタンカーメン"
+        "anchor_text": "神化：雄麗なる君主 ツタンカーメン",
+        "icon": "catalog/branches/4241.webp"
       },
       {
         "dexNo": 4240,

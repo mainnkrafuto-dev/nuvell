@@ -623,7 +623,8 @@
       {
         "dexNo": 6871,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6871.webp",
-        "anchor_text": "獣神化：愛しき記憶の「返還者」 メモリー"
+        "anchor_text": "獣神化：愛しき記憶の「返還者」 メモリー",
+        "icon": "catalog/branches/6871.webp"
       },
       {
         "dexNo": 6870,

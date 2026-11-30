@@ -175,5 +175,14 @@
     "url": "https://game.technophere.com/monst/char/8887/",
     "status": "captured",
     "candidates": []
+  },
+  "8886": {
+    "target": "マサムネ",
+    "existing": 8886,
+    "name": "マサムネ(MV)",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/8886/",
+    "status": "pending_review",
+    "candidates": []
   }
 }

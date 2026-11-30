@@ -1201,9 +1201,9 @@
         "block",
         "magic-circle"
       ],
-      "category": "unresolved",
-      "subtype": null,
-      "classificationStatus": "unresolved",
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "user_confirmed",
       "gimmicks": [
         "ワープ",
         "地雷",

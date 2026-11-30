@@ -1089,5 +1089,35 @@
         "icon": "catalog/branches/3645.webp"
       }
     ]
+  },
+  "3570": {
+    "target": "モーセ",
+    "existing": 5816,
+    "name": "モーセ",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/3570/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 5815,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5815.webp",
+        "anchor_text": "獣神化：真なる十戒へ導く者 モーセ"
+      },
+      {
+        "dexNo": 3572,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3572.webp",
+        "anchor_text": "神化：十戒の賢者 モーセ"
+      },
+      {
+        "dexNo": 3571,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3571.webp",
+        "anchor_text": "進化：奇蹟を示す者 モーセ"
+      },
+      {
+        "dexNo": 3570,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3570.webp",
+        "anchor_text": "進化前：モーセ"
+      }
+    ]
   }
 }

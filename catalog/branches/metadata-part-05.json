@@ -1,0 +1,175 @@
+[
+  {
+    "dexNo": 7992,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7992.webp",
+    "anchor_text": "真獣神化：久遠：死神＜シロフォニスト＞",
+    "icon": "catalog/branches/7992.webp",
+    "name": "久遠",
+    "groupName": "久遠",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7991/#f7992",
+    "existingDexNo": 7993,
+    "element": "水",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "超スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "mine",
+      "transfer-wall",
+      "slow-wall"
+    ]
+  },
+  {
+    "dexNo": 8047,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8047.webp",
+    "anchor_text": "獣神化：彼岸の「渡し守」三途",
+    "icon": "catalog/branches/8047.webp",
+    "name": "三途",
+    "groupName": "三途",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8046/#f8047",
+    "existingDexNo": 8048,
+    "element": "闇",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "mine",
+      "warp",
+      "slow-wall"
+    ]
+  },
+  {
+    "dexNo": 8152,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8152.webp",
+    "anchor_text": "獣神化：ヴァニタス：悪魔狩り",
+    "icon": "catalog/branches/8152.webp",
+    "name": "ヴァニタス",
+    "groupName": "ヴァニタス",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8151/#f8152",
+    "existingDexNo": 8153,
+    "element": "木",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "mine",
+      "transfer-wall",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 8197,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8197.webp",
+    "anchor_text": "真獣神化：エル：堕天モード",
+    "icon": "catalog/branches/8197.webp",
+    "name": "エル",
+    "groupName": "エル",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8196/#f8197",
+    "existingDexNo": 8198,
+    "element": "光",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "超スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "block",
+      "transfer-wall",
+      "slow-floor"
+    ]
+  },
+  {
+    "dexNo": 8334,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8334.webp",
+    "anchor_text": "獣神化：芸術の「再生者」 ルネサンス",
+    "icon": "catalog/branches/8334.webp",
+    "name": "ルネサンス",
+    "groupName": "ルネサンス",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8333/#f8334",
+    "existingDexNo": 8335,
+    "element": "水",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "warp",
+      "magic-circle",
+      "transfer-wall"
+    ]
+  },
+  {
+    "dexNo": 8530,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8530.webp",
+    "anchor_text": "真獣神化：夢世界の「便利屋」メビウス",
+    "icon": "catalog/branches/8530.webp",
+    "name": "メビウス",
+    "groupName": "メビウス",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8529/#f8530",
+    "existingDexNo": 8531,
+    "element": "火",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "超スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "mine",
+      "slow-wall",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 8551,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8551.webp",
+    "anchor_text": "獣神化：変革を起こす「決意ノ忍」 いろは",
+    "icon": "catalog/branches/8551.webp",
+    "name": "いろは",
+    "groupName": "いろは",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8550/#f8551",
+    "existingDexNo": 8552,
+    "element": "闇",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "block",
+      "magic-circle",
+      "transfer-wall"
+    ]
+  },
+  {
+    "dexNo": 8658,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8658.webp",
+    "anchor_text": "真獣神化：ニケ：ビクトリアス・フォーム",
+    "icon": "catalog/branches/8658.webp",
+    "name": "ニケ",
+    "groupName": "ニケ",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/8657/#f8658",
+    "existingDexNo": 8659,
+    "element": "木",
+    "race": "亜人",
+    "shot": "反射",
+    "battleType": "超砲撃",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "warp",
+      "slow-wall",
+      "transfer-wall"
+    ]
+  }
+]

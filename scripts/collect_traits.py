@@ -1,4 +1,4 @@
-import json,re,time,random
+import json,re,time,random,subprocess
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -49,6 +49,14 @@ base='https://game.technophere.com'
 r=s.get(base+'/robots.txt',timeout=30);rp=RobotFileParser()
 if r.status_code==404:rp.parse([])
 else:r.raise_for_status();rp.parse(r.text.splitlines())
+def publish():
+    subprocess.run(['git','add',str(out)],check=True)
+    if subprocess.run(['git','diff','--cached','--quiet']).returncode==0:return
+    subprocess.run(['git','commit','-m','Checkpoint character traits'],check=True)
+    subprocess.run(['git','pull','--rebase'],check=True)
+    subprocess.run(['git','push'],check=True)
+
+batch=0
 for u,ns in pages.items():
     if u in visited or all(n in found and found[n]['abilityRows'] for n in ns):continue
     if not rp.can_fetch(agent,u):print('robots disallows',u,flush=True);continue
@@ -64,10 +72,14 @@ for u,ns in pages.items():
         delay=max(3600,delay)
         print('Rate limited; waiting at least',delay,'seconds before a future run',flush=True)
         save()
+        publish()
         time.sleep(delay)
         print('Cooldown finished; stopping this run safely',flush=True)
         break
     r.raise_for_status()
     parse(r.text,u);visited.add(u);save()
+    batch+=1
+    if batch%10==0:publish()
     print('coverage',len(found),'/',len(targets),flush=True)
+publish()
 print('Missing',len(set(targets)-set(found)),flush=True)

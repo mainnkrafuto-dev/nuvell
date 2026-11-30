@@ -1193,7 +1193,8 @@
       {
         "dexNo": 2769,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2769.webp",
-        "anchor_text": "進化：鋼の錬金術師 エドワード"
+        "anchor_text": "進化：鋼の錬金術師 エドワード",
+        "icon": "catalog/branches/2769.webp"
       },
       {
         "dexNo": 2768,

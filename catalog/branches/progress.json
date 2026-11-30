@@ -16,7 +16,8 @@
       {
         "dexNo": 9531,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9531.webp",
-        "anchor_text": "真獣神化前：カグヤ"
+        "anchor_text": "真獣神化前：カグヤ",
+        "icon": "catalog/branches/9531.webp"
       }
     ]
   }

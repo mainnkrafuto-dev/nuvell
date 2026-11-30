@@ -365,7 +365,8 @@
       {
         "dexNo": 8151,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8151.webp",
-        "anchor_text": "獣神化前：ヴァニタス"
+        "anchor_text": "獣神化前：ヴァニタス",
+        "icon": "catalog/branches/8151.webp"
       }
     ]
   }

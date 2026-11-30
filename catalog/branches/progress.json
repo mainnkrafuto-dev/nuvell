@@ -1013,7 +1013,8 @@
       {
         "dexNo": 3660,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3660.webp",
-        "anchor_text": "進化：艶やかなる歌仙 小野小町"
+        "anchor_text": "進化：艶やかなる歌仙 小野小町",
+        "icon": "catalog/branches/3660.webp"
       },
       {
         "dexNo": 3659,

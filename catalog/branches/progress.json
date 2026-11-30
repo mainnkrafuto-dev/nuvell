@@ -827,7 +827,8 @@
       {
         "dexNo": 5806,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5806.webp",
-        "anchor_text": "獣神化前：カノン"
+        "anchor_text": "獣神化前：カノン",
+        "icon": "catalog/branches/5806.webp"
       }
     ]
   }

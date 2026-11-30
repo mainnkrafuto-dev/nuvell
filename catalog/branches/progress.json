@@ -202,7 +202,8 @@
       {
         "dexNo": 8883,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8883.webp",
-        "anchor_text": "獣神化前：ジュゲム"
+        "anchor_text": "獣神化前：ジュゲム",
+        "icon": "catalog/branches/8883.webp"
       }
     ]
   }

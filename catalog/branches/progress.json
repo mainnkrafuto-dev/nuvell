@@ -135,5 +135,14 @@
     "url": "https://game.technophere.com/monst/char/8931/",
     "status": "captured",
     "candidates": []
+  },
+  "8930": {
+    "target": "ヤクモ",
+    "existing": 8930,
+    "name": "ヤクモ(MV)",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/8930/",
+    "status": "pending_review",
+    "candidates": []
   }
 }

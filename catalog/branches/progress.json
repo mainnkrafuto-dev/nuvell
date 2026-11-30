@@ -883,7 +883,8 @@
       {
         "dexNo": 4518,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4518.webp",
-        "anchor_text": "神化：正月の賢者 モーセ"
+        "anchor_text": "神化：正月の賢者 モーセ",
+        "icon": "catalog/branches/4518.webp"
       },
       {
         "dexNo": 4517,

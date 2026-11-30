@@ -1,0 +1,174 @@
+[
+  {
+    "dexNo": 7068,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7068.webp",
+    "anchor_text": "獣神化：歓喜を届けし「音学の女神」ミューズ",
+    "icon": "catalog/branches/7068.webp",
+    "name": "ミューズ",
+    "groupName": "ミューズ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7067/#f7068",
+    "existingDexNo": 7069,
+    "element": "木",
+    "race": "神",
+    "shot": "反射",
+    "battleType": "スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "wind",
+      "warp",
+      "magic-circle"
+    ]
+  },
+  {
+    "dexNo": 7194,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7194.webp",
+    "anchor_text": "獣神化：自由なき世界の「打開者」サトリ",
+    "icon": "catalog/branches/7194.webp",
+    "name": "サトリ",
+    "groupName": "サトリ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7193/#f7194",
+    "existingDexNo": 7195,
+    "element": "光",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "mine",
+      "transfer-wall"
+    ]
+  },
+  {
+    "dexNo": 7367,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7367.webp",
+    "anchor_text": "真獣神化：マギア：純白の魔法少女",
+    "icon": "catalog/branches/7367.webp",
+    "name": "マギア",
+    "groupName": "マギア",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7366/#f7367",
+    "existingDexNo": 7368,
+    "element": "闇",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "超スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "mine",
+      "slow-wall",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 7442,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7442.webp",
+    "anchor_text": "獣神化：sinギルティ：断罪",
+    "icon": "catalog/branches/7442.webp",
+    "name": "ギルティ",
+    "groupName": "ギルティ",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7441/#f7442",
+    "existingDexNo": 7443,
+    "element": "水",
+    "race": "ドラゴン",
+    "shot": "貫通",
+    "battleType": "パワー",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "slow-wall",
+      "transfer-wall"
+    ]
+  },
+  {
+    "dexNo": 7481,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7481.webp",
+    "anchor_text": "真獣神化：マサムネ：使命の閃刃",
+    "icon": "catalog/branches/7481.webp",
+    "name": "マサムネ",
+    "groupName": "マサムネ",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7480/#f7481",
+    "existingDexNo": 7482,
+    "element": "火",
+    "race": "サムライ",
+    "shot": "反射",
+    "battleType": "超バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "damage-wall",
+      "mine",
+      "block",
+      "transfer-wall"
+    ]
+  },
+  {
+    "dexNo": 7608,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7608.webp",
+    "anchor_text": "獣神化：「激怒」の龍娘 ゲキリン",
+    "icon": "catalog/branches/7608.webp",
+    "name": "ゲキリン",
+    "groupName": "ゲキリン",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7607/#f7608",
+    "existingDexNo": 7609,
+    "element": "光",
+    "race": "妖精",
+    "shot": "貫通",
+    "battleType": "バランス",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "mine",
+      "block"
+    ]
+  },
+  {
+    "dexNo": 7771,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7771.webp",
+    "anchor_text": "真獣神化：ナイトメア：ドリームスタイル",
+    "icon": "catalog/branches/7771.webp",
+    "name": "ナイトメア",
+    "groupName": "ナイトメア",
+    "formation": "真獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7770/#f7771",
+    "existingDexNo": 7772,
+    "element": "木",
+    "race": "魔族",
+    "shot": "貫通",
+    "battleType": "超スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "warp",
+      "transfer-wall",
+      "block",
+      "magic-circle"
+    ]
+  },
+  {
+    "dexNo": 7842,
+    "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7842.webp",
+    "anchor_text": "獣神化：巌窟の「復讐者」 モンテ・クリスト",
+    "icon": "catalog/branches/7842.webp",
+    "name": "モンテクリスト",
+    "groupName": "モンテ・クリスト",
+    "formation": "獣神化",
+    "source_url": "https://game.technophere.com/monst/char/7841/#f7842",
+    "existingDexNo": 7843,
+    "element": "火",
+    "race": "亜人",
+    "shot": "貫通",
+    "battleType": "スピード",
+    "rarity": "★6",
+    "gimmickKeys": [
+      "gravity-barrier",
+      "transfer-wall",
+      "warp",
+      "slow-wall"
+    ]
+  }
+]

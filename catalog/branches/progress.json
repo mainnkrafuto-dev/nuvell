@@ -783,7 +783,8 @@
       {
         "dexNo": 6307,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6307.webp",
-        "anchor_text": "獣神化前：ジャック・ザ・リッパー"
+        "anchor_text": "獣神化前：ジャック・ザ・リッパー",
+        "icon": "catalog/branches/6307.webp"
       }
     ]
   }

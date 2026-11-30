@@ -1,0 +1,104 @@
+{
+  "status": "pending_detail_verification",
+  "targets": [
+    "カグヤ",
+    "サクリファイス",
+    "アルカ",
+    "エボニー＆アイボリー",
+    "ミライ",
+    "リンネ",
+    "ジュゲム",
+    "エリス",
+    "ニケ",
+    "いろは",
+    "メビウス",
+    "ルネサンス",
+    "エル",
+    "ヴァニタス",
+    "三途",
+    "ウリエル",
+    "久遠",
+    "マナ",
+    "モンテ・クリスト",
+    "ナイトメア",
+    "ゲキリン",
+    "マサムネ",
+    "ギルティ",
+    "マギア",
+    "ガブリエル",
+    "サトリ",
+    "ミューズ",
+    "キリンジ",
+    "メモリー",
+    "ヤクモ",
+    "ファウスト",
+    "ツタンカーメン",
+    "風神雷神",
+    "アルスラーン",
+    "ちはや",
+    "アビス",
+    "ジャック・ザ・リッパー",
+    "帰蝶",
+    "小野小町",
+    "モーセ",
+    "カノン",
+    "デッドラビッツ",
+    "シンジ",
+    "まどか",
+    "エドワード・エルリック"
+  ],
+  "aliases": {
+    "まどか": "鹿目まどか",
+    "エドワード・エルリック": "エルリック兄弟",
+    "シンジ": "カヲル＆シンジ"
+  },
+  "userConfirmedDexNos": {
+    "エリス": [
+      8681,
+      8682
+    ],
+    "ナイトメア": [
+      7771,
+      7772
+    ],
+    "ファウスト": [
+      6701,
+      6702
+    ]
+  },
+  "existingDexNos": {
+    "鹿目まどか": 6568,
+    "エルリック兄弟": 6812,
+    "リンネ": 8929
+  },
+  "pendingCandidates": [
+    {
+      "dexNo": 8681,
+      "element": "火",
+      "shot": "貫通",
+      "battleType": "砲撃",
+      "race": "神"
+    },
+    {
+      "dexNo": 8928,
+      "element": "闇",
+      "shot": "貫通",
+      "battleType": "超パワー",
+      "race": "亜人"
+    },
+    {
+      "dexNo": 7771,
+      "element": "木",
+      "shot": "貫通",
+      "battleType": "超スピード",
+      "race": "魔族"
+    }
+  ],
+  "notes": [
+    "pendingCandidates are prior chat findings; reverify before merging",
+    "Exclude unrelated same-name characters; keep illustration variants separate and verify actual available branches",
+    "鹿目まどかα is separate",
+    "Detail requests hit HTTP 429; resume slowly",
+    "Do not modify live catalog until verified"
+  ]
+}

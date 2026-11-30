@@ -1153,7 +1153,8 @@
       {
         "dexNo": 3088,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3088.webp",
-        "anchor_text": "神化：赤い月の解放者 マナ・アニマ"
+        "anchor_text": "神化：赤い月の解放者 マナ・アニマ",
+        "icon": "catalog/branches/3088.webp"
       },
       {
         "dexNo": 3087,

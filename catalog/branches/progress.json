@@ -717,7 +717,8 @@
       {
         "dexNo": 6553,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6553.webp",
-        "anchor_text": "獣神化前：アルスラーン"
+        "anchor_text": "獣神化前：アルスラーン",
+        "icon": "catalog/branches/6553.webp"
       }
     ]
   }

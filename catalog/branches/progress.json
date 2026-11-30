@@ -1271,5 +1271,40 @@
         "icon": "catalog/branches/1742.webp"
       }
     ]
+  },
+  "1683": {
+    "target": "デッドラビッツ",
+    "existing": 5624,
+    "name": "デッドラビッツ",
+    "formation": "獣神化・改",
+    "url": "https://game.technophere.com/monst/char/1683/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 5623,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5623.webp",
+        "anchor_text": "獣神化・改：デッドラビッツInc.【R】"
+      },
+      {
+        "dexNo": 2881,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/2881.webp",
+        "anchor_text": "獣神化：デッドラビッツUN-Ltd."
+      },
+      {
+        "dexNo": 1685,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1685.webp",
+        "anchor_text": "神化：デッドラビッツLtd.弐"
+      },
+      {
+        "dexNo": 1684,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1684.webp",
+        "anchor_text": "進化：デッドラビッツLtd.壱"
+      },
+      {
+        "dexNo": 1683,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/1683.webp",
+        "anchor_text": "進化前：デッドラビッツLtd."
+      }
+    ]
   }
 }

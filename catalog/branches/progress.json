@@ -563,7 +563,8 @@
       {
         "dexNo": 7193,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7193.webp",
-        "anchor_text": "獣神化前：サトリ"
+        "anchor_text": "獣神化前：サトリ",
+        "icon": "catalog/branches/7193.webp"
       }
     ]
   }

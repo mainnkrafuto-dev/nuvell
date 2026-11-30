@@ -1,4 +1,6 @@
 import json,re,time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urldefrag,urlsplit
 from urllib.robotparser import RobotFileParser
@@ -50,9 +52,21 @@ else:r.raise_for_status();rp.parse(r.text.splitlines())
 for u,ns in pages.items():
     if u in visited or all(n in found and found[n]['abilityRows'] for n in ns):continue
     if not rp.can_fetch(agent,u):print('robots disallows',u,flush=True);continue
-    time.sleep(10)
+    time.sleep(60)
     r=s.get(u,timeout=30)
-    if r.status_code==429:print('Rate limited; stopping',flush=True);break
+    if r.status_code==429:
+        retry=r.headers.get('Retry-After','')
+        try:
+            delay=int(retry)
+        except ValueError:
+            try:delay=(parsedate_to_datetime(retry)-datetime.now(timezone.utc)).total_seconds()
+            except (ValueError,TypeError,OverflowError):delay=3600
+        delay=max(3600,delay)
+        print('Rate limited; waiting at least',delay,'seconds before a future run',flush=True)
+        save()
+        time.sleep(delay)
+        print('Cooldown finished; stopping this run safely',flush=True)
+        break
     r.raise_for_status()
     parse(r.text,u);visited.add(u);save()
     print('coverage',len(found),'/',len(targets),flush=True)

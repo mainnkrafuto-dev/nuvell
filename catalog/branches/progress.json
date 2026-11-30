@@ -268,7 +268,8 @@
       {
         "dexNo": 8550,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8550.webp",
-        "anchor_text": "獣神化前：いろは"
+        "anchor_text": "獣神化前：いろは",
+        "icon": "catalog/branches/8550.webp"
       }
     ]
   }

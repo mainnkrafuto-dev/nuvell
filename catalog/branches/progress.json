@@ -86,5 +86,25 @@
         "icon": "catalog/branches/9202.webp"
       }
     ]
+  },
+  "9067": {
+    "target": "ミライ",
+    "existing": 9069,
+    "name": "ミライ",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/9067/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 9068,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9068.webp",
+        "anchor_text": "獣神化：ミライ：セキュリティAI"
+      },
+      {
+        "dexNo": 9067,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9067.webp",
+        "anchor_text": "獣神化前：ミライ"
+      }
+    ]
   }
 }

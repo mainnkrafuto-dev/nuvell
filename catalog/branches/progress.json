@@ -82,7 +82,8 @@
       {
         "dexNo": 9202,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9202.webp",
-        "anchor_text": "真獣神化前：エボニー＆アイボリー"
+        "anchor_text": "真獣神化前：エボニー＆アイボリー",
+        "icon": "catalog/branches/9202.webp"
       }
     ]
   }

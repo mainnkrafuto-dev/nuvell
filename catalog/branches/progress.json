@@ -1123,5 +1123,45 @@
         "icon": "catalog/branches/3570.webp"
       }
     ]
+  },
+  "3086": {
+    "target": "マナ",
+    "existing": 7861,
+    "name": "マナ",
+    "formation": "獣神化・改",
+    "url": "https://game.technophere.com/monst/char/3086/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7860,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7860.webp",
+        "anchor_text": "獣神化・改：心を束ねし情愛の天使 マナ"
+      },
+      {
+        "dexNo": 5057,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5057.webp",
+        "anchor_text": "獣神化：親和をもたらす情愛の天使 マナ"
+      },
+      {
+        "dexNo": 5058,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/5058.webp",
+        "anchor_text": "獣神化：未来を開く解放者 マナ・アニマ"
+      },
+      {
+        "dexNo": 3088,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3088.webp",
+        "anchor_text": "神化：赤い月の解放者 マナ・アニマ"
+      },
+      {
+        "dexNo": 3087,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3087.webp",
+        "anchor_text": "進化：情愛の天使 マナ"
+      },
+      {
+        "dexNo": 3086,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3086.webp",
+        "anchor_text": "進化前：マナ"
+      }
+    ]
   }
 }

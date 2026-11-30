@@ -23,7 +23,7 @@ items=[c for c in items if c['dexNo'] not in done][:400]
 for c in items:
     u=c['image_source']
     if not rp.can_fetch(s.headers['User-Agent'],u): raise RuntimeError('robots disallows image')
-    time.sleep(10)
+    time.sleep(5)
     r=s.get(u,timeout=30)
     print(c['dexNo'],r.status_code,r.headers.get('Content-Type'),len(r.content),flush=True)
     r.raise_for_status()

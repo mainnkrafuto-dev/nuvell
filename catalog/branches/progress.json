@@ -979,7 +979,8 @@
       {
         "dexNo": 3815,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/3815.webp",
-        "anchor_text": "神化：新しき年の解放者 マナ・アニマ"
+        "anchor_text": "神化：新しき年の解放者 マナ・アニマ",
+        "icon": "catalog/branches/3815.webp"
       },
       {
         "dexNo": 3814,

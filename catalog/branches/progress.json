@@ -306,7 +306,8 @@
       {
         "dexNo": 8334,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8334.webp",
-        "anchor_text": "獣神化：芸術の「再生者」 ルネサンス"
+        "anchor_text": "獣神化：芸術の「再生者」 ルネサンス",
+        "icon": "catalog/branches/8334.webp"
       },
       {
         "dexNo": 8333,

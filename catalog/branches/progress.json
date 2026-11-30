@@ -479,5 +479,25 @@
         "icon": "catalog/branches/7607.webp"
       }
     ]
+  },
+  "7480": {
+    "target": "マサムネ",
+    "existing": 7482,
+    "name": "マサムネ",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/7480/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7481,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7481.webp",
+        "anchor_text": "真獣神化：マサムネ：使命の閃刃"
+      },
+      {
+        "dexNo": 7480,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7480.webp",
+        "anchor_text": "真獣神化前：マサムネ"
+      }
+    ]
   }
 }

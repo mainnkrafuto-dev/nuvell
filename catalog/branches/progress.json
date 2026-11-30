@@ -391,5 +391,25 @@
         "icon": "catalog/branches/8046.webp"
       }
     ]
+  },
+  "7991": {
+    "target": "久遠",
+    "existing": 7993,
+    "name": "久遠",
+    "formation": "真獣神化",
+    "url": "https://game.technophere.com/monst/char/7991/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 7992,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7992.webp",
+        "anchor_text": "真獣神化：久遠：死神＜シロフォニスト＞"
+      },
+      {
+        "dexNo": 7991,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7991.webp",
+        "anchor_text": "真獣神化前：久遠"
+      }
+    ]
   }
 }

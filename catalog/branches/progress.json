@@ -76,7 +76,8 @@
       {
         "dexNo": 9203,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9203.webp",
-        "anchor_text": "真獣神化：エボニー＆アイボリー：ストレンジバディ"
+        "anchor_text": "真獣神化：エボニー＆アイボリー：ストレンジバディ",
+        "icon": "catalog/branches/9203.webp"
       },
       {
         "dexNo": 9202,

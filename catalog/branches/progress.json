@@ -831,5 +831,35 @@
         "icon": "catalog/branches/5806.webp"
       }
     ]
+  },
+  "4649": {
+    "target": "風神雷神",
+    "existing": 6589,
+    "name": "風神雷神",
+    "formation": "獣神化",
+    "url": "https://game.technophere.com/monst/char/4649/",
+    "status": "pending_review",
+    "candidates": [
+      {
+        "dexNo": 6588,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6588.webp",
+        "anchor_text": "獣神化：魂震わす業魔調伏の魔法童女 風神雷神"
+      },
+      {
+        "dexNo": 4651,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4651.webp",
+        "anchor_text": "神化：五穀豊穣をもたらす者 風神雷神"
+      },
+      {
+        "dexNo": 4650,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4650.webp",
+        "anchor_text": "進化：天魔調伏の魔法童女 風神雷神"
+      },
+      {
+        "dexNo": 4649,
+        "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/4649.webp",
+        "anchor_text": "進化前：風神雷神"
+      }
+    ]
   }
 }

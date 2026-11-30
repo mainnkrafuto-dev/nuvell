@@ -10,7 +10,8 @@
       {
         "dexNo": 9532,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9532.webp",
-        "anchor_text": "真獣神化：想い実る「恋の少女」カグヤ"
+        "anchor_text": "真獣神化：想い実る「恋の少女」カグヤ",
+        "icon": "catalog/branches/9532.webp"
       },
       {
         "dexNo": 9531,

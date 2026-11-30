@@ -585,7 +585,8 @@
       {
         "dexNo": 7067,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7067.webp",
-        "anchor_text": "獣神化前：ミューズ"
+        "anchor_text": "獣神化前：ミューズ",
+        "icon": "catalog/branches/7067.webp"
       }
     ]
   }

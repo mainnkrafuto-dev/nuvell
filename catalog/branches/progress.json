@@ -38,7 +38,8 @@
       {
         "dexNo": 9431,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9431.webp",
-        "anchor_text": "獣神化前：サクリファイス"
+        "anchor_text": "獣神化前：サクリファイス",
+        "icon": "catalog/branches/9431.webp"
       }
     ]
   }

@@ -447,7 +447,8 @@
       {
         "dexNo": 7771,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/7771.webp",
-        "anchor_text": "真獣神化：ナイトメア：ドリームスタイル"
+        "anchor_text": "真獣神化：ナイトメア：ドリームスタイル",
+        "icon": "catalog/branches/7771.webp"
       },
       {
         "dexNo": 7770,

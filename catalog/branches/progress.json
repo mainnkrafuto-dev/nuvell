@@ -689,7 +689,8 @@
       {
         "dexNo": 6567,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/6567.webp",
-        "anchor_text": "獣神化：弓の魔法少女 鹿目まどか"
+        "anchor_text": "獣神化：弓の魔法少女 鹿目まどか",
+        "icon": "catalog/branches/6567.webp"
       },
       {
         "dexNo": 6566,

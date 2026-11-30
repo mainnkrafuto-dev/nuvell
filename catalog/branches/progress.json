@@ -284,7 +284,8 @@
       {
         "dexNo": 8530,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8530.webp",
-        "anchor_text": "真獣神化：夢世界の「便利屋」メビウス"
+        "anchor_text": "真獣神化：夢世界の「便利屋」メビウス",
+        "icon": "catalog/branches/8530.webp"
       },
       {
         "dexNo": 8529,

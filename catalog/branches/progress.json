@@ -290,7 +290,8 @@
       {
         "dexNo": 8529,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8529.webp",
-        "anchor_text": "真獣神化前：メビウス"
+        "anchor_text": "真獣神化前：メビウス",
+        "icon": "catalog/branches/8529.webp"
       }
     ]
   }

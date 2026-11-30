@@ -1,0 +1,33 @@
+name: Build character readings
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-readings.yml'
+      - 'scripts/build_readings.py'
+      - 'catalog/reading-overrides.json'
+permissions:
+  contents: write
+concurrency:
+  group: build-readings
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install sudachipy sudachidict_core
+      - run: python scripts/build_readings.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog/readings.json catalog/readings-review.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate character search readings'
+            git pull --rebase
+            git push
+          fi

@@ -98,7 +98,8 @@
       {
         "dexNo": 9068,
         "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/9068.webp",
-        "anchor_text": "獣神化：ミライ：セキュリティAI"
+        "anchor_text": "獣神化：ミライ：セキュリティAI",
+        "icon": "catalog/branches/9068.webp"
       },
       {
         "dexNo": 9067,

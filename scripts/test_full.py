@@ -22,6 +22,16 @@ class FullTests(unittest.TestCase):
             records,errors=parse(modified,'https://example.com/')
             self.assertFalse(errors)
             self.assertEqual(next(r for r in records if r['dexNo']==8681)['battleType'],kind)
+    def test_true_evolution_without_lv_max(self):
+        html = """<h3 id="f9530">真獣神化：テスト</h3><div class="msl-form">
+        <div class="msl-form__basic">""" + ''.join('<span class="msl-tag">'+x+'</span>' for x in ('No.9530','闇','亜人','貫通','超バランス','★6')) + """</div>
+        <table class="msl-table--stats"><tr><th>Lv120</th><td>22206</td><td>17292</td><td>258.23</td></tr><tr><th>タス最大値</th><td>4900</td><td>8025</td><td>122.4</td></tr></table>
+        <table><tr><th>アビリティ</th><td>テスト</td></tr><tr><th>ストライクショット</th><td>テスト</td></tr><tr><th>友情コンボ</th><td>テスト</td></tr></table></div>"""
+        records, errors = parse(html,'https://example.com/')
+        self.assertFalse(errors)
+        self.assertFalse(records[0]['issues'])
+        self.assertEqual(records[0]['statAvailability']['Lv極'],'not_listed')
+        self.assertEqual(records[0]['statsWithTasu']['Lv120']['attack'],'25317')
     def test_bad_html(self):
         records,errors=parse('<html>error</html>','https://example.com/')
         self.assertFalse(records)

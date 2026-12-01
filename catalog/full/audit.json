@@ -1,6 +1,8 @@
 {
   "total": 3986,
-  "missing": 3776,
+  "missing": 3768,
   "invalidSource": 0,
-  "pages": 3938
+  "pages": 3938,
+  "pendingPages": 3725,
+  "reviewPages": 27
 }

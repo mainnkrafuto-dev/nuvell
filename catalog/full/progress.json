@@ -1,8 +1,8 @@
 {
-  "enabled": false,
+  "enabled": true,
   "notBefore": 0,
   "failures": 0,
-  "nextRequestAt": 1796085995.4198887,
+  "nextRequestAt": 1796087062.6292162,
   "lastError": "parse review required: https://game.technophere.com/monst/char/9548/",
   "retryAfter": null,
   "stoppedAt": 1796085908.3448775,

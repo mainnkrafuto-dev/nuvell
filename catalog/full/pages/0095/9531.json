@@ -1,0 +1,41 @@
+{
+  "url": "https://game.technophere.com/monst/char/9531/",
+  "expected": [
+    9532,
+    9533
+  ],
+  "observed": [
+    9531
+  ],
+  "missing": [
+    9532,
+    9533
+  ],
+  "errors": [
+    {
+      "dexNo": 9532,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.9532",
+        "光",
+        "亜人",
+        "貫通",
+        "超砲撃",
+        "★6"
+      ]
+    },
+    {
+      "dexNo": 9533,
+      "reason": "invalid basic tags",
+      "tags": [
+        "No.9533",
+        "光",
+        "亜人",
+        "貫通",
+        "超砲撃",
+        "★6"
+      ]
+    }
+  ],
+  "complete": false
+}

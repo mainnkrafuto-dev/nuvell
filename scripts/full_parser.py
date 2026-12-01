@@ -24,7 +24,7 @@ def parse(html, url):
             continue
         seen.add(n)
         tags = [x.get_text(strip=True) for x in form.select('.msl-form__basic .msl-tag')]
-        if len(tags) != 6 or tags[0] != f'No.{n}' or tags[1] not in ('火','水','木','光','闇') or tags[3] not in ('反射','貫通') or tags[4] not in ('バランス','パワー','スピード','砲撃'):
+        if len(tags) != 6 or tags[0] != f'No.{n}' or tags[1] not in ('火','水','木','光','闇') or tags[3] not in ('反射','貫通') or tags[4] not in ('バランス','パワー','スピード','砲撃','超バランス','超パワー','超スピード','超砲撃'):
             errors.append({'dexNo': n, 'reason': 'invalid basic tags', 'tags': tags})
             continue
         heading = h.get_text(' ', strip=True)

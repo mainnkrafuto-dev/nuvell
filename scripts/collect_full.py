@@ -81,6 +81,7 @@ def main():
         pending = [(n,ns) for n,ns in pages.items() if not (read(STORE.page_path(n),{}) or {}).get('complete')]
         if pending:
             net.load_policy()
+        consecutive = 0
         for n,ns in pending:
             url = f'https://game.technophere.com/monst/char/{n}/'
             response = net.fetch(url)
@@ -91,12 +92,14 @@ def main():
             write(STORE.page_path(n),report)
             audit()
             checkpoint()
-            if not report['complete']:
+            consecutive = consecutive + 1 if not report['complete'] else 0
+            if consecutive >= 3 or not report['observed']:
                 net.state['enabled'] = False
-                net.stop('parse review required: '+url,86400)
+                net.stop('systemic parse review required: '+url,0)
         missing = audit()
         net.state['enabled'] = False
         net.state['complete'] = not missing
+        net.state['reviewRequired'] = bool(missing)
         STORE.save_state(net.state)
     except StopCollection as exc:
         print(str(exc),flush=True)

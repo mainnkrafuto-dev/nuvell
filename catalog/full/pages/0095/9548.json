@@ -4,24 +4,12 @@
     9549
   ],
   "observed": [
-    9548
+    9548,
+    9549
   ],
   "missing": [
     9549
   ],
-  "errors": [
-    {
-      "dexNo": 9549,
-      "reason": "invalid basic tags",
-      "tags": [
-        "No.9549",
-        "闇",
-        "亜人",
-        "貫通",
-        "超バランス",
-        "★6"
-      ]
-    }
-  ],
+  "errors": [],
   "complete": false
 }

@@ -60,6 +60,24 @@ def main():
         if cached.exists() and not STORE.page_path(n).exists():
             report = ingest(cached.read_text(encoding='utf-8'),f'https://game.technophere.com/monst/char/{n}/',expected)
             write(STORE.page_path(n),report)
+    # Revalidate only the specific previously misclassified stored records.
+    for n,expected in pages.items():
+        report = read(STORE.page_path(n))
+        if not report:
+            continue
+        for dex in report.get('observed',[]):
+            record = read(STORE.character_path(dex))
+            if not record:
+                continue
+            stats = record.get('stats',{})
+            if record.get('formation') == '真獣神化' and 'Lv120' in stats and 'タス最大値' in stats:
+                issues = record.get('issues',[])
+                if 'missing stat: Lv極' in issues:
+                    record['issues'] = [x for x in issues if x != 'missing stat: Lv極']
+                    STORE.put(record)
+        report['missing'] = [dex for dex in expected if not (read(STORE.character_path(dex)) or {}).get('stats') or (read(STORE.character_path(dex)) or {}).get('issues')]
+        report['complete'] = not report['missing'] and not report['errors'] and bool(report['observed'])
+        write(STORE.page_path(n),report)
     def audit():
         missing = []
         for n in target:
@@ -69,7 +87,7 @@ def main():
         for bucket in sorted({n//100 for n in target}):
             write(STORE.root/'audit'/f'{bucket:04d}.json',{'missing':[n for n in missing if n//100==bucket],
                   'invalidSource':[n for n in invalid if n//100==bucket]})
-        write(STORE.root/'audit.json',{'total':len(target),'missing':len(missing),'invalidSource':len(invalid),'pages':len(pages)})
+        write(STORE.root/'audit.json',{'total':len(target),'missing':len(missing),'invalidSource':len(invalid),'pages':len(pages),'pendingPages':sum(not STORE.page_path(n).exists() for n in pages),'reviewPages':sum(1 for n in pages if STORE.page_path(n).exists() and not (read(STORE.page_path(n)) or {}).get('complete'))})
         return missing
     audit()
     if args.offline:
@@ -78,7 +96,7 @@ def main():
         return
     net = Network(STORE,checkpoint,time.time()+4*3600)
     try:
-        pending = [(n,ns) for n,ns in pages.items() if not (read(STORE.page_path(n),{}) or {}).get('complete')]
+        pending = [(n,ns) for n,ns in pages.items() if not STORE.page_path(n).exists()]
         if pending:
             net.load_policy()
         consecutive = 0
@@ -92,8 +110,8 @@ def main():
             write(STORE.page_path(n),report)
             audit()
             checkpoint()
-            consecutive = consecutive + 1 if not report['complete'] else 0
-            if consecutive >= 3 or not report['observed']:
+            consecutive = consecutive + 1 if not report['observed'] else 0
+            if not report['observed']:
                 net.state['enabled'] = False
                 net.stop('systemic parse review required: '+url,0)
         missing = audit()

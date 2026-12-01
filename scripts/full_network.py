@@ -31,7 +31,7 @@ class Network:
         self.session = requests.Session()
         self.session.headers['User-Agent'] = AGENT
         self.policy = None
-        self.interval = 90
+        self.interval = 80
         self.started = time.time()
         self.count = 0
 
@@ -84,7 +84,7 @@ class Network:
             self.stop('robots unavailable',3600)
         delay = self.policy.crawl_delay(AGENT)
         rate = self.policy.request_rate(AGENT)
-        self.interval = max(90, delay or 0, rate.seconds/rate.requests if rate and rate.requests else 0)
+        self.interval = max(80, delay or 0, rate.seconds/rate.requests if rate and rate.requests else 0)
         self.state['nextRequestAt'] = max(self.state.get('nextRequestAt',0),time.time()+self.interval)
         self.storage.save_state(self.state)
         self.checkpoint()

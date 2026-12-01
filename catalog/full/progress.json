@@ -1,6 +1,11 @@
 {
-  "enabled": true,
-  "notBefore": 0,
+  "enabled": false,
+  "notBefore": 1796172308.3448708,
   "failures": 0,
-  "nextRequestAt": 1796085995.4198887
+  "nextRequestAt": 1796085995.4198887,
+  "lastError": "parse review required: https://game.technophere.com/monst/char/9548/",
+  "retryAfter": null,
+  "stoppedAt": 1796085908.3448775,
+  "requestCount": 22,
+  "elapsed": 2176.4696955680847
 }

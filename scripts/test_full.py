@@ -15,6 +15,13 @@ class FullTests(unittest.TestCase):
         self.assertEqual(by[8681]['statsWithTasu']['Lv120']['attack'],'40219')
         self.assertEqual(by[8681]['race'],'神')
         self.assertFalse(by[8681]['issues'])
+    def test_super_types(self):
+        html=Path('catalog/branches/8680.html').read_text(encoding='utf-8')
+        for kind in ('超バランス','超パワー','超スピード','超砲撃'):
+            modified=html.replace('>砲撃<','>'+kind+'<')
+            records,errors=parse(modified,'https://example.com/')
+            self.assertFalse(errors)
+            self.assertEqual(next(r for r in records if r['dexNo']==8681)['battleType'],kind)
     def test_bad_html(self):
         records,errors=parse('<html>error</html>','https://example.com/')
         self.assertFalse(records)

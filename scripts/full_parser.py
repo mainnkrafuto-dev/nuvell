@@ -59,7 +59,8 @@ def parse(html, url):
                              'lines': [{'text': x.get_text(' ', strip=True), 'annotations': [y.get_text(strip=True) for y in x.select('small')]} for x in td.select('.msl-line')]}
                     record['abilityRows'].setdefault(label, []).append(entry)
             record['tables'].append({'classes': table.get('class', []), 'rows': raw})
-        for label in ('Lv極','タス最大値'):
+        required = ('Lv120','タス最大値') if formation == '真獣神化' else ('Lv極',) if formation in ('進化前','真獣神化前') else ('Lv極','タス最大値')
+        for label in required:
             if label not in record['stats']:
                 record['issues'].append('missing stat: '+label)
         for label in ('アビリティ','ストライクショット','友情コンボ'):
@@ -67,6 +68,7 @@ def parse(html, url):
                 record['issues'].append('missing row: '+label)
         if formation in ('獣神化','獣神化・改','真獣神化') and 'Lv120' not in record['stats']:
             record['issues'].append('missing Lv120')
+        record['statAvailability'] = {label: ('present' if label in record['stats'] else 'required_missing' if label in required or (label == 'Lv120' and formation in ('獣神化','獣神化・改','真獣神化')) else 'not_listed') for label in ('Lv極','Lv120','タス最大値')}
         record['statsWithTasu'] = {}
         tasu = record['stats'].get('タス最大値')
         if tasu:

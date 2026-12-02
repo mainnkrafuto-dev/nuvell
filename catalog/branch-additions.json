@@ -1431,7 +1431,7 @@
     {
       "dexNo": 8195,
       "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8195.webp",
-      "icon": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8195.webp",
+      "icon": "catalog/branches/8195.webp",
       "anchor_text": "獣神化・改：笑顔を釣り上げし笑福神 えびす",
       "name": "えびす",
       "groupName": "えびす",

@@ -1427,6 +1427,37 @@
         "転送壁",
         "減速床"
       ]
+    },
+    {
+      "dexNo": 8195,
+      "image_source": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8195.webp",
+      "icon": "https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/8195.webp",
+      "anchor_text": "獣神化・改：笑顔を釣り上げし笑福神 えびす",
+      "name": "えびす",
+      "groupName": "えびす",
+      "formation": "獣神化・改",
+      "source_url": "https://game.technophere.com/monst/char/5862/#f8195",
+      "existingDexNo": 9106,
+      "element": "火",
+      "race": "神",
+      "shot": "貫通",
+      "battleType": "超バランス",
+      "rarity": "★6",
+      "gimmickKeys": [
+        "damage-wall",
+        "mine",
+        "magic-circle",
+        "deceleration-wall"
+      ],
+      "category": "gacha",
+      "subtype": "limited",
+      "classificationStatus": "user_confirmed",
+      "gimmicks": [
+        "ダメージウォール",
+        "地雷",
+        "魔法陣",
+        "減速壁"
+      ]
     }
   ]
 }

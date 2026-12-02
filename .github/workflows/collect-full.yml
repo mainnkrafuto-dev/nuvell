@@ -7,8 +7,6 @@ on:
         type: choice
         options: [validate, start, stop, resume]
         default: validate
-  schedule:
-    - cron: '17 */6 * * *'
 permissions:
   contents: write
 concurrency:

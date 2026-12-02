@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 1796141308.5673041,
   "failures": 0,
   "nextRequestAt": 1796175384.9813747,
@@ -8,9 +8,9 @@
   "stoppedAt": null,
   "requestCount": 3,
   "elapsed": 191.49213528633118,
-  "status": "running",
+  "status": "stopped",
   "startedAt": 1796175111.1151855,
   "heartbeatAt": 1796175302.607317,
-  "endReason": null,
-  "endedAt": null
+  "endReason": "manual stop",
+  "endedAt": 1796175391.1752374
 }

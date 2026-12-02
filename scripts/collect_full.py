@@ -94,7 +94,10 @@ def main():
         return
     if not state.get('enabled') or time.time()<state.get('notBefore',0):
         return
-    net = Network(STORE,checkpoint,time.time()+4*3600)
+    net = Network(STORE,checkpoint,time.time()+350*60)
+    net.state.update(status='running', startedAt=time.time(), heartbeatAt=time.time(), requestCount=0, elapsed=0, lastError=None, endReason=None, endedAt=None, stoppedAt=None, retryAfter=None)
+    STORE.save_state(net.state)
+    checkpoint()
     try:
         pending = [(n,ns) for n,ns in pages.items() if not STORE.page_path(n).exists()]
         if pending:
@@ -120,8 +123,19 @@ def main():
         net.state['reviewRequired'] = bool(missing)
         STORE.save_state(net.state)
     except StopCollection as exc:
+        if net.state.get('status') == 'running':
+            net.state.update(status='waiting' if str(exc)=='time budget exhausted' else 'stopped', endReason=str(exc), endedAt=time.time())
+            if str(exc)!='time budget exhausted':
+                net.state['enabled']=False
         print(str(exc),flush=True)
+    except Exception as exc:
+        net.state.update(status='error', endReason=type(exc).__name__, endedAt=time.time())
+        raise
     finally:
+        if net.state.get('complete') or net.state.get('reviewRequired') and not net.state.get('enabled') and net.state.get('status')=='running':
+            net.state.update(status='complete' if net.state.get('complete') else 'review', endedAt=time.time(), endReason='collection finished')
+        net.state.update(requestCount=net.count, elapsed=time.time()-net.started)
+        STORE.save_state(net.state)
         audit()
         checkpoint()
 

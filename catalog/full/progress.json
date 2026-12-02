@@ -1,16 +1,16 @@
 {
-  "enabled": false,
+  "enabled": true,
   "notBefore": 1796141308.5673041,
   "failures": 0,
   "nextRequestAt": 1796175384.9813747,
   "lastError": null,
   "retryAfter": null,
   "stoppedAt": null,
-  "requestCount": 3,
-  "elapsed": 191.49213528633118,
-  "status": "stopped",
-  "startedAt": 1796175111.1151855,
-  "heartbeatAt": 1796175302.607317,
-  "endReason": "manual stop",
-  "endedAt": 1796175391.1752374
+  "requestCount": 0,
+  "elapsed": 0,
+  "status": "running",
+  "startedAt": 1796177796.4108644,
+  "heartbeatAt": 1796177796.4108646,
+  "endReason": null,
+  "endedAt": null
 }

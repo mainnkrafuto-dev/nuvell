@@ -36,7 +36,7 @@ class Network:
         self.count = 0
 
     def stop(self, reason, delay, retry=None):
-        self.state.update(notBefore=max(self.state.get('notBefore',0), time.time()+delay),
+        self.state.update(status='cooldown' if delay and self.state.get('enabled') else 'stopped', endedAt=time.time(), endReason=reason, notBefore=max(self.state.get('notBefore',0), time.time()+delay),
                           lastError=reason, retryAfter=retry, stoppedAt=time.time(),
                           requestCount=self.count, elapsed=time.time()-self.started)
         self.storage.save_state(self.state)
@@ -53,6 +53,7 @@ class Network:
         if time.time()+wait+60 >= self.deadline:
             raise StopCollection('time budget exhausted')
         time.sleep(wait)
+        self.state.update(status='running', heartbeatAt=time.time(), requestCount=self.count+1, elapsed=time.time()-self.started)
         self.state['nextRequestAt'] = time.time()+self.interval+random.uniform(0,30)
         self.storage.save_state(self.state)
         self.checkpoint()

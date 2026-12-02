@@ -17,7 +17,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 290
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,6 +42,9 @@ jobs:
           mode=os.environ['MODE']
           if mode in ('start','resume','stop'):
               state['enabled']=mode!='stop'
+              if mode=='stop':
+                  import time
+                  state.update(status='stopped', endReason='manual stop', endedAt=time.time())
               s.save_state(state)
           PY
       - name: Collect or validate

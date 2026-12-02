@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "notBefore": 1796141308.5673041,
   "failures": 0,
   "nextRequestAt": 1796181978.2663367,
@@ -8,9 +8,9 @@
   "stoppedAt": null,
   "requestCount": 44,
   "elapsed": 4072.4951395988464,
-  "status": "running",
+  "status": "stopped",
   "startedAt": 1796177796.4108644,
   "heartbeatAt": 1796181868.9060006,
-  "endReason": null,
+  "endReason": "paused for collector migration",
   "endedAt": null
 }

@@ -1,0 +1,1411 @@
+{
+  "status": "provisional",
+  "characters": [
+    {
+      "dexNo": 9306,
+      "expectedName": "アルセーヌ（MV）",
+      "displayName": "アルセーヌ(MV)"
+    },
+    {
+      "dexNo": 9303,
+      "expectedName": "ソロモン（MV）",
+      "displayName": "ソロモン(MV)"
+    },
+    {
+      "dexNo": 9283,
+      "expectedName": "メタトロン（サッカー）",
+      "displayName": "メタトロン(サッカー)"
+    },
+    {
+      "dexNo": 9282,
+      "expectedName": "サンダルフォン（サッカー）",
+      "displayName": "サンダルフォン(サッカー)"
+    },
+    {
+      "dexNo": 9286,
+      "expectedName": "ホラー",
+      "displayName": "ホラー(フラパ)"
+    },
+    {
+      "dexNo": 9288,
+      "expectedName": "ドライ",
+      "displayName": "ドライ(フラパ)"
+    },
+    {
+      "dexNo": 8558,
+      "expectedName": "ドゥームズデイ",
+      "displayName": "ドゥームズデイ(フラパ)"
+    },
+    {
+      "dexNo": 8560,
+      "expectedName": "クラフト",
+      "displayName": "クラフト(フラパ)"
+    },
+    {
+      "dexNo": 9305,
+      "expectedName": "アルセーヌ（新春）",
+      "displayName": "アルセーヌ(新春)"
+    },
+    {
+      "dexNo": 7477,
+      "expectedName": "ハレルヤ（新春）",
+      "displayName": "ハレルヤ(新春)"
+    },
+    {
+      "dexNo": 9287,
+      "expectedName": "ラブ",
+      "displayName": "ラブ(フラパ)"
+    },
+    {
+      "dexNo": 9284,
+      "expectedName": "オモイカネ",
+      "displayName": "オモイカネ(フラパ)"
+    },
+    {
+      "dexNo": 7847,
+      "expectedName": "桃源郷",
+      "displayName": "桃源郷(フラパ)"
+    },
+    {
+      "dexNo": 9285,
+      "expectedName": "ハービセル",
+      "displayName": "ハービセル(フラパ)"
+    },
+    {
+      "dexNo": 6735,
+      "expectedName": "アミダ（新春）",
+      "displayName": "アミダ(新春)"
+    },
+    {
+      "dexNo": 6719,
+      "expectedName": "ペテルギウス（クリスマス）",
+      "displayName": "ペテルギウス(クリスマス)"
+    },
+    {
+      "dexNo": 6716,
+      "expectedName": "メィリィ（クリスマス）",
+      "displayName": "メィリィ(クリスマス)"
+    },
+    {
+      "dexNo": 6714,
+      "expectedName": "エルザ（クリスマス）",
+      "displayName": "エルザ(クリスマス)"
+    },
+    {
+      "dexNo": 7121,
+      "expectedName": "極楽浄土",
+      "displayName": "極楽浄土(フラパ)"
+    },
+    {
+      "dexNo": 7848,
+      "expectedName": "立烏帽子",
+      "displayName": "立烏帽子(フラパ)"
+    },
+    {
+      "dexNo": 7117,
+      "expectedName": "朧木ロウラ",
+      "displayName": "朧木ロウラ(フラパ)"
+    },
+    {
+      "dexNo": 7120,
+      "expectedName": "ゼクス",
+      "displayName": "ゼクス(フラパ)"
+    },
+    {
+      "dexNo": 7849,
+      "expectedName": "ラルガメンテ",
+      "displayName": "ラルガメンテ(フラパ)"
+    },
+    {
+      "dexNo": 7846,
+      "expectedName": "ノイン",
+      "displayName": "ノイン(フラパ)"
+    },
+    {
+      "dexNo": 6383,
+      "expectedName": "フラパアフラマズダー",
+      "displayName": "アフラマズダー(フラパ)"
+    },
+    {
+      "dexNo": 9490,
+      "expectedName": "ビナー（新春）",
+      "displayName": "ビナー(新春)"
+    },
+    {
+      "dexNo": 8557,
+      "expectedName": "オド",
+      "displayName": "オド(フラパ)"
+    },
+    {
+      "dexNo": 7119,
+      "expectedName": "カウシーディヤ",
+      "displayName": "カウシーディヤ(フラパ)"
+    },
+    {
+      "dexNo": 9106,
+      "expectedName": "えびす",
+      "displayName": "えびす(12.5周年)"
+    },
+    {
+      "dexNo": 6381,
+      "expectedName": "フラパガロン",
+      "displayName": "ガロン(フラパ)"
+    },
+    {
+      "dexNo": 7850,
+      "expectedName": "アンフェア",
+      "displayName": "アンフェア(フラパ)"
+    },
+    {
+      "dexNo": 7118,
+      "expectedName": "カイリ",
+      "displayName": "カイリ(フラパ)"
+    },
+    {
+      "dexNo": 6382,
+      "expectedName": "フラパイグノー",
+      "displayName": "イグノー(フラパ)"
+    },
+    {
+      "dexNo": 5599,
+      "expectedName": "ドットテレシー＆パレシー",
+      "displayName": "ドットテレシー＆パレシー(フラパ)"
+    },
+    {
+      "dexNo": 8556,
+      "expectedName": "ディヴィジョン",
+      "displayName": "ディヴィジョン(フラパ)"
+    },
+    {
+      "dexNo": 6139,
+      "expectedName": "ホームズ（新春）",
+      "displayName": "ホームズ(新春)"
+    },
+    {
+      "dexNo": 7308,
+      "expectedName": "エクスカリバー（新春）",
+      "displayName": "エクスカリバー(新春)"
+    },
+    {
+      "dexNo": 5168,
+      "expectedName": "ルシファー＆カエサルMV",
+      "displayName": "ルシファー＆カエサル(MV)"
+    },
+    {
+      "dexNo": 8188,
+      "expectedName": "オペコMV",
+      "displayName": "オペコ(MV)"
+    },
+    {
+      "dexNo": 9146,
+      "expectedName": "ノアMV",
+      "displayName": "ノア(MV)"
+    },
+    {
+      "dexNo": 6379,
+      "expectedName": "フラパゲヘナ",
+      "displayName": "ゲヘナ(フラパ)"
+    },
+    {
+      "dexNo": 9302,
+      "expectedName": "ソロモン（新春）",
+      "displayName": "ソロモン(新春)"
+    },
+    {
+      "dexNo": 5818,
+      "expectedName": "モーセ（新春）",
+      "displayName": "モーセ(新春)"
+    },
+    {
+      "dexNo": 5049,
+      "expectedName": "フラパツララ",
+      "displayName": "ツララ(フラパ)"
+    },
+    {
+      "dexNo": 5045,
+      "expectedName": "フラパモリアーティ",
+      "displayName": "モリアーティ(フラパ)"
+    },
+    {
+      "dexNo": 8569,
+      "expectedName": "デビルズパンク（フラパ）",
+      "displayName": "デビルズパンク(フラパ)"
+    },
+    {
+      "dexNo": 6599,
+      "expectedName": "アリス（イースター）",
+      "displayName": "アリス(イースター)"
+    },
+    {
+      "dexNo": 6463,
+      "expectedName": "リコル（イースター）",
+      "displayName": "リコル(イースター)"
+    },
+    {
+      "dexNo": 8731,
+      "expectedName": "ザドキエル",
+      "displayName": "ザドキエル(イースター)"
+    },
+    {
+      "dexNo": 6359,
+      "expectedName": "ヴェルダンディ（イースター）",
+      "displayName": "ヴェルダンディ(イースター)"
+    },
+    {
+      "dexNo": 6408,
+      "expectedName": "ジキル＆ハイドMCG",
+      "displayName": "ジキル＆ハイド(MCG)"
+    },
+    {
+      "dexNo": 9006,
+      "expectedName": "キスキルリラMCG",
+      "displayName": "キスキルリラ(MCG)"
+    },
+    {
+      "dexNo": 5626,
+      "expectedName": "デッドラビッツMCG",
+      "displayName": "デッドラビッツ(MCG)"
+    },
+    {
+      "dexNo": 6257,
+      "expectedName": "テキーラMCG",
+      "displayName": "テキーラ(MCG)"
+    },
+    {
+      "dexNo": 6048,
+      "expectedName": "モンストローズMCG",
+      "displayName": "モンストローズ(MCG)"
+    },
+    {
+      "dexNo": 5204,
+      "expectedName": "胡喜媚（ストア）",
+      "displayName": "胡喜媚(ストア)"
+    },
+    {
+      "dexNo": 5047,
+      "expectedName": "フラパサキミタマ",
+      "displayName": "サキミタマ(フラパ)"
+    },
+    {
+      "dexNo": 5598,
+      "expectedName": "ドット風魔小太郎",
+      "displayName": "ドット風魔小太郎(フラパ)"
+    },
+    {
+      "dexNo": 8926,
+      "expectedName": "石川五右衛門（新春）",
+      "displayName": "石川五右衛門(新春)"
+    },
+    {
+      "dexNo": 7863,
+      "expectedName": "マナ（新春）",
+      "displayName": "マナ(新春)"
+    },
+    {
+      "dexNo": 6144,
+      "expectedName": "ジュリエット（クリスマス）",
+      "displayName": "ジュリエット(クリスマス)"
+    },
+    {
+      "dexNo": 8729,
+      "expectedName": "ラミエル",
+      "displayName": "ラミエル(クリスマス)"
+    },
+    {
+      "dexNo": 8727,
+      "expectedName": "カマエル",
+      "displayName": "カマエル(クリスマス)"
+    },
+    {
+      "dexNo": 6119,
+      "expectedName": "ベートーヴェン（クリスマス）",
+      "displayName": "ベートーヴェン(クリスマス)"
+    },
+    {
+      "dexNo": 7281,
+      "expectedName": "妲己（クリスマス）",
+      "displayName": "妲己(クリスマス)"
+    },
+    {
+      "dexNo": 8194,
+      "expectedName": "弁財天（クリスマス）",
+      "displayName": "弁財天(クリスマス)"
+    },
+    {
+      "dexNo": 7469,
+      "expectedName": "ミロク（クリスマス）",
+      "displayName": "ミロク(クリスマス)"
+    },
+    {
+      "dexNo": 7133,
+      "expectedName": "ルシファーMV",
+      "displayName": "ルシファー(MV)"
+    },
+    {
+      "dexNo": 8005,
+      "expectedName": "ウリエルMV",
+      "displayName": "ウリエル(MV)"
+    },
+    {
+      "dexNo": 7312,
+      "expectedName": "ガブリエルMV",
+      "displayName": "ガブリエル(MV)"
+    },
+    {
+      "dexNo": 7864,
+      "expectedName": "マナMV",
+      "displayName": "マナ(MV)"
+    },
+    {
+      "dexNo": 5620,
+      "expectedName": "服部半蔵MV",
+      "displayName": "服部半蔵(MV)"
+    },
+    {
+      "dexNo": 4167,
+      "expectedName": "フラパハクビ",
+      "displayName": "ハクビ(フラパ)"
+    },
+    {
+      "dexNo": 5596,
+      "expectedName": "ドットシュリンガーラ",
+      "displayName": "ドットシュリンガーラ(フラパ)"
+    },
+    {
+      "dexNo": 5468,
+      "expectedName": "リボン（フラパ）",
+      "displayName": "リボン(フラパ)"
+    },
+    {
+      "dexNo": 7859,
+      "expectedName": "Two for all（フラパ）",
+      "displayName": "Two for all(フラパ)"
+    },
+    {
+      "dexNo": 8002,
+      "expectedName": "背徳ピストルズ（フラパ）",
+      "displayName": "背徳ピストルズ(フラパ)"
+    },
+    {
+      "dexNo": 5040,
+      "expectedName": "疑心暗鬼（ストア）",
+      "displayName": "疑心暗鬼(ストア)"
+    },
+    {
+      "dexNo": 4170,
+      "expectedName": "フラパ玉藻前",
+      "displayName": "玉藻前(フラパ)"
+    },
+    {
+      "dexNo": 3917,
+      "expectedName": "エキドナ（ストア）",
+      "displayName": "エキドナ(ストア)"
+    },
+    {
+      "dexNo": 4168,
+      "expectedName": "フラパホールズ",
+      "displayName": "ホールズ(フラパ)"
+    },
+    {
+      "dexNo": 6901,
+      "expectedName": "織田信長X（バレンタイン）",
+      "displayName": "織田信長X(バレンタイン)"
+    },
+    {
+      "dexNo": 6903,
+      "expectedName": "織田信長（バレンタイン）",
+      "displayName": "織田信長(バレンタイン)"
+    },
+    {
+      "dexNo": 9201,
+      "expectedName": "ヒカリ（バレンタイン）",
+      "displayName": "ヒカリ(バレンタイン)"
+    },
+    {
+      "dexNo": 9551,
+      "expectedName": "蒲公英（バレンタイン）",
+      "displayName": "蒲公英(バレンタイン)"
+    },
+    {
+      "dexNo": 9163,
+      "expectedName": "ノンノ（バレンタイン）",
+      "displayName": "ノンノ(バレンタイン)"
+    },
+    {
+      "dexNo": 3457,
+      "expectedName": "エレシュキガルSP",
+      "displayName": "エレシュキガルSP(フラパ)"
+    },
+    {
+      "dexNo": 3097,
+      "expectedName": "エスカトロジー（新春）",
+      "displayName": "エスカトロジー(新春)"
+    },
+    {
+      "dexNo": 8280,
+      "expectedName": "パンドラ（新春）",
+      "displayName": "パンドラ(新春)"
+    },
+    {
+      "dexNo": 8008,
+      "expectedName": "ノストラダムス（新春）",
+      "displayName": "ノストラダムス(新春)"
+    },
+    {
+      "dexNo": 5906,
+      "expectedName": "モーツァルト（クリスマス）",
+      "displayName": "モーツァルト(クリスマス)"
+    },
+    {
+      "dexNo": 8419,
+      "expectedName": "クレオパトラ（クリスマス）",
+      "displayName": "クレオパトラ(クリスマス)"
+    },
+    {
+      "dexNo": 8186,
+      "expectedName": "グィネヴィア（クリスマス）",
+      "displayName": "グィネヴィア(クリスマス)"
+    },
+    {
+      "dexNo": 6730,
+      "expectedName": "ミカエル（クリスマス）",
+      "displayName": "ミカエル(クリスマス)"
+    },
+    {
+      "dexNo": 4217,
+      "expectedName": "ネオン（ストア）",
+      "displayName": "ネオン(ストア)"
+    },
+    {
+      "dexNo": 4011,
+      "expectedName": "アルマゲドン（イースター）",
+      "displayName": "アルマゲドン(イースター)"
+    },
+    {
+      "dexNo": 2967,
+      "expectedName": "アクセラレータ（闇）",
+      "displayName": "アクセラレータ(闇)"
+    },
+    {
+      "dexNo": 3573,
+      "expectedName": "ヤクシニー（ストア）",
+      "displayName": "ヤクシニー(ストア)"
+    },
+    {
+      "dexNo": 6225,
+      "expectedName": "ジャンヌダルク（夏限定）",
+      "displayName": "ジャンヌダルク(夏)"
+    },
+    {
+      "dexNo": 8650,
+      "expectedName": "レンブラント(夏限定)",
+      "displayName": "レンブラント(夏)"
+    },
+    {
+      "dexNo": 5008,
+      "expectedName": "マーリン（夏限定）",
+      "displayName": "マーリン(夏)"
+    },
+    {
+      "dexNo": 9345,
+      "expectedName": "ランスロット",
+      "displayName": "ランスロット(夏)"
+    },
+    {
+      "dexNo": 9343,
+      "expectedName": "ランスロットX",
+      "displayName": "ランスロットX(夏)"
+    },
+    {
+      "dexNo": 4171,
+      "expectedName": "フラパカナン",
+      "displayName": "カナン(フラパ)"
+    },
+    {
+      "dexNo": 2758,
+      "expectedName": "フラパかまいたち",
+      "displayName": "かまいたち(フラパ)"
+    },
+    {
+      "dexNo": 2757,
+      "expectedName": "フラパスキュラ",
+      "displayName": "スキュラ(フラパ)"
+    },
+    {
+      "dexNo": 2756,
+      "expectedName": "フラパギガマンティス",
+      "displayName": "ギガマンティス(フラパ)"
+    },
+    {
+      "dexNo": 2755,
+      "expectedName": "フラパバアル",
+      "displayName": "バアル(フラパ)"
+    },
+    {
+      "dexNo": 3456,
+      "expectedName": "エルドラドSP",
+      "displayName": "エルドラドSP(フラパ)"
+    },
+    {
+      "dexNo": 4569,
+      "expectedName": "ケサランパサラン（ストア）",
+      "displayName": "ケサランパサラン(ストア)"
+    },
+    {
+      "dexNo": 6990,
+      "expectedName": "ワルプルギス",
+      "displayName": "ワルプルギス(バレンタイン)"
+    },
+    {
+      "dexNo": 3455,
+      "expectedName": "マグメルSP",
+      "displayName": "マグメルSP(フラパ)"
+    },
+    {
+      "dexNo": 3453,
+      "expectedName": "みくもSP",
+      "displayName": "みくもSP(フラパ)"
+    },
+    {
+      "dexNo": 5046,
+      "expectedName": "フラパ蓬莱",
+      "displayName": "蓬莱(フラパ)"
+    },
+    {
+      "dexNo": 7311,
+      "expectedName": "ガブリエル（新春）",
+      "displayName": "ガブリエル(新春)"
+    },
+    {
+      "dexNo": 7132,
+      "expectedName": "ルシファー（新春）",
+      "displayName": "ルシファー(新春)"
+    },
+    {
+      "dexNo": 5978,
+      "expectedName": "宮本武蔵（クリスマス）",
+      "displayName": "宮本武蔵(クリスマス)"
+    },
+    {
+      "dexNo": 7461,
+      "expectedName": "コルセア（クリスマス）",
+      "displayName": "コルセア(クリスマス)"
+    },
+    {
+      "dexNo": 8922,
+      "expectedName": "ラファエル（クリスマス）",
+      "displayName": "ラファエル(クリスマス)"
+    },
+    {
+      "dexNo": 9493,
+      "expectedName": "ダルタニャン（クリスマス）",
+      "displayName": "ダルタニャン(クリスマス)"
+    },
+    {
+      "dexNo": 2360,
+      "expectedName": "エポカ",
+      "displayName": "エポカ(MV)"
+    },
+    {
+      "dexNo": 6596,
+      "expectedName": "アーサーMV",
+      "displayName": "アーサー(MV)"
+    },
+    {
+      "dexNo": 5467,
+      "expectedName": "リボンMV",
+      "displayName": "リボン(MV)"
+    },
+    {
+      "dexNo": 7138,
+      "expectedName": "天草四郎MV",
+      "displayName": "天草四郎(MV)"
+    },
+    {
+      "dexNo": 7889,
+      "expectedName": "ナポレオンMV",
+      "displayName": "ナポレオン(MV)"
+    },
+    {
+      "dexNo": 5087,
+      "expectedName": "坂本龍馬MV",
+      "displayName": "坂本龍馬(MV)"
+    },
+    {
+      "dexNo": 2354,
+      "expectedName": "オルタナティブドラゴン",
+      "displayName": "オルタナティブドラゴン(MV)"
+    },
+    {
+      "dexNo": 3454,
+      "expectedName": "司馬懿SP",
+      "displayName": "司馬懿SP(フラパ)"
+    },
+    {
+      "dexNo": 6628,
+      "expectedName": "クーフーリン（ハロウィン）",
+      "displayName": "クーフーリン(ハロウィン)"
+    },
+    {
+      "dexNo": 6732,
+      "expectedName": "シンドバッド（ハロウィン）",
+      "displayName": "シンドバッド(ハロウィン)"
+    },
+    {
+      "dexNo": 8576,
+      "expectedName": "アポロX",
+      "displayName": "アポロX(ハロウィン)"
+    },
+    {
+      "dexNo": 8574,
+      "expectedName": "アポロ",
+      "displayName": "アポロ(ハロウィン)"
+    },
+    {
+      "dexNo": 7690,
+      "expectedName": "ナイチンゲール",
+      "displayName": "ナイチンゲール(イースター)"
+    },
+    {
+      "dexNo": 5048,
+      "expectedName": "フラパエデン",
+      "displayName": "エデン(フラパ)"
+    },
+    {
+      "dexNo": 4169,
+      "expectedName": "フラパシャンバラ",
+      "displayName": "シャンバラ(フラパ)"
+    },
+    {
+      "dexNo": 3098,
+      "expectedName": "ミスタイプ（ストア）",
+      "displayName": "ミスタイプ(ストア)"
+    },
+    {
+      "dexNo": 2910,
+      "expectedName": "カイ（ストア）",
+      "displayName": "カイ(ストア)"
+    },
+    {
+      "dexNo": 5597,
+      "expectedName": "ドットニライカナイ",
+      "displayName": "ドットニライカナイ(フラパ)"
+    },
+    {
+      "dexNo": 3620,
+      "expectedName": "アヴァロンSP",
+      "displayName": "アヴァロンSP(描き下ろし)"
+    },
+    {
+      "dexNo": 2860,
+      "expectedName": "マリーダ（ストア）",
+      "displayName": "マリーダ(ストア)"
+    },
+    {
+      "dexNo": 9038,
+      "expectedName": "桜",
+      "displayName": "桜(描き下ろし)"
+    },
+    {
+      "dexNo": 6380,
+      "expectedName": "フラパ毘沙門天",
+      "displayName": "毘沙門天(フラパ)"
+    },
+    {
+      "dexNo": 5600,
+      "expectedName": "ドットツクヨミ",
+      "displayName": "ドットツクヨミ(フラパ)"
+    },
+    {
+      "dexNo": 5332,
+      "expectedName": "アテナ",
+      "displayName": "アテナ(バレンタイン)"
+    },
+    {
+      "dexNo": 3820,
+      "expectedName": "オリガ（ストア）",
+      "displayName": "オリガ(ストア)"
+    },
+    {
+      "dexNo": 7862,
+      "expectedName": "マナ（新春）",
+      "displayName": "マナ(新春)"
+    },
+    {
+      "dexNo": 5625,
+      "expectedName": "デッドラビッツMCG",
+      "displayName": "デッドラビッツ(MCG)"
+    },
+    {
+      "dexNo": 5817,
+      "expectedName": "モーセ（新春）",
+      "displayName": "モーセ(新春)"
+    }
+  ],
+  "review": [
+    {
+      "dexNo": 8559,
+      "actual": "オオクチノマカミ",
+      "requested": {
+        "name": "オオクチノカミ",
+        "tag": "フラパ"
+      }
+    },
+    {
+      "dexNo": 6901,
+      "actual": "織田信長X（バレンタイン）",
+      "requested": {
+        "name": "ノブナガX",
+        "tag": "バレンタイン"
+      }
+    },
+    {
+      "dexNo": 6903,
+      "actual": "織田信長（バレンタイン）",
+      "requested": {
+        "name": "ノブナガ",
+        "tag": "バレンタイン"
+      }
+    },
+    {
+      "dexNo": 3742,
+      "actual": "光ムラサメ",
+      "requested": {
+        "name": "村雨",
+        "tag": "セーラームーン"
+      }
+    }
+  ],
+  "missing": [
+    {
+      "dexNo": 2272,
+      "name": "アポロ",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 3268,
+      "name": "アポロ",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 5850,
+      "name": "アポロ",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 2273,
+      "name": "アポロX",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 3271,
+      "name": "アポロX",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 5852,
+      "name": "アポロX",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 2274,
+      "name": "シンドバッド",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 4092,
+      "name": "シンドバッド",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 2275,
+      "name": "クー・フーリン",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 2973,
+      "name": "クー・フーリン",
+      "tag": "ハロウィン"
+    },
+    {
+      "dexNo": 2390,
+      "name": "ラファエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5980,
+      "name": "ラファエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 2389,
+      "name": "ダルタニャン",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3140,
+      "name": "ダルタニャン",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 6392,
+      "name": "ダルタニャン",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 2391,
+      "name": "コルセア",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 4094,
+      "name": "コルセア",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 2392,
+      "name": "宮本武蔵",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3079,
+      "name": "ミカエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3080,
+      "name": "グィネヴィア",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3081,
+      "name": "グィネヴィア",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5245,
+      "name": "グィネヴィア",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3082,
+      "name": "クレオパトラ",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5668,
+      "name": "クレオパトラ",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3083,
+      "name": "モーツァルト",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3772,
+      "name": "ミロク",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3773,
+      "name": "ミロク",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 4588,
+      "name": "ミロク",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3774,
+      "name": "弁財天",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3775,
+      "name": "弁財天",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5054,
+      "name": "弁財天",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5056,
+      "name": "弁財天",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3776,
+      "name": "妲己",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3802,
+      "name": "ベートーヴェン",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3803,
+      "name": "カマエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3804,
+      "name": "カマエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5611,
+      "name": "カマエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3805,
+      "name": "ラミエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3806,
+      "name": "ラミエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 5613,
+      "name": "ラミエル",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 3807,
+      "name": "ジュリエット",
+      "tag": "クリスマス"
+    },
+    {
+      "dexNo": 2400,
+      "name": "ルシファー",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 3483,
+      "name": "ルシファー",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 2401,
+      "name": "ガブリエル",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 4186,
+      "name": "ガブリエル",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 3814,
+      "name": "マナ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 5059,
+      "name": "マナ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 3815,
+      "name": "マナ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 5060,
+      "name": "マナ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 4517,
+      "name": "モーセ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 4518,
+      "name": "モーセ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 4519,
+      "name": "ソロモン",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 4520,
+      "name": "ソロモン",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 6400,
+      "name": "ソロモン",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 6401,
+      "name": "ソロモン",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 5255,
+      "name": "エクスカリバー",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 5256,
+      "name": "エクスカリバー",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 5257,
+      "name": "ホームズ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 5258,
+      "name": "ホームズ",
+      "tag": "新春"
+    },
+    {
+      "dexNo": 2475,
+      "name": "アテナ",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 3177,
+      "name": "ノンノ",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 5282,
+      "name": "ノンノ",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 3178,
+      "name": "蒲公英",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 6069,
+      "name": "蒲公英",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 3179,
+      "name": "ヒカリ",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 6017,
+      "name": "ヒカリ",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 3180,
+      "name": "ノブナガ",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 3181,
+      "name": "ノブナガX",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 3890,
+      "name": "ワルプルギス",
+      "tag": "バレンタイン"
+    },
+    {
+      "dexNo": 2830,
+      "name": "ランスロットX",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 6587,
+      "name": "ランスロットX",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 2831,
+      "name": "ランスロット",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 6591,
+      "name": "ランスロット",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 2832,
+      "name": "マーリン",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 2833,
+      "name": "レンブラント",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 2834,
+      "name": "レンブラント",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 4966,
+      "name": "レンブラント",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 2835,
+      "name": "ジャンヌダルク",
+      "tag": "夏"
+    },
+    {
+      "dexNo": 4010,
+      "name": "ヴェルダンディ",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 4012,
+      "name": "ザドキエル",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 4013,
+      "name": "ザドキエル",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 5615,
+      "name": "ザドキエル",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 4014,
+      "name": "リコル",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 4015,
+      "name": "アリス",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 4009,
+      "name": "ナイチンゲール",
+      "tag": "イースター"
+    },
+    {
+      "dexNo": 2355,
+      "name": "坂本龍馬",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 2356,
+      "name": "ナポレオン",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3518,
+      "name": "ナポレオン",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 4948,
+      "name": "ナポレオン",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 2357,
+      "name": "天草四郎",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3384,
+      "name": "天草四郎",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 2358,
+      "name": "リボン",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 2359,
+      "name": "アーサー",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3623,
+      "name": "アーサー",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3648,
+      "name": "ルシファー",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3647,
+      "name": "ウリエル",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 4895,
+      "name": "ウリエル",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3645,
+      "name": "マナ",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 5061,
+      "name": "マナ",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 5166,
+      "name": "ノア",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 5167,
+      "name": "オペコ",
+      "tag": "MV"
+    },
+    {
+      "dexNo": 3976,
+      "name": "キスキルリラ",
+      "tag": "MCG"
+    },
+    {
+      "dexNo": 5867,
+      "name": "キスキルリラ",
+      "tag": "MCG"
+    },
+    {
+      "dexNo": 2110,
+      "name": "桜",
+      "tag": "描き下ろし"
+    },
+    {
+      "dexNo": 5416,
+      "name": "桜",
+      "tag": "描き下ろし"
+    },
+    {
+      "dexNo": 3445,
+      "name": "背徳ピストルズ",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 3446,
+      "name": "背徳ピストルズ",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 5361,
+      "name": "背徳ピストルズ",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 3447,
+      "name": "Two for all",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 3448,
+      "name": "Two for all",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 4741,
+      "name": "Two for all",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 3449,
+      "name": "リボン",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 4178,
+      "name": "デビルズパンク",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 4179,
+      "name": "デビルズパンク",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 5609,
+      "name": "デビルズパンク",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 2754,
+      "name": "イザナミ",
+      "tag": "フラパ"
+    },
+    {
+      "dexNo": 3739,
+      "name": "卑弥呼",
+      "tag": "セーラームーン"
+    },
+    {
+      "dexNo": 3740,
+      "name": "蓬莱",
+      "tag": "セーラームーン"
+    },
+    {
+      "dexNo": 3741,
+      "name": "茨木童子",
+      "tag": "セーラームーン"
+    },
+    {
+      "dexNo": 3743,
+      "name": "アリス",
+      "tag": "セーラームーン"
+    },
+    {
+      "dexNo": 3744,
+      "name": "黄泉",
+      "tag": "セーラームーン"
+    },
+    {
+      "dexNo": 893,
+      "name": "ラファエル",
+      "tag": "通常"
+    },
+    {
+      "dexNo": 894,
+      "name": "ラファエル",
+      "tag": "通常"
+    },
+    {
+      "dexNo": 895,
+      "name": "ラファエル",
+      "tag": "通常"
+    },
+    {
+      "dexNo": 1929,
+      "name": "ラファエル",
+      "tag": "通常"
+    },
+    {
+      "dexNo": 5979,
+      "name": "ラファエル",
+      "tag": "通常"
+    }
+  ]
+}

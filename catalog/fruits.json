@@ -1,0 +1,1739 @@
+{
+  "schema": 1,
+  "status": "provisional",
+  "source": "繁体字 fruit_id / fruit_type / fruit_type_jp 原本",
+  "effectSources": [
+    "https://w.atwiki.jp/gamemonst/pages/306.html",
+    "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672",
+    "https://game8.jp/monst/776895",
+    "https://www.appbank.net/monst/"
+  ],
+  "gradeSources": [
+    "https://www.appbank.net/monst/"
+  ],
+  "grades": [
+    "2",
+    "2M",
+    "2L",
+    "1",
+    "1M",
+    "1L",
+    "特級",
+    "M",
+    "L",
+    "EL"
+  ],
+  "fruits": [
+    {
+      "id": "same_hp",
+      "name": "同族加命",
+      "nameTw": "同族加命",
+      "category": "same",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 2500
+        },
+        "EL": {
+          "hp": 2750
+        },
+        "特級": {
+          "hp": 1500
+        },
+        "M": {
+          "hp": 2000
+        }
+      },
+      "image": null,
+      "effectScope": "race",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "same_hp_atk",
+      "name": "同族加命撃",
+      "nameTw": "同族加命擊",
+      "category": "same",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 2000,
+          "atk": 2000
+        },
+        "EL": {
+          "hp": 2200,
+          "atk": 2200
+        },
+        "特級": {
+          "hp": 1200,
+          "atk": 1200
+        },
+        "M": {
+          "hp": 1600,
+          "atk": 1600
+        }
+      },
+      "image": null,
+      "effectScope": "race",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "same_atk",
+      "name": "同族加撃",
+      "nameTw": "同族加擊",
+      "category": "same",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 3000
+        },
+        "EL": {
+          "atk": 3300
+        },
+        "特級": {
+          "atk": 2000
+        },
+        "M": {
+          "atk": 2500
+        }
+      },
+      "image": null,
+      "effectScope": "race",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "same_atk_spd",
+      "name": "同族加撃速",
+      "nameTw": "同族加擊速",
+      "category": "same",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 2000,
+          "spd": 26.6
+        },
+        "EL": {
+          "atk": 2200,
+          "spd": 29.3
+        },
+        "特級": {
+          "spd": 16,
+          "atk": 1200
+        },
+        "M": {
+          "atk": 1600,
+          "spd": 21.2
+        }
+      },
+      "image": null,
+      "effectScope": "race",
+      "effectNote": "特級攻撃力は参照元の表に矛盾があるため未確定",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "same_spd",
+      "name": "同族加速",
+      "nameTw": "同族加速",
+      "category": "same",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "spd": 33.3
+        },
+        "EL": {
+          "spd": 36.6
+        },
+        "特級": {
+          "spd": 20
+        },
+        "M": {
+          "spd": 26.6
+        }
+      },
+      "image": null,
+      "effectScope": "race",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "same_spd_hp",
+      "name": "同族加速命",
+      "nameTw": "同族加速命",
+      "category": "same",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 2000,
+          "spd": 26.6
+        },
+        "EL": {
+          "hp": 2200,
+          "spd": 29.3
+        },
+        "特級": {
+          "hp": 1200,
+          "spd": 16
+        },
+        "M": {
+          "hp": 1600,
+          "spd": 21.2
+        }
+      },
+      "image": null,
+      "effectScope": "race",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "shoot_hp",
+      "name": "撃種加命",
+      "nameTw": "擊種加命",
+      "category": "shoot",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 1250
+        },
+        "EL": {
+          "hp": 1375
+        },
+        "特級": {
+          "hp": 750
+        },
+        "M": {
+          "hp": 1000
+        }
+      },
+      "image": null,
+      "effectScope": "shot",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "shoot_hp_atk",
+      "name": "撃種加命撃",
+      "nameTw": "擊種加命擊",
+      "category": "shoot",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 1000,
+          "atk": 1000
+        },
+        "EL": {
+          "hp": 1100,
+          "atk": 1100
+        },
+        "特級": {
+          "hp": 600,
+          "atk": 600
+        },
+        "M": {
+          "hp": 800,
+          "atk": 800
+        }
+      },
+      "image": null,
+      "effectScope": "shot",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "shoot_atk",
+      "name": "撃種加撃",
+      "nameTw": "擊種加擊",
+      "category": "shoot",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 1500
+        },
+        "EL": {
+          "atk": 1650
+        },
+        "特級": {
+          "atk": 1000
+        },
+        "M": {
+          "atk": 1250
+        }
+      },
+      "image": null,
+      "effectScope": "shot",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "shoot_atk_spd",
+      "name": "撃種加撃速",
+      "nameTw": "擊種加擊速",
+      "category": "shoot",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 1000,
+          "spd": 13.2
+        },
+        "EL": {
+          "atk": 1100,
+          "spd": 14.5
+        },
+        "特級": {
+          "atk": 600,
+          "spd": 8
+        },
+        "M": {
+          "atk": 800,
+          "spd": 10.6
+        }
+      },
+      "image": null,
+      "effectScope": "shot",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "shoot_spd",
+      "name": "撃種加速",
+      "nameTw": "擊種加速",
+      "category": "shoot",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "spd": 16.6
+        },
+        "EL": {
+          "spd": 18.3
+        },
+        "特級": {
+          "spd": 10
+        },
+        "M": {
+          "spd": 13.3
+        }
+      },
+      "image": null,
+      "effectScope": "shot",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "shoot_spd_hp",
+      "name": "撃種加速命",
+      "nameTw": "擊種加速命",
+      "category": "shoot",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 1000,
+          "spd": 13.2
+        },
+        "EL": {
+          "hp": 1100,
+          "spd": 14.5
+        },
+        "特級": {
+          "hp": 600,
+          "spd": 8
+        },
+        "M": {
+          "hp": 800,
+          "spd": 10.6
+        }
+      },
+      "image": null,
+      "effectScope": "shot",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "war_hp",
+      "name": "戦型加命",
+      "nameTw": "戰型加命",
+      "category": "war",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 1250
+        },
+        "EL": {
+          "hp": 1375
+        },
+        "特級": {
+          "hp": 750
+        },
+        "M": {
+          "hp": 1000
+        }
+      },
+      "image": null,
+      "effectScope": "battleType",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "war_hp_atk",
+      "name": "戦型加命撃",
+      "nameTw": "戰型加命擊",
+      "category": "war",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 1000,
+          "atk": 1000
+        },
+        "EL": {
+          "hp": 1100,
+          "atk": 1100
+        },
+        "特級": {
+          "hp": 600,
+          "atk": 600
+        },
+        "M": {
+          "hp": 800,
+          "atk": 800
+        }
+      },
+      "image": null,
+      "effectScope": "battleType",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "war_atk",
+      "name": "戦型加撃",
+      "nameTw": "戰型加擊",
+      "category": "war",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 1500
+        },
+        "EL": {
+          "atk": 1650
+        },
+        "特級": {
+          "atk": 1000
+        },
+        "M": {
+          "atk": 1250
+        }
+      },
+      "image": null,
+      "effectScope": "battleType",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "war_atk_spd",
+      "name": "戦型加撃速",
+      "nameTw": "戰型加擊速",
+      "category": "war",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 1000,
+          "spd": 13.2
+        },
+        "EL": {
+          "atk": 1100,
+          "spd": 14.5
+        },
+        "特級": {
+          "atk": 600,
+          "spd": 8
+        },
+        "M": {
+          "atk": 800,
+          "spd": 10.6
+        }
+      },
+      "image": null,
+      "effectScope": "battleType",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "war_spd",
+      "name": "戦型加速",
+      "nameTw": "戰型加速",
+      "category": "war",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "spd": 16.6
+        },
+        "EL": {
+          "spd": 18.3
+        },
+        "特級": {
+          "spd": 10
+        },
+        "M": {
+          "spd": 13.3
+        }
+      },
+      "image": null,
+      "effectScope": "battleType",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "war_spd_hp",
+      "name": "戦型加速命",
+      "nameTw": "戰型加速命",
+      "category": "war",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "hp": 1000,
+          "spd": 13.2
+        },
+        "EL": {
+          "hp": 1100,
+          "spd": 14.5
+        },
+        "特級": {
+          "hp": 600,
+          "spd": 8
+        },
+        "M": {
+          "hp": 800,
+          "spd": 10.6
+        }
+      },
+      "image": null,
+      "effectScope": "battleType",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL",
+          "特級",
+          "M"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "general_reduce",
+      "name": "将命削り",
+      "nameTw": "將命削減",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "bossHpReductionPercent": 12
+        },
+        "M": {
+          "bossHpReductionPercent": 14
+        },
+        "L": {
+          "bossHpReductionPercent": 16
+        },
+        "EL": {
+          "bossHpReductionPercent": 17
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "soldier_reduce",
+      "name": "兵命削り",
+      "nameTw": "兵命削減",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "nonBossHpReductionPercent": 12
+        },
+        "M": {
+          "nonBossHpReductionPercent": 14
+        },
+        "L": {
+          "nonBossHpReductionPercent": 16
+        },
+        "EL": {
+          "nonBossHpReductionPercent": 17
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "lonely_atk",
+      "name": "孤高",
+      "nameTw": "孤高",
+      "category": "other",
+      "grades": [
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "L": {
+          "atk": 3000
+        },
+        "EL": {
+          "atk": 3300
+        }
+      },
+      "image": null,
+      "effectScope": "self_if_no_same_race",
+      "effectVerification": {
+        "verifiedGrades": [
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [],
+        "source": "https://game8.jp/monst/776895",
+        "condition": "noOtherSameRace"
+      }
+    },
+    {
+      "id": "money_add",
+      "name": "荒稼ぎ",
+      "nameTw": "發財",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "goldBonusPercent": 50
+        },
+        "M": {
+          "goldBonusPercent": 55
+        },
+        "L": {
+          "goldBonusPercent": 60
+        },
+        "EL": {
+          "goldBonusPercent": 70
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "love_add",
+      "name": "ハート強化",
+      "nameTw": "愛心強化",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "heartBonusPercent": 10
+        },
+        "M": {
+          "heartBonusPercent": 12.5
+        },
+        "L": {
+          "heartBonusPercent": 15
+        },
+        "EL": {
+          "heartBonusPercent": 20
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "ss_add",
+      "name": "速必殺",
+      "nameTw": "加速必殺",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "ssReductionTurns": 3
+        },
+        "M": {
+          "ssReductionTurns": 4
+        },
+        "L": {
+          "ssReductionTurns": 5
+        },
+        "EL": {
+          "ssReductionTurns": 6
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "point_add",
+      "name": "スコア稼ぎ",
+      "nameTw": "賺取點數",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "scoreBonusPoints": 60
+        },
+        "M": {
+          "scoreBonusPoints": 80
+        },
+        "L": {
+          "scoreBonusPoints": 100
+        },
+        "EL": {
+          "scoreBonusPoints": 120
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "seconds_add",
+      "name": "Sランク",
+      "nameTw": "S級別",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "sRankBonusSeconds": 60
+        },
+        "M": {
+          "sRankBonusSeconds": 90
+        },
+        "L": {
+          "sRankBonusSeconds": 120
+        },
+        "EL": {
+          "sRankBonusSeconds": 150
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "round_add",
+      "name": "スピクリ",
+      "nameTw": "超速過關",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "speedClearBonusTurns": 7
+        },
+        "M": {
+          "speedClearBonusTurns": 8
+        },
+        "L": {
+          "speedClearBonusTurns": 9
+        },
+        "EL": {
+          "speedClearBonusTurns": 10
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "friend_add",
+      "name": "熱き友撃",
+      "nameTw": "熱血友擊",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "friendshipBonusPercent": 20
+        },
+        "M": {
+          "friendshipBonusPercent": 22.5
+        },
+        "L": {
+          "friendshipBonusPercent": 25
+        },
+        "EL": {
+          "friendshipBonusPercent": 27.5
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "exp_add",
+      "name": "学びの力",
+      "nameTw": "學習",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "expBonusPercent": 50
+        },
+        "M": {
+          "expBonusPercent": 55
+        },
+        "L": {
+          "expBonusPercent": 60
+        },
+        "EL": {
+          "expBonusPercent": 65
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "poison_resistance",
+      "name": "毒がまん",
+      "nameTw": "耐毒",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "poisonReductionPercent": 90
+        },
+        "M": {
+          "poisonReductionPercent": 95
+        },
+        "L": {
+          "poisonReductionPercent": 99
+        },
+        "EL": {
+          "poisonReductionPercent": 99.9
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "hurt_cut",
+      "name": "ケガ減り",
+      "nameTw": "傷害減輕",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "damageReductionPercent": 20
+        },
+        "M": {
+          "damageReductionPercent": 22.5
+        },
+        "L": {
+          "damageReductionPercent": 25
+        },
+        "EL": {
+          "damageReductionPercent": 27.5
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "hp_add",
+      "name": "ちび癒し",
+      "nameTw": "小小治癒",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {
+        "特級": {
+          "healPerTurn": 800
+        },
+        "M": {
+          "healPerTurn": 900
+        },
+        "L": {
+          "healPerTurn": 1000
+        },
+        "EL": {
+          "healPerTurn": 1200
+        }
+      },
+      "image": null,
+      "effectVerification": {
+        "verifiedGrades": [
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672"
+      }
+    },
+    {
+      "id": "daze_add",
+      "name": "一撃失心",
+      "nameTw": "一擊失心",
+      "category": "other",
+      "grades": [
+        "2",
+        "2M",
+        "2L",
+        "1",
+        "1M",
+        "1L",
+        "特級",
+        "M",
+        "L",
+        "EL"
+      ],
+      "effects": {},
+      "image": null,
+      "effectDescription": "敵にヒットした際に確率で気絶させる。確率未確認",
+      "effectVerification": {
+        "verifiedGrades": [],
+        "unverifiedGrades": [
+          "2",
+          "2M",
+          "2L",
+          "1",
+          "1M",
+          "1L",
+          "特級",
+          "M",
+          "L",
+          "EL"
+        ],
+        "source": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/6672",
+        "note": "発動確率は公式数値未確認"
+      }
+    }
+  ],
+  "presets": [
+    {
+      "id": "same_atk_set",
+      "fruitIds": [
+        "same_atk",
+        "same_atk_spd",
+        "same_hp_atk"
+      ]
+    },
+    {
+      "id": "war_atk_set",
+      "fruitIds": [
+        "war_atk",
+        "war_atk_spd",
+        "war_hp_atk"
+      ]
+    },
+    {
+      "id": "shoot_atk_set",
+      "fruitIds": [
+        "shoot_atk",
+        "shoot_atk_spd",
+        "shoot_hp_atk"
+      ]
+    },
+    {
+      "id": "reduce_set",
+      "fruitIds": [
+        "general_reduce",
+        "soldier_reduce"
+      ]
+    }
+  ],
+  "gradeImages": {
+    "特級": "data:image/webp;base64,UklGRmAFAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSKMBAAABkLNtm2m7I3rnm7Vi204q23ZlJ53L5FRBl8q209m2bVuVS+6z1sy8xdLeETEBSO+rC8fhI6ukwq5fbZVOoSKQJClR6w77aD9JAYDfCVAxqgSm0t2AqDiN8qWhy15dBx1RwLBcYMJhgBfRqPGiGUpgFiehBKBRZYpxzjlzowog0Kj4cSU8kZYfH1aGL6j6jI4kHZ/NLQkPVZ9yKnxo3OaDqkDVhwwYa8mfA1HtETkvIg8NXy+o/JohE20xTxe9ZfHHJiLQeMaADGiZ1uXIgPegAY0zNNbSMqO1ho9EA4IWtMyr4UNoKI2WBREADQpRCntKYkL+HgPNeBrPafJ1C5u+XubuR7T5sXy6l5zIwoaLun4JTP5cjhNwhGEBzO+RcqEQIY8CrekKYG8qVA0KYDkRvl7IXL4s33si0vAFw/yEwY+aWiCo/ZrW5CEgl0ID0Khx19FYl8YZa/mqJwRRBQw/RLrAJRhH2kV1oBGvBOh8h6S1pHEkH2xtDmik1ABGz/5GOke6k6MA+AqplWigatFj8smcOh48EWT3fKDcs2dlAXhICQBWUDgglgMAAFATAJ0BKiAAIAABABwlsALEe4sQpw3oYZTbAcxL6gN4A9AD9cvS+9hj9rv2q+AD9nLtExBcR/ovEA2hX1f+u5oTeCagf47yO/l2iQf4fxQPEG7J9R7+X/5X+j/lH9EH7N/zPIv+Sf0X/Q+4D/Ff5l/hf7F+8v+F+W71k/sz7Jn6dnnhtc5WIa779hMI353h6AX/dn+g1+t0VGx0hL2Zdm+1QAAA/sam/ZY4vOUC+VI48wC1bOCYtrh5uDkhijeS2vAfZ/gS5f7ukEUdJr9klO/0qevK3lrKiOZerDMchK+innujsNrXu01YphzqC+7uhPdFyyNbdy7ns+FPhVJJpBkyVD835Lq+xhHcAZdRENrEY45vzbw8sGCD7CUQFpRD/VYZ083MA0Usq0FP34ZqRAzIGQ8GWX9UiFXkX0h39D8W1/NLv8aPasiFXcefqggXcGoX8N788PG0DOjuuL6k2nYsBKRi9XrIr5F5j8FIcAwj+cRQRTgKYbSEasz/i9qJRtm+H0k+yBLNkwicdPrW1/PGaLt50RikOvSU7P6lPWJL9TfffxXv64pvQAMYVBLnWnG34cb0by3/IGpyJvdlyjF6VPf2ubWlr1nZ7bzRTxa0dk3Q1iXBIUIA60HJ1DTk+PqWVJiI3eEaF1SqddCwTWZzOelsgnekSyegh/X4kdMf6G0fD3M9uAemWRzpSRS6io6Mv6g/si2RhLDfQjc3HfQFl78UWcEXa/wvD9bg2cg2xTX/02pPWUmnJwYn4IbcfQHT3K1ykfCgzaQlsY8HkawlBxGNfMKmmpig/IpODEfNsNOTJAuTlYudF/evMV/u2Xk9Haw6V5k0+nayPHE5EBce5qSTy5QR+XwQA7yjYaSxRACtL65c0sYwPqfot2hGeFraVj3W81W0cScWzq7VEuDgDxDoPt/6W1t0c6z+YXIrRBWkb5MJXjjS/gT3/5PbORcVCErsbdKnSctDz+pgtj5D5ieSrA8/PH0QWA/4sS9wSl6j8Y1d8IlSkFMyK/+DePsqPtb/cvmvLkz0zckKqjpE1V2Hpv6zFrTigVlz8aB7MJZ0sjzTjLU9G/CYVr0GeY3eaIYNQcJTMztt+GvvOP3rCzqlF/+NMeEHueT471sqqWvYjI9Y1kd65n6Pewd0rIYvSYmq29eXi4j2PYcCJ4rytsH5Ms6Rt8xFemJ8eVeUI+jgMLz/6G1JwPfSudbf7hC9rRQAAA==",
+    "M": "data:image/webp;base64,UklGRlIFAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSJoBAAABkLNtmyHZ+t+vaurYNjNGPucHbHYQ2c4U+2R2aBuZbdsOT7hG11f1BqPaiJgA5Btg0rw5c+YNgAXmzZs7bw7gBIWNCAZcqCPJP7sw+R7z71QAgOTBYhNJ731Gnqlj5r3P2LSmmxEAcBMwj14jSQYllfnqORO2G8S2vVtxLyiLamTh2FA/af8mOIcFtWTwvlBx75U1XAvn7Bo2Mq3y11Bj0J4MfHj0XCgtnDjwMPjv/Yxgy8VXIXs4b3kIZbGRa+DQFU/pmVT5AhaAvKGGEMvxPih/5lm8pjKpcgMsJJcusA+sQKQZhlvB+ZZ4k0p5F+4Mr7Z9l+7prMcka5XJm8gHW5TNmXHmDGbNEMK/8dOqNKbzvALcpm+OW0b2UdPFOAromMV0ZFe43GY2JopZ9fScNWbgJ/o0TbwPCxj0/sqg5Wng1/5OAFj0eB6pIZQSgjIu6gGDfAGmXCKZxUI+I3lpCiAoLAYY++wLycCoJL+sGCbICUq0AHIr/5Oe5LaVDoBF6WIs0LX3HVae7gPAGEH54oC280YD1glKBFZQOCCSAwAA0BIAnQEqIAAgAAEAHCWwAnTKEfKjUrCQNbYDcLbwB6AHlRfsp8C37XfuB7ZeACbAvsfgD4EO2HsZlCXxvCDrfeQI8GWffKv9LvGvM7/r3mB/M/AG+Af3bzZ/4n7qvhG/xP6d5i/x7+jf6r+6/AF/Hf5X/kv65+7P+Q///1AeaB7Gf6gHpcrJHe19MksKN+HwLkCvscxIDtGKhsSd/McAAPjTA4TIfImC5QKv9AZMuHz5LyyMZZ7hpmrDsiIyhD9oLhfDDq8SBxo16mr2zAlEqENiMBUps4VPxzvfpeP8l7StCYiCkmoXGgx82iu/9QwdWL2dJPVDjM3RHLKVwaMfsbh/22jb1Lku4WV47/+eKOdtonm9Mq7u+MJ+UHMkIpz5siC8Ecvv68d+IDVCxMyOv+gC82ve+UC8zG58qyqr8xm73icmv8Utj/C7C6S0tNvvR+1uf/uu7jj/qAH7kubE4015HwzhZ9YeQRCud9ToNiJd0sExbDi9+Qt0e0URzLgCSHKCo8cTIhcFXnnWIqV1LYdHfoXf/j51SDyX4k1g0/UDc7bk8nJzE3pzURX8RJldzP7q2ce4d804Hvk7+n2n0BDa+nTLb57/Ozuh/8g/+TfVGc01yNUGUnv5A1EuJIY1TSqloDqrDydquLbJ9P+XCgzWE5oEZWsF4a3BPkr0GivZv1+a39lIEiRP9+5ycXoj3R8vcvl2F5F487oT9tkkDNSNE9c4oUUbsPy9BAjQYMHRqid/qLe6YT4mqBT01w2oCRCH4ie9kJ5mXbNXbuYee3qOgv3JJDH3Z0kwK7FOEZRmgD+z9uWMyG9Xcker97UMIGn3urGalavmyySn0i6Q1YXH3x05tUFAifnzqPkYwdcK0tgyOiGykMe1k0b4xkc7bhWnsGS1f1nCvV//F3ZqbP36f73FjOI++wFiA5lUam3EKtiPLaXx9Wq/I1XP2w2qfMgjUaQ12ZLswUouAUQtVFJ6JBbEEWLzO2P0ELpWE9P0REMFWHtjeiwR+12sxChYAIlevLzEm3drGPPcquMq9S9NDgG8n9VQeDMoBn3X7sImrJMTXe5Hgno0CF4HRAZrqT9OYzDpWdskPKodJJr8Uvenjgy70Q5ASkJ0sWkJp61iXaCclDCy7SMNyWKQbmNE9DAmnIsTevNV5MrjvJSaNtztTOZJ8HVR37YCJO0MqprL9f8cHMXKCxi6c0rJn6wAAAA=",
+    "L": "data:image/webp;base64,UklGRt4EAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIwBAAABkGvblmlbszbus22/zLbtzHZm27Zz27ZtRrbNXZjBUdUfRMQEIHZwEQBhCOQ9lQ1xQ6Bpt4/thA/Aw/TH4fhCQJ78vVhg/uF9h5YXQN4DETvBB4AgLM1zS64NGfKeWjP+kDs0N7OEAoAAKp7gfSbUUklF8u+fLggAeMg+66dRZBSZmPiR0l+a+CHg+Vku0ZCaKf/ncgDwghv8R6sRx5ftJny0paJl8/1NGy8N55S0pXi2czZgP63RKI7JjwMOSM2vOOUmOo61VA4iNkQOutQ8ji2UDkjimKPfOOhEmn445Ib9ccSF1s+qeR1p7EnuBo5ROlDHvMWPfht7hhUxrALtK+4KfGR9SGPJ/P/RCEFGdOZ/S5JnECAMtlLZ0XxUJBBAdSpSKZOSNq/zwANqrf5JapIqtVeIzbru744Gv25cI42SOoFRMtrfaEouX6Dx92YZ7wwBWm0mSSljNGOL1C4Jgb0tkbkk/AAof/jQB8Yaqi2dDz0ehfg+4AM+AJTr2e8fpdnWBECRb708HwBWUDggLAMAAHAPAJ0BKiAAIAABABwlsAJ0yhHA3rtuHaCcS+IDQO+YDzo9MW59r2IP8JaAmz75X4A+Bfx6fH/oM49uhHDP2o4wO2R4waY5/Vf+N6ZuZj8s/uH/O/v3wCfzL+h/6z1wPWr+wHsd/sycVRTNgCI1M5B5l1UgaQwFK2wUbzjaUMWY4E8WAAD+/PnhVfMS1HCJVGHunxHffI7KflIsPMtyC82xuwEtncCoviv/NGuJLKimPr6/LZBuaRf3Ze3uFiXjR2gZ/6Xse1ZOaeOpeNPS3x2beIIc+XrlZMsOA595G9NH0OilSbvUXz+zM/+F/n5n4Ut9jO1dE4endVELZP4Pz3cewaRNoLe/c3amtcHYY1pyEq97rj1hfpz2rxXN1T8dNMFad5TG8KSQi/rQqh2wM6iCSTuZI0XpjfmJSINPJUr7qA7u0EyzyVa1d2/xnQYBPEkuyQdlbBaZwpBvUOFsYsu0D0okCR8m8Ynh3XwEjz1Hz6dzRP5f+tuFSRWKj5ZTFf9l3i+3rL2SEECS5V3yFLHKebjd4nA3Vx9LwLO9ZfYtNA2Cd1NjuTfpkxoikpt7NpDvQ7QLSQuUxIdiLMBXG1h+wxhi5rcpJlJm9Fgf5pG1LTcj6I2FevrRBWvy26BdPn6XyVwf5ZALVY+cAfYowkjKbbTU0ryVPn0TTYNP8fyNIKQ6vAS/fw1F16YpCNuKOsYXCZav8DSiTLE4q4GMIW79d/4GIoa99XwivD/RKK/OBYyn/Ahgg55qIGr85VPaErDjHAh8a5l8GFqp80vFNaakTffFhRD3Ld8VZomwaqfO8Vel29JzMUEaif55plDdQd7svjrFrw/rUluLkkonJ2Bal8QlrOHIx5oV+9PwLKugXn2/uRBfcnnAX9Ba49yweKKjJzLu9Dc7k8VpJzijRqseqL+zPP/Sik8PzTSp8DD3p+NX+ixl3wAmizhOXU8O8A4scC/er0XOzrjffeoXucMh1w6Uu9CfRYnuFYcduNU/YFn/Gv4RzYZOFA/RGGClwVjCS+ZYQO3qntmX/xholzRx60/z/VEyu9lCQHFuPZ41EKnYEceGQuRsFAAA",
+    "EL": "data:image/webp;base64,UklGRqwEAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSOEAAAABgF3bdpvoPnJWUf4HphjoAFwEhbiQyVF9IL13J8n2o4KIUOC2jbJcj5kegQIZAsA0hCkADAVdDIFZdWruY7xvTtUMGHZqc3xlC6/HTbsTwd0rqSmrmeak5OsdREoNUJNJ2YImssZAyv4vzMoONPNSdD9EzauxE7uyxvCftkw9RFriFkOIhGjKXqjFIDLEgYk9STxgiPnHX9g3+JgDFXuLVFbA2VJ/S3YGGub+ltlg8uBLPExCpPU3Ywx+8yfcVfwd3eBc/Ofqvxf+e+W+l+577X8X7nflfpfed32rf8H9rwAAVlA4IKQDAACQEwCdASogACAAAQAcJbACdMoR1B7pwhmrPdDJA4AHiMdIDzAfrH1AN4A9AD9bvSp9h/9wP2A+AX9ecAE2fYguK3wD7AbgFej/ac5P/XPAB2BVM+9T/oO8CkMf7Fxg3UvqJf03/Sfzn8mff4/m/uq9hf5F/QP9P7gH8e/mv+a/un70/4TkPP12MtNizqXcyX1xo4BqoIkkmRThuwpTQ5Q5n369FgAA/sLi1p/MZ1lky4MvVlewQ+QR5UuElFTHf/2eeUPVdAo5Fsi00hmd2mWhpFxkxjMB6Pz3+3lz9prD6Fq0JC/wKdGNFlYYlwDczpcOX5MOvPfV2xP4PC2Fz5dNoR7T7dMOJwQYAbPanWmXsqvrlx7eJfa4LmxabJF2Le3zwLGCdhHnPa3ZxJGE8m/iOL4011ADj6ZKwVs4xXwwfEzj1ZB8v+salZsid3a9XdZ/2V83yp13FeEOCY0qd3jjAIdyUPDqXQRUN+rqwnR78gprHcH1u8Yjv8tnUtoINd+6gzGRsIT3yJsP8KHxy2tZPd4APUmNY32kM0ZVlHx2jzclu/+FEluNyd+hXohUITJDNPL4NosvtFzxV+5kqDfiiKqR8BVmH7PSGP1vd9ravuCKxc9Z4k/mgNntJU1soH/oka7HU2KTKbyFwOm+Dd/6cdH5jUwuN/hGWvrU6T7r1iVjiMR5saeFNqCdEBkG5ajaIexlC2NDRwKnEKvytWfDoelLiFx403nJjUlSEAKn6Xnkmci/8/qbJ4YnFKba5hJsqb5KGWVWfp4bSAQVjoRPP2Udf8jSzzpPCK3WYu6SI9ZHhttbCstrcVcV+fDz/aYU0yCg4BJ5dC8eGZjMSZ2s/tWlEeanwkQEtqCY/9J2SdO/bR4Tn7/MlBJkKJ2IVX14aklSCA7fMsS5iPCrnhDGsgjjjN6SffSW1MXpCC51J+xJOSjEQ1c5nOf/zC72xwMPFAUDlLXI+O4JQVICkwwf5VP8oHfV6Qe0jz43dyrVA8Pmek+rsd04KbS7xuS+4sHjrXSfEkyKOTCcuh+DYex7ranugCbWtDioalVgR9w9p8zacdQFHv+HPpHSPpV4mQWDqrP2/FtDwU3bZf8U4rI3VZ2RuFNJ6C75qr3ErFOLGdmYqFUKoc5I0cVxwzR47pYyCyzVU6+m8XJgpfM3HoLzgftX0V6nZn/T3RR9GrjZvnB04O/xdqt1VL//majL0eZlzfOYXvFmlrGzqNh+YJHiMV4AAA=="
+  }
+}

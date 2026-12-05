@@ -1,11 +1,20 @@
-name: Full catalog validation
+name: nuvell validation
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '*.js'
+      - 'catalog/fruits.json'
+      - 'scripts/test_app.mjs'
+      - '.github/workflows/full-catalog-validation.yml'
 permissions:
   contents: read
 jobs:
   offline:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -17,3 +26,12 @@ jobs:
       - run: python -m compileall -q scripts
       - run: python -m unittest discover -s scripts -p 'test_full*.py'
       - run: python scripts/collect_full.py --offline
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/test_app.mjs

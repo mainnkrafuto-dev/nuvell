@@ -104,6 +104,26 @@ async function browserRegression(){
     page.off('pageerror',errorHandler);
    }catch(e){result.push({name:'mounted fruit workspace: search, edit/save, account filters, five tabs and team selection',ok:false,error:String(e.message||e)})}
    finally{await page.evaluate(()=>{const x=globalThis.__workspaceTest;if(x){x.dispose();x.host.remove();delete globalThis.__workspaceTest}})}
+   // Dispose before catalog loading completes, while the host is still connected.
+   // The old instance must neither read user data nor initialize after disposal.
+   try{
+    const catalog=JSON.parse(read('catalog/fruits.json'));
+    const lifecycle=await page.evaluate(async catalog=>{
+     const host=document.createElement('section');document.body.append(host);
+     const originalFetch=globalThis.fetch;let reads=0,fetchSignal,release,dispose;
+     try{
+      globalThis.fetch=(url,options)=>{if(String(url).endsWith('/catalog/fruits.json')){fetchSignal=options?.signal;return new Promise(resolve=>{release=()=>resolve({ok:true,json:async()=>catalog})})}return originalFetch(url,options)};
+      dispose=mountNuvellC9(host,{ui:{},read:()=>{reads++;return {accounts:[],rows:[]}}});
+      dispose();dispose();
+      const aborted=fetchSignal?.aborted===true;
+      if(!release)throw Error('catalog request missing');
+      release();await new Promise(r=>setTimeout(r,30));
+      return {aborted,reads,connected:host.isConnected};
+     }finally{dispose?.();globalThis.fetch=originalFetch;host.remove()}
+    },catalog);
+    if(!lifecycle.aborted||lifecycle.reads!==0||!lifecycle.connected)throw Error(JSON.stringify(lifecycle));
+    result.push({name:'disposed fruit workspace rejects late catalog initialization',ok:true});
+   }catch(e){result.push({name:'disposed fruit workspace rejects late catalog initialization',ok:false,error:String(e.message||e)})}
    await page.setViewportSize({width:390,height:844});
    const benchSamples=new Map();
    const median=values=>{const sorted=[...values].sort((a,b)=>a-b);const mid=Math.floor(sorted.length/2);return sorted.length%2?sorted[mid]:(sorted[mid-1]+sorted[mid])/2};

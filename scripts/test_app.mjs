@@ -102,6 +102,17 @@ async function browserRegression(){
     page.off('pageerror',errorHandler);
    }catch(e){result.push({name:'mounted fruit workspace: search, edit/save, account filters, five tabs and team selection',ok:false,error:String(e.message||e)})}
    finally{await page.evaluate(()=>{const x=globalThis.__workspaceTest;if(x){x.dispose();x.host.remove();delete globalThis.__workspaceTest}})}
+   await page.setViewportSize({width:390,height:844});
+   for(const n of [1000,5000,10000]){
+    try{
+     const metrics=await page.evaluate(async n=>{
+      const host=document.createElement('section');document.body.append(host);let dispose;const errors=[];const handle=e=>errors.push(e.message);globalThis.addEventListener('error',handle);const attrs=['火','水','木','光','闇'],rows=Array.from({length:n},(_,i)=>({id:i+1,key:'bench-'+i,dexNo:100+i%1000,name:'検証キャラ'+i,attr:attrs[i%5],account:1,accountName:'A',color:'#8bc9ed',race:'妖精',battleType:'バランス',shot:'反射',icon:'',capacity:2,fruits:[{fruitId:'same_atk',grade:'L'},null],goals:[null,null],tags:[]}));
+      const frame=()=>new Promise(r=>requestAnimationFrame(r)),settle=async()=>{await frame();await frame()},start=performance.now();
+      try{dispose=mountNuvellC9(host,{ui:{mode:'register'},read:()=>({accounts:[{name:'A',color:'#8bc9ed'}],rows}),matchesCharacter:(x,q)=>x.name.includes(q),save:async()=>{throw Error('benchmark must not save')}});const root=host.shadowRoot,view=root.getElementById('view');const deadline=performance.now()+45000;while(!view.querySelector('.boxitem')){if(view.textContent.includes('読み込み失敗')||performance.now()>deadline)throw Error(view.textContent.slice(0,200)||'mount timeout');await frame()}await settle();const mount=performance.now()-start;if(view.querySelectorAll('.boxitem').length!==n)throw Error('inventory count mismatch');const input=root.getElementById('q');let t=performance.now();input.value='検証キャラ'+(n-1);input.dispatchEvent(new Event('input',{bubbles:true}));await settle();const search=performance.now()-t;if(view.querySelectorAll('.boxitem').length!==1)throw Error('search count mismatch');t=performance.now();input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));await settle();const clear=performance.now()-t;if(view.querySelectorAll('.boxitem').length!==n)throw Error('clear count mismatch');if(errors.length)throw Error(errors.join('; '));return [mount,search,clear].map(v=>v.toFixed(1)).join(' / ')+' ms (mount / search / clear), '+view.querySelectorAll('*').length+' DOM nodes'}finally{dispose?.();host.remove();globalThis.removeEventListener('error',handle)}
+     },n);
+     result.push({name:'mounted fruit workspace '+n+' individuals',ok:true,detail:metrics});
+    }catch(e){result.push({name:'mounted fruit workspace '+n+' individuals',ok:false,error:String(e.message||e)})}
+   }
    for(const x of result)console.log((x.ok?'PASS ':'FAIL ')+x.name+(x.detail?' '+x.detail:'')+(x.error?': '+x.error:''));
    console.log(result.filter(x=>x.ok).length+'/'+result.length+' browser tests passed');
    if(result.some(x=>!x.ok))throw Error('Browser regression failed');

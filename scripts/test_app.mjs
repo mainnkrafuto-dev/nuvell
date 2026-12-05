@@ -13,6 +13,7 @@ const storage=raw=>{let m=new Map();if(raw!==undefined)m.set("nuvell-state-v2",r
 function db(initial=null){let row=clone(initial);return{read:async()=>clone(row),replace:async(s,rev=null)=>{A((row?.revision??null)===rev,"revision");row={...clone(s),revision:(rev??0)+1};return row.revision},patch:async({expectedRevision,put=[],remove=[],metadata={}})=>{A(row?.revision===expectedRevision,"revision");row={...apply(row,{put,remove,metadata}),revision:expectedRevision+1};return row.revision}}}
 function apply(s,p){let n=clone(s);for(const id of p.remove||[])delete n.individuals[id];for(const x of p.put||[])n.individuals[x.id]=clone(x);return{...n,...clone(p.metadata||{})}}
 const tests=[
+["shared search: kanji, kana, readings, alpha and dex numbers",()=>{const h=read("index.html"),i=h.indexOf("function searchNorm("),j=h.indexOf("const confirmedFamilies=",i);A(i>=0&&j>i);const {searchNorm,searchName}=new Function(h.slice(i,j)+";return {searchNorm,searchName}")();const c={name:"伊能忠敬",reading:"いのうただたか",dexNo:1234},a={name:"テストα",dexNo:5678};for(const q of ["伊能","いのう","イノウ","ｲﾉｳ","1234"])A(searchName(c,searchNorm(q)),q);for(const q of ["テストα","てすとアルファ","ﾃｽﾄα"])A(searchName(a,searchNorm(q)),q);A(!searchName(c,searchNorm("無関係")));const f=read("fruit-workspace-c9.js");A(h.includes("matchesCharacter(x,q)")&&f.includes("bridge.matchesCharacter(x,q)")&&!f.includes("x.name.toLowerCase().includes(query.toLowerCase())"))}],
 ["production JavaScript syntax and script references",()=>{let h=read("index.html");for(const m of h.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){let s=m[1].match(/\bsrc=["']\.\/([^"'?]+)(?:\?[^"']*)?["']/);if(s)new Function(read(s[1]));else if(!/\bsrc=/.test(m[1]))new Function(m[2])}new Function(read("team-attack-worker.js"));A(h.includes("nuvell-storage-v1")&&!h.includes("nuvell-preview-state-v2"))}],
 ["schema 2 migration and account isolation",()=>{let old=legacy(),s=I.migrate(old);A(s.schema===3&&eq(s.owned,old.owned)&&Object.keys(s.individuals).length===4&&old.schema===2&&I.assertState(s))}],
 ["invalid inventory rejected",async()=>{let s=legacy();s.owned["all:100"]=1;await reject(()=>I.migrate(s));s=fresh();s.owned["a:100"]=99;await reject(()=>I.assertState(s))}],
@@ -33,3 +34,43 @@ const tests=[
 let failures=0;for(const [name,fn] of tests){try{await fn();log("PASS "+name)}catch(e){failures++;log("FAIL "+name+": "+e.message)}}log((tests.length-failures)+"/"+tests.length+" passed");if(failures)throw Error(failures+" regression tests failed");
 }
 await run(name=>readFileSync(new URL('../'+name,import.meta.url),'utf8'),(source,name)=>runInThisContext(source,{filename:name}),console.log);
+
+// The real production adapter runs in an isolated browser, not a copied implementation.
+async function browserRegression(){
+ const {chromium}=await import('playwright');
+ const browser=await chromium.launch({channel:'chrome',headless:true});
+ const read=name=>readFileSync(new URL('../'+name,import.meta.url),'utf8');
+ try{
+  const context=await browser.newContext({serviceWorkers:'block'});
+  try{
+   await context.route('**/*',r=>r.request().url()==='http://nuvell-test.invalid/'?r.fulfill({contentType:'text/html',body:'<!doctype html><title>Isolated tests</title>'}):r.abort());
+   const page=await context.newPage();
+   await page.goto('http://nuvell-test.invalid/');
+   const adapters=[...read('index.html').matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].filter(m=>m[2].includes('root.NuvellProductionStorage=Object.freeze'));
+   if(adapters.length!==1)throw Error('Expected one production IndexedDB adapter');
+   await page.addScriptTag({content:read('individuals.js')});
+   await page.addScriptTag({content:adapters[0][2]});
+   for(const name of ['storage-migration.js','storage-queue.js','storage-startup.js','storage-box-delta.js','storage-fruit-delta.js','storage-undo-delta.js','storage-recovery.js'])await page.addScriptTag({content:read(name)});
+   const result=await page.evaluate(async()=>{
+    const {NuvellIndividuals:I,NuvellProductionStorage:D,NuvellProductionMigration:M,NuvellProductionStartup:S,NuvellWriteQueue:Q,NuvellStorageRecovery:R}=globalThis;
+    const A=(v,m='assertion failed')=>{if(!v)throw Error(m)},eq=M.equal,results=[];
+    async function test(name,fn){try{const detail=await fn();results.push({name,ok:true,detail})}catch(e){results.push({name,ok:false,error:String(e.message||e)})}}
+    async function rejects(fn){let failed=false;try{await fn()}catch(e){failed=true}A(failed,'expected rejection')}
+    const legacy=n=>({schema:2,accounts:['全アカ','A','B'],ids:['all','a','b'],colors:['','red','blue'],owned:Object.fromEntries(Array.from({length:n},(_,i)=>[(i%2?'a':'b')+':'+(100+i),1]))});
+    const source=I.migrate(legacy(4)),first=Object.values(source.individuals)[0];Object.assign(first,{slotCount:3,fruits:[{fruitId:'same_atk',grade:'L'},null,null],goals:[{fruitId:'same_atk',grade:'EL'},null,null],tags:['keep']});
+    const raw=JSON.stringify(source),key='nuvell-state-v2',mark='nuvell-idb-active-v1',payload=({revision,...state})=>state;
+    await test('IndexedDB empty state and activation',async()=>{A(await D.read()===null);localStorage.setItem(key,raw);const x=await S.start();A(x.queue.status().revision===1&&eq(x.state,source));A(localStorage.getItem(mark)==='1'&&localStorage.getItem(key)===raw)});
+    await test('IndexedDB committed payload and repeated startup',async()=>{const row=await D.read();A(row.revision===1&&eq(payload(row),source));const x=await S.start();A(eq(x.state,source));A((await M.migrate()).status==='already-migrated')});
+    await test('IndexedDB stale revision and transaction rollback',async()=>{const before=await D.read();await rejects(()=>D.patch({expectedRevision:0,remove:[first.id]}));A(eq(await D.read(),before));await rejects(()=>D.patch({expectedRevision:before.revision,remove:[first.id],put:[{id:'invalid',value:()=>{}}]}));A(eq(await D.read(),before))});
+    await test('IndexedDB competing writes accept exactly one revision',async()=>{const before=await D.read(),race=await Promise.allSettled([D.patch({expectedRevision:before.revision,metadata:{marker:'a'}}),D.patch({expectedRevision:before.revision,metadata:{marker:'b'}})]);A(race.filter(x=>x.status==='fulfilled').length===1);const after=await D.read();A(after.revision===before.revision+1&&eq(after.individuals,before.individuals))});
+    await test('IndexedDB queue failure and committed-state recovery',async()=>{const before=await D.read(),q=Q.create(D,before.revision-1);await rejects(()=>q.patch({metadata:{marker:'stale'}}));await rejects(()=>q.patch({metadata:{marker:'later'}}));let freeze=0,restore=0;const r=R.create({db:D,queue:q,onFreeze:()=>freeze++,onRestore:()=>restore++});const recovered=await r.recover();A(freeze===1&&restore===1&&eq(recovered.state,payload(before)));await recovered.queue.patch({metadata:{marker:'recovered'}});A((await D.read()).marker==='recovered')});
+    for(const n of [1000,5000,10000])await test('IndexedDB '+n+' individuals: full and delta save',async()=>{const before=await D.read(),state=I.migrate(legacy(n)),t=performance.now(),rev=await D.replace(state,before.revision),write=performance.now()-t;const t2=performance.now(),row=await D.read(),readMs=performance.now()-t2;A(row.revision===rev&&eq(payload(row),state));const x=Object.values(state.individuals)[0],next={...x,tags:['updated']},t3=performance.now();const nextRev=await D.patch({expectedRevision:rev,put:[next]}),delta=performance.now()-t3;const after=await D.read();A(after.revision===nextRev&&after.individuals[x.id].tags[0]==='updated'&&Object.keys(after.individuals).length===n&&I.assertState(payload(after)));return [write,readMs,delta].map(v=>v.toFixed(1)).join(' / ')+' ms (write / read / delta)'});
+    return results;
+   });
+   for(const x of result)console.log((x.ok?'PASS ':'FAIL ')+x.name+(x.detail?' '+x.detail:'')+(x.error?': '+x.error:''));
+   console.log(result.filter(x=>x.ok).length+'/'+result.length+' browser tests passed');
+   if(result.some(x=>!x.ok))throw Error('Browser IndexedDB regression failed');
+  }finally{await context.close()}
+ }finally{await browser.close()}
+}
+if(process.argv.includes('--browser'))await browserRegression();

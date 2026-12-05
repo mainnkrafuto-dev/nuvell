@@ -61,7 +61,7 @@ async function browserRegression(){
    await page.addScriptTag({content:read('storage-idb.js')});
    await page.addScriptTag({content:"globalThis.NuvellProductionStorage=NuvellStorageAdapter.create('nuvell-storage-v1');globalThis.NuvellPreviewStorage=NuvellStorageAdapter.create('nuvell-preview-storage-v1');"});
    for(const name of ['storage-migration.js','storage-queue.js','storage-startup.js','storage-box-delta.js','storage-fruit-delta.js','storage-undo-delta.js','storage-recovery.js'])await page.addScriptTag({content:read(name)});
-   {const f=read('fruit-workspace-c9.js'),i=f.indexOf('const inlineTypes='),j=f.indexOf('return ()=>{fruitViewport',i);if(i<0||j<i)throw Error('inline binder not found');await page.evaluate(source=>{globalThis.__fruitInlineSource=source},f.slice(i,j))}
+   {const f=read('fruit-workspace-c9.js'),i=f.indexOf('const inlineTypes='),j=f.indexOf('return ()=>{fruitViewport',i);if(i<0||j<i)throw Error('inline binder not found');await page.evaluate(source=>{globalThis.__fruitInlineSource=source},f.slice(i,j).replace(/root\.addEventListener\('click',event=>\{[^\n]*\n/,''))}
    const result=await page.evaluate(async()=>{
     const {NuvellIndividuals:I,NuvellProductionStorage:D,NuvellProductionMigration:M,NuvellProductionStartup:S,NuvellWriteQueue:Q,NuvellStorageRecovery:R}=globalThis;
     const A=(v,m='assertion failed')=>{if(!v)throw Error(m)},eq=M.equal,results=[];

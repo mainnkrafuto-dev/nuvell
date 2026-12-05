@@ -79,9 +79,32 @@ async function browserRegression(){
     await test('fruit incremental inline binding: added subtree, changed and removed attributes',async()=>{const mount=document.createElement('div');document.body.append(mount);const root=mount.attachShadow({mode:'open'});const source=globalThis.__fruitInlineSource;let hits=[];const api=new Function('root','runInline',source+';return {observer,collectInlineChanges}')(root,function(code,event){hits.push([code,this.id,event.type])});try{const outer=document.createElement('div');outer.innerHTML='<button id="a" onclick="first">A</button><button id="b" onclick="second">B</button>';root.append(outer);await Promise.resolve();const a=root.getElementById('a'),b=root.getElementById('b');a.click();b.click();A(eq(hits,[['first','a','click'],['second','b','click']]));const stable=b.onclick;a.setAttribute('onclick','changed');await Promise.resolve();a.click();A(hits.at(-1)[0]==='changed'&&b.onclick===stable);a.removeAttribute('onclick');await Promise.resolve();const n=hits.length;a.click();A(hits.length===n);const detached=document.createElement('button');detached.setAttribute('onclick','detached');root.append(detached);detached.remove();await Promise.resolve();A(detached.__c9_click===undefined);const c=document.createElement('button');c.id='c';c.setAttribute('onclick','new');outer.append(c);await Promise.resolve();c.click();A(hits.at(-1)[0]==='new'&&b.onclick===stable)}finally{api.observer.disconnect();mount.remove()}});
     return results;
    });
+   // Mount the actual fruit workspace with synthetic inventory, not copied UI functions.
+   await context.route('http://nuvell-test.invalid/catalog/fruits.json',r=>r.fulfill({contentType:'application/json',body:read('catalog/fruits.json')}));
+   for(const name of ['viewport.js','feedback.js','search.js','team-attack.js','fruit-workspace-c9.js'])await page.addScriptTag({content:read(name)});
+   try{
+    const errors=[];const errorHandler=e=>errors.push(e.message);page.on('pageerror',errorHandler);
+    await page.evaluate(()=>{const host=document.createElement('section');host.id='workspace-test';document.body.append(host);const rows=[{id:1,key:'synthetic-1',dexNo:100,name:'桜',attr:'火',account:1,accountName:'A',color:'#8bc9ed',race:'妖精',battleType:'バランス',shot:'反射',icon:'',capacity:2,fruits:[{fruitId:'same_atk',grade:'L'},null],goals:[null,null],tags:[]},{id:2,key:'synthetic-2',dexNo:200,name:'マナ',attr:'光',account:2,accountName:'B',color:'#ad9ae9',race:'妖精',battleType:'バランス',shot:'反射',icon:'',capacity:2,fruits:[{fruitId:'friend_add',grade:'L'},null],goals:[null,null],tags:[]}];const ui={};globalThis.__workspaceTest={host,ui,dispose:mountNuvellC9(host,{ui,read:()=>({accounts:[{name:'A',color:'#8bc9ed'},{name:'B',color:'#ad9ae9'}],rows}),matchesCharacter:(x,q)=>!q||NuvellSearch.matches({...x,reading:x.id===1?'さくら':'まな'},NuvellSearch.normalize(q)),save:async()=>{}})}});
+    const host=page.locator('#workspace-test'),nav=host.locator('#nav'),view=host.locator('#view');
+    await view.locator('[data-individual]').first().waitFor({timeout:10000});
+    const check=(v,msg)=>{if(!v)throw Error(msg)};
+    check(await view.locator('[data-individual]').count()===2,'initial registered list');
+    await host.locator('#q').fill('サクラ');check(await view.locator('[data-individual]').count()===1,'kana search');check(await view.locator('[data-individual]').first().getAttribute('data-individual')==='1','search identity');
+    await host.getByRole('button',{name:'検索をクリア'}).click();check(await view.locator('[data-individual]').count()===2,'search clear');
+    await nav.getByRole('button',{name:'＋登録',exact:true}).click();check(await view.locator('.boxitem').count()===2,'registration grid');
+    await host.locator('.accounts').getByRole('button',{name:'B',exact:true}).click();check(await view.locator('.boxitem').count()===1,'account filter');
+    await nav.getByRole('button',{name:'実別',exact:true}).click();check(await view.locator('.reverseTile').count()===2,'reverse grid');
+    await nav.getByRole('button',{name:'厳選予定',exact:true}).click();
+    await nav.getByRole('button',{name:'加撃計算',exact:true}).click();check(await view.locator('.teamcard').count()===4,'team slots');
+    await view.locator('.teamcard').first().click();await host.locator('#teamchoices').waitFor({timeout:5000});check(await host.locator('#teamchoices').innerText()!=='','team picker');
+    check(errors.length===0,'page errors: '+errors.join('; '));
+    result.push({name:'mounted fruit workspace: search, account filter, five tabs and team picker',ok:true});
+    page.off('pageerror',errorHandler);
+   }catch(e){result.push({name:'mounted fruit workspace: search, account filter, five tabs and team picker',ok:false,error:String(e.message||e)})}
+   finally{await page.evaluate(()=>{const x=globalThis.__workspaceTest;if(x){x.dispose();x.host.remove();delete globalThis.__workspaceTest}})}
    for(const x of result)console.log((x.ok?'PASS ':'FAIL ')+x.name+(x.detail?' '+x.detail:'')+(x.error?': '+x.error:''));
    console.log(result.filter(x=>x.ok).length+'/'+result.length+' browser tests passed');
-   if(result.some(x=>!x.ok))throw Error('Browser IndexedDB regression failed');
+   if(result.some(x=>!x.ok))throw Error('Browser regression failed');
   }finally{await context.close()}
  }finally{await browser.close()}
 }

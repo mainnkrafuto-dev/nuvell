@@ -2,7 +2,8 @@
 import {readFileSync} from 'node:fs';
 import {runInThisContext} from 'node:vm';
 async function run(read,load,log){
-for(const n of ["individuals.js","storage-migration.js","storage-queue.js","storage-startup.js","storage-box-delta.js","storage-fruit-delta.js","storage-undo-delta.js","storage-recovery.js","team-attack.js"])load(read(n),n);
+load(read("storage-idb.js"),"storage-idb.js");globalThis.NuvellProductionStorage=NuvellStorageAdapter.create("nuvell-storage-v1");
+for(const n of ["search.js","individuals.js","storage-migration.js","storage-queue.js","storage-startup.js","storage-box-delta.js","storage-fruit-delta.js","storage-undo-delta.js","storage-recovery.js","team-attack.js"])load(read(n),n);
 const {NuvellIndividuals:I,NuvellProductionMigration:M,NuvellProductionStartup:S,NuvellWriteQueue:Q,NuvellBoxDelta:B,NuvellFruitDelta:F,NuvellUndoDelta:U,NuvellStorageRecovery:R,NuvellTeamAttack:T}=globalThis;
 const clone=x=>JSON.parse(JSON.stringify(x)),eq=M.equal,A=(v,m="assertion failed")=>{if(!v)throw Error(m)};
 async function reject(fn){let failed=false;try{await fn()}catch(e){failed=true}A(failed,"expected rejection")}
@@ -13,7 +14,7 @@ const storage=raw=>{let m=new Map();if(raw!==undefined)m.set("nuvell-state-v2",r
 function db(initial=null){let row=clone(initial);return{read:async()=>clone(row),replace:async(s,rev=null)=>{A((row?.revision??null)===rev,"revision");row={...clone(s),revision:(rev??0)+1};return row.revision},patch:async({expectedRevision,put=[],remove=[],metadata={}})=>{A(row?.revision===expectedRevision,"revision");row={...apply(row,{put,remove,metadata}),revision:expectedRevision+1};return row.revision}}}
 function apply(s,p){let n=clone(s);for(const id of p.remove||[])delete n.individuals[id];for(const x of p.put||[])n.individuals[x.id]=clone(x);return{...n,...clone(p.metadata||{})}}
 const tests=[
-["shared search: kanji, kana, readings, alpha and dex numbers",()=>{const h=read("index.html"),i=h.indexOf("function searchNorm("),j=h.indexOf("const confirmedFamilies=",i);A(i>=0&&j>i);const {searchNorm,searchName}=new Function(h.slice(i,j)+";return {searchNorm,searchName}")();const c={name:"伊能忠敬",reading:"いのうただたか",dexNo:1234},a={name:"テストα",dexNo:5678};for(const q of ["伊能","いのう","イノウ","ｲﾉｳ","1234"])A(searchName(c,searchNorm(q)),q);for(const q of ["テストα","てすとアルファ","ﾃｽﾄα"])A(searchName(a,searchNorm(q)),q);A(!searchName(c,searchNorm("無関係")));const f=read("fruit-workspace-c9.js");A(h.includes("matchesCharacter(x,q)")&&f.includes("bridge.matchesCharacter(x,q)")&&!f.includes("x.name.toLowerCase().includes(query.toLowerCase())"))}],
+["shared search: kanji, kana, readings, alpha and dex numbers",()=>{const h=read("index.html"),{normalize:searchNorm,matches:searchName}=NuvellSearch;const c={name:"伊能忠敬",reading:"いのうただたか",dexNo:1234},a={name:"テストα",dexNo:5678};for(const q of ["伊能","いのう","イノウ","ｲﾉｳ","1234"])A(searchName(c,searchNorm(q)),q);for(const q of ["テストα","てすとアルファ","ﾃｽﾄα"])A(searchName(a,searchNorm(q)),q);A(!searchName(c,searchNorm("無関係")));const f=read("fruit-workspace-c9.js");A(h.includes("matchesCharacter(x,q)")&&f.includes("bridge.matchesCharacter(x,q)")&&!f.includes("x.name.toLowerCase().includes(query.toLowerCase())"))}],
 ["production JavaScript syntax and script references",()=>{let h=read("index.html");for(const m of h.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){let s=m[1].match(/\bsrc=["']\.\/([^"'?]+)(?:\?[^"']*)?["']/);if(s)new Function(read(s[1]));else if(!/\bsrc=/.test(m[1]))new Function(m[2])}new Function(read("team-attack-worker.js"));A(h.includes("nuvell-storage-v1")&&!h.includes("nuvell-preview-state-v2"))}],
 ["schema 2 migration and account isolation",()=>{let old=legacy(),s=I.migrate(old);A(s.schema===3&&eq(s.owned,old.owned)&&Object.keys(s.individuals).length===4&&old.schema===2&&I.assertState(s))}],
 ["invalid inventory rejected",async()=>{let s=legacy();s.owned["all:100"]=1;await reject(()=>I.migrate(s));s=fresh();s.owned["a:100"]=99;await reject(()=>I.assertState(s))}],
@@ -46,10 +47,9 @@ async function browserRegression(){
    await context.route('**/*',r=>r.request().url()==='http://nuvell-test.invalid/'?r.fulfill({contentType:'text/html',body:'<!doctype html><title>Isolated tests</title>'}):r.abort());
    const page=await context.newPage();
    await page.goto('http://nuvell-test.invalid/');
-   const adapters=[...read('index.html').matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].filter(m=>m[2].includes('root.NuvellProductionStorage=Object.freeze'));
-   if(adapters.length!==1)throw Error('Expected one production IndexedDB adapter');
    await page.addScriptTag({content:read('individuals.js')});
-   await page.addScriptTag({content:adapters[0][2]});
+   await page.addScriptTag({content:read('storage-idb.js')});
+   await page.addScriptTag({content:"globalThis.NuvellProductionStorage=NuvellStorageAdapter.create('nuvell-storage-v1');globalThis.NuvellPreviewStorage=NuvellStorageAdapter.create('nuvell-preview-storage-v1');"});
    for(const name of ['storage-migration.js','storage-queue.js','storage-startup.js','storage-box-delta.js','storage-fruit-delta.js','storage-undo-delta.js','storage-recovery.js'])await page.addScriptTag({content:read(name)});
    const result=await page.evaluate(async()=>{
     const {NuvellIndividuals:I,NuvellProductionStorage:D,NuvellProductionMigration:M,NuvellProductionStartup:S,NuvellWriteQueue:Q,NuvellStorageRecovery:R}=globalThis;
@@ -60,6 +60,7 @@ async function browserRegression(){
     const source=I.migrate(legacy(4)),first=Object.values(source.individuals)[0];Object.assign(first,{slotCount:3,fruits:[{fruitId:'same_atk',grade:'L'},null,null],goals:[{fruitId:'same_atk',grade:'EL'},null,null],tags:['keep']});
     const raw=JSON.stringify(source),key='nuvell-state-v2',mark='nuvell-idb-active-v1',payload=({revision,...state})=>state;
     await test('IndexedDB empty state and activation',async()=>{A(await D.read()===null);localStorage.setItem(key,raw);const x=await S.start();A(x.queue.status().revision===1&&eq(x.state,source));A(localStorage.getItem(mark)==='1'&&localStorage.getItem(key)===raw)});
+    await test('production and preview database isolation',async()=>{const P=globalThis.NuvellPreviewStorage,PS=globalThis.NuvellPreviewStartup;A(await P.read()===null);const p=I.migrate(legacy(2));localStorage.setItem('nuvell-preview-state-v2',JSON.stringify(p));const x=await PS.start();A(eq(x.state,p)&&eq(payload(await D.read()),source)&&localStorage.getItem('nuvell-preview-idb-active-v1')==='1');await P.patch({expectedRevision:1,metadata:{previewOnly:true}});A(!(await D.read()).previewOnly&&eq(payload(await D.read()),source))});
     await test('IndexedDB committed payload and repeated startup',async()=>{const row=await D.read();A(row.revision===1&&eq(payload(row),source));const x=await S.start();A(eq(x.state,source));A((await M.migrate()).status==='already-migrated')});
     await test('IndexedDB stale revision and transaction rollback',async()=>{const before=await D.read();await rejects(()=>D.patch({expectedRevision:0,remove:[first.id]}));A(eq(await D.read(),before));await rejects(()=>D.patch({expectedRevision:before.revision,remove:[first.id],put:[{id:'invalid',value:()=>{}}]}));A(eq(await D.read(),before))});
     await test('IndexedDB competing writes accept exactly one revision',async()=>{const before=await D.read(),race=await Promise.allSettled([D.patch({expectedRevision:before.revision,metadata:{marker:'a'}}),D.patch({expectedRevision:before.revision,metadata:{marker:'b'}})]);A(race.filter(x=>x.status==='fulfilled').length===1);const after=await D.read();A(after.revision===before.revision+1&&eq(after.individuals,before.individuals))});

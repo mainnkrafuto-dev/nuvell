@@ -46,7 +46,6 @@ jobs:
           if not ready: print('Initial icon collection and preview publication not yet complete; production unchanged')
           PY
       - name: Validate production runtime against candidate
-        if: steps.gate.outputs.ready == 'true'
         run: |
           mkdir -p /tmp/catalog-validation/tests /tmp/catalog-validation/catalog/verified
           cp terminal-catalog.js search.js individuals.js /tmp/catalog-validation/
@@ -56,6 +55,17 @@ jobs:
           cd /tmp/catalog-validation
           node tests/terminal-invalid.test.cjs
           node tests/terminal-catalog.test.cjs "$GITHUB_WORKSPACE/validated-preview/catalog/terminal-candidate"
+      - name: Verify production app integration and storage isolation
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          s=Path('index.html').read_text()
+          assert 'NuvellTerminalCatalog.stage(data,terminal[0],terminal[1])' in s
+          assert 'terminalActiveCount||data.length' in s
+          assert 'nuvell-data.json' in s and 'nuvell-preview-data.json' not in s
+          assert 'nuvell-state-v2' in s and 'nuvell-preview-state-v2' not in s
+          assert 'catalog/terminal-candidate/' in s
+          PY
       - name: Validate image and detail coverage and preserve published identities
         if: steps.gate.outputs.ready == 'true'
         run: |

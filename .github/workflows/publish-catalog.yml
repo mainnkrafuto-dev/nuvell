@@ -1,0 +1,89 @@
+name: Publish validated character catalog
+on:
+  schedule:
+    - cron: '53 21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: production-catalog-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell-preview
+          ref: main
+          path: validated-preview
+          sparse-checkout: |
+            catalog/terminal-candidate
+            catalog/verified/master.json
+            tests/terminal-catalog.test.cjs
+            tests/terminal-invalid.test.cjs
+            team-model.js
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check published candidate readiness
+        id: gate
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path('validated-preview/catalog/terminal-candidate/manifest.json')
+          m=json.loads(p.read_text())
+          ready=set(m.get('localIcons',[]))==set(m['activeDexNos']+m['historicalDexNos'])
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('ready='+str(ready).lower(),file=f)
+          if not ready: print('Initial icon collection and preview publication not yet complete; production unchanged')
+          PY
+      - name: Validate production runtime against candidate
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          mkdir -p /tmp/catalog-validation/tests /tmp/catalog-validation/catalog/verified
+          cp terminal-catalog.js search.js individuals.js /tmp/catalog-validation/
+          cp validated-preview/team-model.js /tmp/catalog-validation/
+          cp validated-preview/tests/terminal-{catalog,invalid}.test.cjs /tmp/catalog-validation/tests/
+          cp validated-preview/catalog/verified/master.json /tmp/catalog-validation/catalog/verified/
+          cd /tmp/catalog-validation
+          node tests/terminal-invalid.test.cjs
+          node tests/terminal-catalog.test.cjs "$GITHUB_WORKSPACE/validated-preview/catalog/terminal-candidate"
+      - name: Validate image and detail coverage and preserve published identities
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('validated-preview/catalog/terminal-candidate')
+          m=json.loads((p/'manifest.json').read_text())
+          expected=set(m['activeDexNos']+m['historicalDexNos'])
+          assert len(expected)==len(m['activeDexNos'])+len(m['historicalDexNos'])
+          assert len(m['localIcons'])==len(expected) and set(m['localIcons'])==expected
+          rows=[r['dexNo'] for f in (p/'details').glob('*.json') for r in json.loads(f.read_text())['characters']]
+          assert len(rows)==len(expected) and set(rows)==expected
+          for n in expected:
+              f=p/'icons'/f'{n//100:04d}'/f'{n}.webp'
+              with f.open('rb') as s: h=s.read(12)
+              assert len(h)==12 and h[:4]==b'RIFF' and h[8:]==b'WEBP' and int.from_bytes(h[4:8],'little')+8==f.stat().st_size,n
+          old=Path('catalog/terminal-candidate/manifest.json')
+          if old.exists():
+              o=json.loads(old.read_text())
+              assert set(o['activeDexNos']+o['historicalDexNos'])<=expected,'Refusing to drop published dex'
+          PY
+      - name: Publish validated bundle only
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          mkdir -p catalog/terminal-candidate
+          cp -r validated-preview/catalog/terminal-candidate/. catalog/terminal-candidate/
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add catalog/terminal-candidate
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish validated character catalog"
+            git push origin HEAD:main
+          fi

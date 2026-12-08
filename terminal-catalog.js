@@ -21,13 +21,14 @@ function stage(base,master,manifest){
  for(const [n,a] of additions){
   const row=rows.get(n),peer=a.existingDexNos?.some(p=>p!==n&&(index.has(p)||additions.has(p)));
   const fresh=a.kind==='new_character'&&a.displayNameStatus==='automatic_listing'&&Array.isArray(a.existingDexNos)&&a.existingDexNos.length===0&&Array.isArray(a.successorOf)&&a.successorOf.length===0&&typeof a.sourcePage==='string'&&/^https:\/\/game\.technophere\.com\/monst\/char\/\d+\/$/.test(a.sourcePage);
-  if(!peer&&!fresh)return fail('missing source peer');
+  const manual=a.kind==='manual_character'&&a.provenance==='user_confirmed_game_screenshot'&&a.displayNameStatus==='user_confirmed'&&a.sourcePage===null&&Array.isArray(a.existingDexNos)&&a.existingDexNos.length===0&&Array.isArray(a.successorOf)&&a.successorOf.length===0&&local.has(n);
+  if(!peer&&!fresh&&!manual)return fail('missing source peer');
   const acquisition=a.acquisition||[];
   const gacha=acquisition.some(v=>typeof v==='string'&&v.startsWith('ガチャ'));
   const subtype=acquisition.includes('ガチャ（恒常）')?'regular':acquisition.includes('ガチャ（限定）')?'limited':gacha?'seasonal':null;
-  result.push({dexNo:n,name:a.displayName,originalName:a.displayName,reading:row.displayNameReading,element:row.element,formation:row.formation,race:row.race,shot:row.shot,battleType:row.battleType,rarity:row.rarity,image_source:'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/'+n+'.webp',category:gacha?'gacha':'other',subtype:gacha?subtype:null,acquisition:gacha?(subtype==='regular'?'permanent':subtype==='limited'?'limited':subtype==='seasonal'?'seasonal':'gacha'):'other',historical:historical.has(n)});
+  result.push({dexNo:n,name:a.displayName,originalName:a.displayName,reading:row.displayNameReading,element:row.element,formation:row.formation,race:row.race,shot:row.shot,battleType:row.battleType,rarity:row.rarity,image_source:manual?new URL('./catalog/terminal-candidate/icons/'+String(Math.floor(n/100)).padStart(4,'0')+'/'+n+'.webp',root.location?.href||'https://mainnkrafuto-dev.github.io/nuvell-preview/').href:'https://game.technophere.com/monst/wp-content/uploads/monst-lab/icon/'+n+'.webp',category:gacha?'gacha':'other',subtype:gacha?subtype:null,acquisition:gacha?(subtype==='regular'?'permanent':subtype==='limited'?'limited':subtype==='seasonal'?'seasonal':'gacha'):'other',historical:historical.has(n)});
  }
- for(const c of result){const row=rows.get(Number(c.dexNo));if(row.displayName)c.name=row.displayName;if(row.displayNameReading)c.reading=row.displayNameReading;if(local.has(Number(c.dexNo)))c.icon=new URL('./catalog/terminal-candidate/icons/'+String(Math.floor(Number(c.dexNo)/100)).padStart(4,'0')+'/'+c.dexNo+'.webp',root.location?.href||'https://mainnkrafuto-dev.github.io/nuvell/').href}
+ for(const c of result){const row=rows.get(Number(c.dexNo));if(row.displayName)c.name=row.displayName;if(row.displayNameReading)c.reading=row.displayNameReading;if(local.has(Number(c.dexNo)))c.icon=new URL('./catalog/terminal-candidate/icons/'+String(Math.floor(Number(c.dexNo)/100)).padStart(4,'0')+'/'+c.dexNo+'.webp',root.location?.href||'https://mainnkrafuto-dev.github.io/nuvell-preview/').href}
  const check=root.NuvellSearch.applyMaster(result,master);
  return check.ok?{ok:true,characters:result,activeCount:active.size,historicalCount:historical.size,retiredTo:{...retired}}:fail(check.reason);
 }
@@ -39,7 +40,7 @@ function classify(base,classification){
  if(rows.size!==classification.characters.length||rows.size!==ids.size||base.length!==ids.size)return fail('classification coverage');
  for(const n of ids){const r=rows.get(n);if(!r||!ids.has(r.familyId)||!ids.has(r.artworkId)||!Number.isInteger(r.rarity)||r.rarity<1||r.rarity>6||!Array.isArray(r.sourceAcquisition)||r.sourceAcquisition.some(x=>typeof x!=='string')||(r.displayNameOverride!==null&&typeof r.displayNameOverride!=='string'))return fail('invalid classification '+n);if(rows.get(r.familyId)?.familyId!==r.familyId||rows.get(r.artworkId)?.artworkId!==r.artworkId||rows.get(r.artworkId)?.familyId!==r.familyId)return fail('inconsistent group '+n)}
  const family=new Map(),artwork=new Map();
- const characters=base.map(c=>{const r=rows.get(Number(c.dexNo));family.set(c.dexNo,r.familyId);artwork.set(c.dexNo,r.artworkId);return {...c,name:r.displayNameOverride||c.name,rarity:r.rarity,familyId:r.familyId,artworkId:r.artworkId,sourceAcquisition:r.sourceAcquisition.slice(),actualAcquisition:r.actualAcquisition,series:r.series||c.subtype||null,...(r.series?{subtype:r.series}:{})}});
+ const characters=base.map(c=>{const r=rows.get(Number(c.dexNo));family.set(c.dexNo,r.familyId);artwork.set(c.dexNo,r.artworkId);return {...c,name:String(r.displayNameOverride||c.name).replace(/[（(]通常[）)]/g,''),rarity:r.rarity,familyId:r.familyId,artworkId:r.artworkId,sourceAcquisition:r.sourceAcquisition.slice(),actualAcquisition:r.actualAcquisition,series:r.series||c.subtype||null,...(r.series?{subtype:r.series}:{})}});
  return {ok:true,characters,family,artwork};
 }
 root.NuvellTerminalCatalog=Object.freeze({stage,classify});

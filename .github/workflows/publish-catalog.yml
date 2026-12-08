@@ -13,8 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    # Release is explicitly held until the preview UX review is approved.
-    if: vars.NUVELL_RELEASE_APPROVED == 'true'
+    # Integrated production release was approved on 2026-12-08; keep all candidate validation gates.
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

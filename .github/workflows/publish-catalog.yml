@@ -4,10 +4,11 @@ on:
     paths:
       - '.github/workflows/publish-catalog.yml'
   schedule:
-    - cron: '53 21 * * *'
+    - cron: '53 3,9,15,21 * * *'
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: production-catalog-publication
   cancel-in-progress: false
@@ -28,6 +29,7 @@ jobs:
             catalog/verified/master.json
             tests/terminal-catalog.test.cjs
             tests/terminal-invalid.test.cjs
+            tests/classification.test.cjs
             team-model.js
           sparse-checkout-cone-mode: false
           persist-credentials: false
@@ -51,11 +53,12 @@ jobs:
           mkdir -p /tmp/catalog-validation/tests /tmp/catalog-validation/catalog/verified
           cp terminal-catalog.js search.js individuals.js /tmp/catalog-validation/
           cp validated-preview/team-model.js /tmp/catalog-validation/
-          cp validated-preview/tests/terminal-{catalog,invalid}.test.cjs /tmp/catalog-validation/tests/
+          cp validated-preview/tests/terminal-{catalog,invalid}.test.cjs validated-preview/tests/classification.test.cjs /tmp/catalog-validation/tests/
           cp validated-preview/catalog/verified/master.json /tmp/catalog-validation/catalog/verified/
           cd /tmp/catalog-validation
           node tests/terminal-invalid.test.cjs
           node tests/terminal-catalog.test.cjs "$GITHUB_WORKSPACE/validated-preview/catalog/terminal-candidate"
+          node tests/classification.test.cjs "$GITHUB_WORKSPACE/validated-preview/catalog/terminal-candidate"
       - name: Verify production app integration and storage isolation
         run: |
           python - <<'PY'
@@ -100,4 +103,17 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Publish validated character catalog"
             git push origin HEAD:main
+          fi
+      - name: Request Pages build if published catalog is not live
+        if: steps.gate.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          local_hash=$(sha256sum catalog/terminal-candidate/manifest.json | cut -d' ' -f1)
+          live_hash=$(curl --fail --silent --show-error --max-time 30 "https://mainnkrafuto-dev.github.io/nuvell/catalog/terminal-candidate/manifest.json?v=$(git rev-parse HEAD)" | sha256sum | cut -d' ' -f1) || live_hash=unavailable
+          if [ "$local_hash" != "$live_hash" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          else
+            echo "Published catalog is already live"
           fi

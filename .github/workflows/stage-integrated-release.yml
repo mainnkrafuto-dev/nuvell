@@ -1,0 +1,92 @@
+name: Validate integrated production release
+on:
+  push:
+    branches: ['release/2026-12-08']
+    paths: ['.github/workflows/stage-integrated-release.yml', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: integrated-release-2026-12-08
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell-preview
+          ref: e1c3a9d763a6ba3a73b81f7be76f4f0410c6edf0
+          path: reviewed-preview
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Integrate reviewed files without touching production data
+        run: |
+          set -euo pipefail
+          cp reviewed-preview/*.js .
+          cp -r reviewed-preview/tests reviewed-preview/tools .
+          cp -r reviewed-preview/docs/. docs/
+          for d in terminal-candidate verified guardians manual; do
+            mkdir -p "catalog/$d"
+            cp -r "reviewed-preview/catalog/$d/." "catalog/$d/"
+          done
+          cp reviewed-preview/catalog/fruits.json catalog/fruits.json
+          mkdir -p nuvell-base
+          ln -s ../catalog nuvell-base/catalog
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('tests/team-browser.test.cjs')
+          p.write_text(p.read_text().replace('nuvell-preview-state-v2','nuvell-state-v2').replace('nuvell-preview-idb-active-v1','nuvell-idb-active-v1'))
+          s=Path('index.html').read_text()
+          assert 'nuvell-storage-v1' in s and 'nuvell-data.json' in s and 'NuvellProductionStartup' in s
+          assert 'nuvell-preview-state-v2' not in s and 'nuvell-preview-data.json' not in s
+          assert 'nuvell-pre-idb-backup-v1' in s and 'nuvell-migration-backup' in s
+          PY
+      - name: Verify all published character identities, icon files and data
+        run: |
+          set -euo pipefail
+          node tests/terminal-invalid.test.cjs
+          node tests/terminal-catalog.test.cjs catalog/terminal-candidate
+          node tests/classification.test.cjs catalog/terminal-candidate
+          node tests/character-master.test.cjs
+          node tests/character-details.test.cjs
+          node tests/team-model.test.cjs
+          node tests/team-persistence.test.cjs
+          node tests/approved-review.test.cjs
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('catalog/terminal-candidate')
+          m=json.loads((p/'manifest.json').read_text())
+          expected=set(m['activeDexNos']+m['historicalDexNos'])
+          assert len(expected)==len(m['activeDexNos'])+len(m['historicalDexNos'])
+          assert set(m['localIcons'])==expected and 4143 in expected
+          rows=[r['dexNo'] for f in (p/'details').glob('*.json') for r in json.loads(f.read_text())['characters']]
+          assert len(rows)==len(expected) and set(rows)==expected
+          for n in expected:
+              f=p/'icons'/f'{n//100:04d}'/f'{n}.webp'
+              h=f.read_bytes()
+              assert h[:4]==b'RIFF' and h[8:12]==b'WEBP' and int.from_bytes(h[4:8],'little')+8==len(h),n
+          PY
+      - name: Verify production browser and legacy state migration
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium webkit
+          python3 -m http.server 8765 >/tmp/nuvell-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tests/team-browser.test.cjs
+          node tests/catalog-browser.test.cjs
+      - name: Save validated release candidate
+        run: |
+          set -euo pipefail
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add index.html *.js catalog/terminal-candidate catalog/verified catalog/guardians catalog/manual catalog/fruits.json docs tests tools
+          git diff --cached --check
+          git commit -m "Integrate reviewed nuvell app and full catalog [validated release]"
+          git push origin HEAD:refs/heads/release/2026-12-08

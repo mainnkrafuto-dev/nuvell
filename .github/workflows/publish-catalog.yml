@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/publish-catalog.yml'
+      - 'tests/latest-publication-browser.test.cjs'
   schedule:
     - cron: '53 3,9,15,21 * * *'
   workflow_dispatch:
@@ -92,6 +93,21 @@ jobs:
               o=json.loads(old.read_text())
               assert set(o['activeDexNos']+o['historicalDexNos'])<=expected,'Refusing to drop published dex'
           PY
+      - name: Stage and browser-test new catalog before publication
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p catalog/terminal-candidate
+          cp -r validated-preview/catalog/terminal-candidate/. catalog/terminal-candidate/
+          if git diff --quiet -- catalog/terminal-candidate && [ "$GITHUB_EVENT_NAME" != push ]; then
+            echo "No catalog changes; browser regression already tested on publication"
+            exit 0
+          fi
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium webkit
+          python3 -m http.server 8765 > /tmp/nuvell-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
+          node tests/latest-publication-browser.test.cjs
       - name: Publish validated bundle only
         if: steps.gate.outputs.ready == 'true'
         run: |

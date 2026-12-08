@@ -9,6 +9,7 @@ on:
       - '*.js'
       - 'catalog/fruits.json'
       - 'scripts/test_app.mjs'
+      - 'tests/team-*.cjs'
       - '.github/workflows/full-catalog-validation.yml'
 permissions:
   contents: read
@@ -27,12 +28,26 @@ jobs:
       - run: python -m unittest discover -s scripts -p 'test_full*.py'
       - run: python scripts/collect_full.py --offline
   app:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-save --no-package-lock playwright@1.51.1
-      - run: node scripts/test_app.mjs --browser
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify reviewed team attack integration
+        run: |
+          set -euo pipefail
+          node tests/team-model.test.cjs
+          node tests/team-persistence.test.cjs
+          node tests/approved-review.test.cjs
+          mkdir -p nuvell-base
+          ln -s ../catalog nuvell-base/catalog
+          python3 -m http.server 8765 > /tmp/nuvell-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
+          node tests/team-browser.test.cjs
+      - name: Verify foundation and storage regression
+        if: ${{ !cancelled() }}
+        run: node scripts/test_app.mjs --browser

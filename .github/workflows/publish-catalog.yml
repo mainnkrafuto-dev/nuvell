@@ -45,7 +45,8 @@ jobs:
           from pathlib import Path
           p=Path('validated-preview/catalog/terminal-candidate/manifest.json')
           m=json.loads(p.read_text())
-          ready=set(m.get('localIcons',[]))==set(m['activeDexNos']+m['historicalDexNos'])
+          missing=set(m.get('missingIcons',[])); local=set(m.get('localIcons',[]))
+          ready=missing<=set(m.get('provisionalDexNos',[])) and not missing&local and local|missing==set(m['activeDexNos']+m['historicalDexNos'])
           with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('ready='+str(ready).lower(),file=f)
           if not ready: print('Initial icon collection and preview publication not yet complete; production unchanged')
           PY
@@ -81,10 +82,11 @@ jobs:
           m=json.loads((p/'manifest.json').read_text())
           expected=set(m['activeDexNos']+m['historicalDexNos'])
           assert len(expected)==len(m['activeDexNos'])+len(m['historicalDexNos'])
-          assert len(m['localIcons'])==len(expected) and set(m['localIcons'])==expected
+          missing=set(m.get('missingIcons',[])); local=set(m['localIcons'])
+          assert missing<=set(m.get('provisionalDexNos',[])) and not missing&local and len(m['localIcons'])==len(local) and local|missing==expected
           rows=[r['dexNo'] for f in (p/'details').glob('*.json') for r in json.loads(f.read_text())['characters']]
           assert len(rows)==len(expected) and set(rows)==expected
-          for n in expected:
+          for n in local:
               f=p/'icons'/f'{n//100:04d}'/f'{n}.webp'
               with f.open('rb') as s: h=s.read(12)
               assert len(h)==12 and h[:4]==b'RIFF' and h[8:]==b'WEBP' and int.from_bytes(h[4:8],'little')+8==f.stat().st_size,n
@@ -92,6 +94,7 @@ jobs:
           if old.exists():
               o=json.loads(old.read_text())
               assert set(o['activeDexNos']+o['historicalDexNos'])<=expected,'Refusing to drop published dex'
+              assert set(o.get('localIcons',[]))<=local,'Refusing to drop published icons'
           PY
       - name: Stage and browser-test new catalog before publication
         if: steps.gate.outputs.ready == 'true'

@@ -744,3 +744,9 @@
 - テスター c870fae3ab64aa8b9f665bc309308031fe1024f7 engine-metrics-16：既存fine_verify shadowの2seed×81変換（中心±.5px、横縦±.02、中心patchのper-channel NCCで幾何選択、held/full RGB相関とRMSで別領域確認）を実OpenCV.jsに実装。通常のtile/verify/retry無変更。初回/属性/範囲/正逆一致、second_weak_imageのみ、通常retry同一首位.83以上.85未満に限定。元首位fine<.85で停止、到達時は既存全競合をfine比較して.12以上の次点差・同一元Noを必要とする。fine数値キャッシュ最大4096件（query object単位、物理枠判定は別）、fine calls/ms/templateCalls/transformsを計測。閾値緩和なし、autoRegister=false。注入スコア5ケース（回復/競合僅差/目標未達/初回弱/通常retry弱）隔離JS全成功。実WASMのdeterminismテスト追加。精度向上と追加負荷は未検証、正解欠損酷似ケースの既存課題も解消されていない。本番/保存/既存BOX/Collector無変更。
 - CI 49767816544 Audit、49767816550 Live、49767816657 Teamすべて実行中。https://github.com/mainnkrafuto-dev/nuvell-preview/actions/runs/49767816544
 - 次の速度の主戦場は117秒の位置合わせ。粗特徴量の追加改善より優先。全倍率を根拠なく削らず、候補ごとのFFT前計算再利用・全探索等価の上界など、実機で主要コストを削る可能性のある方法を検討する。FFT既存shadowは前計算含め約11%のCI改善だが、iPhoneでの優位性は未証明。採用する場合は現行OpenCVとの直接実機比較・判定差・熱を測り、速度/正確さ/抑発熱を同時評価する。追加の最適化で同じ精度を下げない。実機227→実用規模→安全な登録統合の流れを維持。
+
+
+### 2026-12-16 engine-metrics-16 全CI合格・実用化の判断基準
+- テスター c870fae3ab64aa8b9f665bc309308031fe1024f7 のAudit49767816544 / Live49767816550 / Team49767816657すべて成功。実WASM fine determinism 8 calls/120 templates/1188 transforms/258.665ms（CI端末の小規模試験）、厳格救済ゲート5ケース合格。1500非重複合成試験Chromium211583.6ms/WebKit204074ms、fine.calls=0（このfixtureでは対象なし）。従来known100/89正通過/11保留/誤0、unknown100全保留。実機の救済数・追加処理時間・熱・独立真値は未確認。既存欠損酷似の2誤通過は未解決。本番・実保存は無変更。
+- 227枠141.3秒を単純比例した場合1500枠約934秒（15分34秒）。実機1500枠の予測/保証ではなく、現状の処理量の問題を示す参考値。CI合成1500枠は25参照/30元画像で実BOX全属性4439参照の速度を証明しない。実用化は可能性があるが大規模実用性能は未達。
+- 次の実機試験はengine-metrics-16の同じ8枚/227枠を1回。141.3秒/11保留を基準にfineRecoveryの対象数・成功数・追加ms・元No不変・誤確定を比較し、発熱不明は不明として扱う。今は確認済みの実行版を固定し、新たな試作で試験を後ろ倒ししない。精密照合117秒の主負荷を次の速度改善の主対象とする。FFTの実機比較、全探索の安全な計算削減・公開参照事前計算を実効性で選ぶ。精度/発熱を犠牲にせず、登録統合の安全性を維持。新規CIなし。最新合格 https://github.com/mainnkrafuto-dev/nuvell-preview/actions/runs/49767816544

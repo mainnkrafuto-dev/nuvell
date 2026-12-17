@@ -930,3 +930,7 @@
 ### 2026-12-17 engine-metrics-33 初回レイアウト失敗の自動再取得
 - ユーザー訂正: report17は同じ11枚で初回認識ボタン失敗、再度ボタンを押すだけで成功。画像差し替えはなし。report17のlayoutRetryHistoryを再確認。failedはcanvas-scaleでframe5/6とも候補0/scroll null、native-stripsのretrySelection.replaced=[]/retained=[5,6]、同じ無効RGBで再度no grid evidence。recoveredでは同じ入力でreplaced=[5,6]。前段の自動復旧との説明だけでは不十分、ユーザー再操作が必要だった。根本のブラウザ読み出し失敗原因は未確定。
 - preview 2eba3f7adab2e99b634f225989d9522219cc58af はno grid evidenceの場合、問題枠のみ最大2回のnative再読込（2回目は元Fileの新規blob URLと120msの解放間隔）、不良候補が残れば同一データのworker再起動を抑止。再取得失敗時に当該枠のRGBを次回へ保持しない。通常成功経路、グリッド/重複/総数の合格基準、画像認識、登録/保存不変。上限を超える真の入力不良は従来どおりエラー。retries内訳をpassesに記録。Chromium/WebKit UIモックで初回native読出し真黒→fresh成功、一回のクリック/worker2回/エラーなしを再現する回帰を追加。CI実行中、実機での再現性確認は未実施。engine32の連続境界shadow継承。公開カタログ再生成なし。本番・Collector未変更。ユーザーreport非公開。
+
+
+### 2026-12-17 engine-metrics-33 CI・公開確認完了
+- preview 2eba3f7adab2e99b634f225989d9522219cc58af のTeam50015587987/Live50015587981/Audit50015588014全成功。Team test job154175805898、recognition-index job154183667282成功。publish-recognitionは意図通りskip。初回読み出し復旧回帰・連続境界shadowを含む実装が公開検査を通過。次回は同じサブBOX321枠を新規選択し、初回ボタン操作からの挙動、要確認/救済、連続境界shadow、clientElapsedMsとlayoutRetryHistoryを確認。自動テスト成功とiPhone実機の再現性は区別する。新規コード変更・本番変更なし。

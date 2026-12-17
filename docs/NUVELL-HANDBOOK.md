@@ -934,3 +934,9 @@
 
 ### 2026-12-17 engine-metrics-33 CI・公開確認完了
 - preview 2eba3f7adab2e99b634f225989d9522219cc58af のTeam50015587987/Live50015587981/Audit50015588014全成功。Team test job154175805898、recognition-index job154183667282成功。publish-recognitionは意図通りskip。初回読み出し復旧回帰・連続境界shadowを含む実装が公開検査を通過。次回は同じサブBOX321枠を新規選択し、初回ボタン操作からの挙動、要確認/救済、連続境界shadow、clientElapsedMsとlayoutRetryHistoryを確認。自動テスト成功とiPhone実機の再現性は区別する。新規コード変更・本番変更なし。
+
+
+### 2026-12-17 report18 engine-metrics-33 実機復旧・連続境界監査成功
+- 321枠/11画像、42634ms、要確認3、救済8（通常7/境界1）、registration_preview115/mapping_review203/recognition_review3、mapping_unresolved0、missingReferenceImagesなし。report17比+4844ms、recognitionMs38655、worker39166、assetRead762、precision28993、通常救済+1。今回全候補の目視正誤は未報告。
+- layoutRetryHistoryはrecovered一件。canvas-scaleで6枚目no grid evidence、native-stripsではretained=[6]、fresh-native-stripsでreplaced=[6]/retained=[]。今回追加した二段階再取得が実機で機能し、同じ処理内で認識完了した記録。ユーザー操作の有無は今回明示未確認だがログ上は先行failed履歴なし。初回不良読み出し自体は残る。恒久的な全端末保証ではない。
+- 連続境界run2件ともwouldPass=true、101比較ずつ、最終score .827653/.800585、margin .394617/.607259、外側元strict anchor合格・riskなし・全体順序一致。既存applyBoundaryは単枠のみのため2件order_or_anchor保留、次はrun全体の厳密な再検証・atomic promotionを追加する候補。残1水末尾の最終.772430/margin.659245、同属性右anchor不足。今後は安全な合格統合、実登録・保存/同期・重複対策・初見UIの統合検証を完了条件とし、要確認ゼロを完成の必須条件にしない。メイン背景補正・カタログ更新時キャッシュ改善・追加高速化は安全性/初見UXを損なわない範囲で区切る。本体統合前の実登録は未実装、今回コード変更なし。個人report非公開。

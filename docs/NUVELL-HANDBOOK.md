@@ -955,3 +955,9 @@
 ### 2026-12-17 engine-metrics-36 WebKitキャッシュ回帰への対応
 - engine35 Team50030391252/Live50030391282成功、Audit50030391431失敗。recognition-index job154232670894でAtomic boundary run acceptance合格、Chromiumのcross-release cache合格、WebKitの1500-slot distinct RGB stress合格。その後、同hash別commitの取得回数が期待0に対し1で失敗。WebKitでworker→window間のCacheStorage再利用が確認できなかった。内部の不成功原因（API非対応/環境等）は未確定。検査を緩和せず保存方式変更。
 - preview 34160cbc53a50be458da5ab9c28c96cfcb23d4dd: 公開認識資産専用IndexedDB nuvell-preview-recognition-public-v2へ変更。所持個体等の既存DBとは独立、bytes/metaの2store、SHA256キー、毎回検証、256MiB/512件のFIFO上限・書込み/evictionを単一トランザクションで処理（複数タブも直列化）。open失敗/blocked/3秒timeout、quota/transaction失敗は通常の検証済み取得へfallback。旧CacheStorageは読み書きしない。個人データ不保存、認識判定・登録・本体不変。既存cross-release/破損/誤hash/容量例外テストをIndexedDBに対応させ、同hash取得0の要件を維持。CI未完、WebKit実際の改善は未確認。今後は初回の取得コストを過度に追わず、安定性・登録統合を優先。新規カタログ公開なし。
+
+
+### 2026-12-17 engine-metrics-36 CI合格・37 スクショ順序の精密化
+- engine36 Team50034176339/Live50034176260/Audit50034176373全成功、認識index job154239613739成功。IndexedDB版のキャッシュ回帰は合格。実端末でのカタログ更新跨ぎの速度は未測定。認識エンジンを固定して本体統合する方針は維持。
+- ユーザー追加指示: 所持数が増えるほど小さくなるスクロールバー位置差でも画像順を正しく自動補正する。旧planは全フレームのバー検出に加え隣接差>8pxが必須だったため、近接だけで並べ替え候補を全廃していた。preview 163fce71d2e2119badf96dac5d6606b7f00b0519 で差>8制限を撤廃、バー数値順を既存全行被覆・重複判定で検証する。入力順・単純バー順の両方が失敗した場合、近接/同値バーの候補を最小未使用位置+8px以内に限定し、元の列相関・行進み・総個体数・全画像使用で順序を探索する。64状態/240辺上限、競合する結果は保留、閾値は不変。通常の入力順成功経路は追加探索なし。orderStrategyをlayout結果に付記。バー未検出の並べ替えは今回対象外。
+- 既存8画像227体fixtureで4px差の入れ替え・同値バーの入れ替え・行順/総個体数検証の回帰を追加。60画像の既存最大規模検査は維持。CI実行中/実機未検証。本体統合の保存・登録経路の調査は行ったが、今回のコード変更は順序補正のみ。本番/実登録/所持データ/Collector変更なし。個人画像非公開。

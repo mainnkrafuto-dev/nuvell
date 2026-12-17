@@ -945,3 +945,8 @@
 ### 2026-12-17 engine-metrics-34 連続境界救済の採用と開発の区切り
 - preview f209190a130758559e647417bd7b2f168fa1890a: report18で監査合格した連続境界2〜4枠を既存bounded-boundaryの合格判定へ接続。各枠の元候補/全候補verify/score/margin/元strict外側アンカー/属性badge/risk/登録先mappingを再検証し、同じ両側アンカー間の全枠が合格かつ元No順序が一致した場合のみ一括反映。1件でも不合格ならrun全体保留。既存単枠条件を維持、救済個体はanchorにしない、元shadow証拠保持、実登録不可。合成回帰に全員合格、途中の比較不足、badge欠損、異なるanchor、risk、mapping不整合で全員保留を追加。CI実行中（Audit50029614028/Live50029614062/Team50029614186）、実機未確認。report18から要確認3→1、救済8→10見込み（同じ画像証拠の場合）。
 - 開発を仕上げへ移す。認識改善の終着点は安全な登録候補を提供できること、要確認0は必須としない。無限の個別救済・高速化実験は打ち切り、残る弱画像/属性端・キャッシュ再利用は初見UXと安全性を損なわない限り後続改善として区別。次段階は本体統合・通常合格UI・明示的登録・既存個体IDと実/目標/タグ/編成保護・二重登録防止・保存失敗復旧・Drive同期の統合回帰。既存index.htmlのpersistState/queue、storage-box-delta.js、individuals.jsを確認済み。認識側で直接DBを書かず、本体の既存保存経路へ接続する。検証済み全形態メタデータと登録先の再検証を行う。追加/差分登録等の仕様を未承認のまま破壊的に決めない。本体コード・保存・Collector・公開カタログは今回未変更。最終実機検証は統合段階にまとめ、単独の反復試験を最小化する。個人report非公開。
+
+
+### 2026-12-17 engine-metrics-35 カタログ更新跨ぎの認識資産キャッシュ
+- ユーザーからカタログ更新時対策の確認。毎週の追加キャラでURL変更に伴う再取得が初見UXを損なうため本体統合前に扱う。preview 55289603467bdcf45d35a1c404fe0bf0b3ba46b4 で公開認識資産のみCacheStorageへSHA256キーで保存、commit URL変更後も同一byte長/同一hashの資産を再利用する。release pointerは毎回no-store、現行revision/manifest/各資産のサイズとSHA256を従来通り検証し、キャッシュヒット時にも毎回検証、破損は削除し正規URLから再取得。変更された資産は新hashで別扱い。画像・個体情報・認識結果・ユーザー設定を保存しない。local fixtureは対象外。既存の認識判定/decoded LRUは変更なし。
+- 1 worker内書込み直列化、encoded payload予算256MiB/512件のFIFO管理。複数タブ同時書込み・ブラウザ独自のquota/evictionで厳密な全体上限や永続性は保証しない。CacheStorage利用不能/容量超過時は検証済みネットワーク読込で継続。metricsにpersistentHits/HitBytes/Misses/Writes/Corrupt/Failures追加。既存workerブラウザ回帰に別commit同hashの通信不要・破損修復・誤hash拒否・quota例外fallbackを追加。CI未完、実機・実際のカタログ更新を跨ぐ性能は未測定。全資産が更新で変わる場合は再取得必要、初回cold download/書込みコスト・資産分割変更も評価対象。キャッシュによる全体速度改善を確約しない。engine34の連続境界採用継承。本番・登録・保存・Collector変更なし。次は統合を優先し、必要な検証をまとめる。個人report非公開。

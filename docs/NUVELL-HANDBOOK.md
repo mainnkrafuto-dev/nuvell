@@ -868,3 +868,9 @@
 - report13 95154ms、要確認8、条件付き救済35。ユーザーが救済35体の全候補を目視し誤り0と確認。report12 93116ms比+2038ms（+2.19%）、同1391枠・同terminalRevision・全slotの候補図鑑No一致。旧判定から新合格35枠、合格から保留0枠。ただし撮影入力の前処理再試行対象が異なり、stage1 candidate値が60枠で異なる。前回通常合格1枠が今回は救済、前回保留1枠が今回は通常合格の入替あり。救済35という件数だけの完全再現ではない。全BOX正解率の証明ではない。
 - recognitionMs 88689→90547、workerMs 89671→91539、coarse rank24967→25094（kernel20843→20862）、precision score55479→56147、alignment46327→46829、FFT match31774→32181、calls409415→409711、tile24976→24996、verify3863→3865、retry2656→2657。救済判定単独の計時なし、+2.038s全てを救済コストとみなさない。前処理再試行が異なるため同一画像処理量ではない。次回は救済判定/レビュー画像取得の個別計時も検討。
 - boundedAcceptance considered38/promoted35/blocked.image_evidence3。残りは弱画像3（最終score約.694/.628/.627、margin約.311/.344/.383）、属性2、mapping3。現条件は有望だが別BOXでの目視検証を維持、単に閾値をさらに下げない。救済は既存候補の承認のみで、スコア計算や再照合を削っていない。速度改善のseeded coarseは別CI合格済み、未配布。現行実験を基準とし今後の速度改善は既存救済を保持し比較する。本番や所持データ変更なし。
+
+
+### 2026-12-17 engine-metrics-29 粗照合先行評価の実機実験
+- Audit49979508536成功、recognition-index job154057242186、配布済み旧SIMD/新コンパイルの全gallery 88780出力（反復含む100 query）、scalar oracleとの全score一致、中央値29.0336→16.3490ms（43.69%短縮、CIホスト）。artifact17083505143 から候補3631B SHA256 c02af5c5f69f214466ff951e1ddf5eb033c28ce710e548d5713710f360185f6f、Git blob a82566a802f904457464e710ba4eedd81bef42d9 完全一致を確認。
+- preview 38833cd094f74d7e6f173953d48ceefc684b62e6: recognition-coarse-seeded.wasm を coarse=simd-seeded 明示時のみ選択し、SHA照合・旧simd/JSの選択を維持。既存FFT/初回/最終/救済条件無変更。acceptanceMs と reviewImagesMs、acceptPolicyをJSONに計測追加。配布バイナリ全gallery parity、Chromium/WebKit Workerで旧新の全結果・救済・登録レビュー一致、liveハッシュ検証追加。CI未完、公開確認後の実機のみ次へ。速度基準95.154秒、要確認8/救済35。旧coarse kernel20.862秒のCI比換算で約86秒が目安、保証しない。URL https://mainnkrafuto-dev.github.io/nuvell-preview/recognition-capture.html?ncc=fft-contig&final=selective&initial=adaptive&coarse=simd-seeded&accept=bounded 。
+- 実機データはメイン1391体が全所持、別大規模BOXはない。約300体のサブBOXを汎用性の未見データ検証として使用する方針、規模同等を要求しない。メインは性能回帰、サブは汎用性、負例は合成テスト。残り弱画像3/属性2/mapping3は未解決、次段階で別途検証。現行本番・保存・Collector無変更。

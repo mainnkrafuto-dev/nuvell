@@ -940,3 +940,8 @@
 - 321枠/11画像、42634ms、要確認3、救済8（通常7/境界1）、registration_preview115/mapping_review203/recognition_review3、mapping_unresolved0、missingReferenceImagesなし。report17比+4844ms、recognitionMs38655、worker39166、assetRead762、precision28993、通常救済+1。今回全候補の目視正誤は未報告。
 - layoutRetryHistoryはrecovered一件。canvas-scaleで6枚目no grid evidence、native-stripsではretained=[6]、fresh-native-stripsでreplaced=[6]/retained=[]。今回追加した二段階再取得が実機で機能し、同じ処理内で認識完了した記録。ユーザー操作の有無は今回明示未確認だがログ上は先行failed履歴なし。初回不良読み出し自体は残る。恒久的な全端末保証ではない。
 - 連続境界run2件ともwouldPass=true、101比較ずつ、最終score .827653/.800585、margin .394617/.607259、外側元strict anchor合格・riskなし・全体順序一致。既存applyBoundaryは単枠のみのため2件order_or_anchor保留、次はrun全体の厳密な再検証・atomic promotionを追加する候補。残1水末尾の最終.772430/margin.659245、同属性右anchor不足。今後は安全な合格統合、実登録・保存/同期・重複対策・初見UIの統合検証を完了条件とし、要確認ゼロを完成の必須条件にしない。メイン背景補正・カタログ更新時キャッシュ改善・追加高速化は安全性/初見UXを損なわない範囲で区切る。本体統合前の実登録は未実装、今回コード変更なし。個人report非公開。
+
+
+### 2026-12-17 engine-metrics-34 連続境界救済の採用と開発の区切り
+- preview f209190a130758559e647417bd7b2f168fa1890a: report18で監査合格した連続境界2〜4枠を既存bounded-boundaryの合格判定へ接続。各枠の元候補/全候補verify/score/margin/元strict外側アンカー/属性badge/risk/登録先mappingを再検証し、同じ両側アンカー間の全枠が合格かつ元No順序が一致した場合のみ一括反映。1件でも不合格ならrun全体保留。既存単枠条件を維持、救済個体はanchorにしない、元shadow証拠保持、実登録不可。合成回帰に全員合格、途中の比較不足、badge欠損、異なるanchor、risk、mapping不整合で全員保留を追加。CI実行中（Audit50029614028/Live50029614062/Team50029614186）、実機未確認。report18から要確認3→1、救済8→10見込み（同じ画像証拠の場合）。
+- 開発を仕上げへ移す。認識改善の終着点は安全な登録候補を提供できること、要確認0は必須としない。無限の個別救済・高速化実験は打ち切り、残る弱画像/属性端・キャッシュ再利用は初見UXと安全性を損なわない限り後続改善として区別。次段階は本体統合・通常合格UI・明示的登録・既存個体IDと実/目標/タグ/編成保護・二重登録防止・保存失敗復旧・Drive同期の統合回帰。既存index.htmlのpersistState/queue、storage-box-delta.js、individuals.jsを確認済み。認識側で直接DBを書かず、本体の既存保存経路へ接続する。検証済み全形態メタデータと登録先の再検証を行う。追加/差分登録等の仕様を未承認のまま破壊的に決めない。本体コード・保存・Collector・公開カタログは今回未変更。最終実機検証は統合段階にまとめ、単独の反復試験を最小化する。個人report非公開。

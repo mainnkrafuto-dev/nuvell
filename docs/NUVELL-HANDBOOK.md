@@ -950,3 +950,8 @@
 ### 2026-12-17 engine-metrics-35 カタログ更新跨ぎの認識資産キャッシュ
 - ユーザーからカタログ更新時対策の確認。毎週の追加キャラでURL変更に伴う再取得が初見UXを損なうため本体統合前に扱う。preview 55289603467bdcf45d35a1c404fe0bf0b3ba46b4 で公開認識資産のみCacheStorageへSHA256キーで保存、commit URL変更後も同一byte長/同一hashの資産を再利用する。release pointerは毎回no-store、現行revision/manifest/各資産のサイズとSHA256を従来通り検証し、キャッシュヒット時にも毎回検証、破損は削除し正規URLから再取得。変更された資産は新hashで別扱い。画像・個体情報・認識結果・ユーザー設定を保存しない。local fixtureは対象外。既存の認識判定/decoded LRUは変更なし。
 - 1 worker内書込み直列化、encoded payload予算256MiB/512件のFIFO管理。複数タブ同時書込み・ブラウザ独自のquota/evictionで厳密な全体上限や永続性は保証しない。CacheStorage利用不能/容量超過時は検証済みネットワーク読込で継続。metricsにpersistentHits/HitBytes/Misses/Writes/Corrupt/Failures追加。既存workerブラウザ回帰に別commit同hashの通信不要・破損修復・誤hash拒否・quota例外fallbackを追加。CI未完、実機・実際のカタログ更新を跨ぐ性能は未測定。全資産が更新で変わる場合は再取得必要、初回cold download/書込みコスト・資産分割変更も評価対象。キャッシュによる全体速度改善を確約しない。engine34の連続境界採用継承。本番・登録・保存・Collector変更なし。次は統合を優先し、必要な検証をまとめる。個人report非公開。
+
+
+### 2026-12-17 engine-metrics-36 WebKitキャッシュ回帰への対応
+- engine35 Team50030391252/Live50030391282成功、Audit50030391431失敗。recognition-index job154232670894でAtomic boundary run acceptance合格、Chromiumのcross-release cache合格、WebKitの1500-slot distinct RGB stress合格。その後、同hash別commitの取得回数が期待0に対し1で失敗。WebKitでworker→window間のCacheStorage再利用が確認できなかった。内部の不成功原因（API非対応/環境等）は未確定。検査を緩和せず保存方式変更。
+- preview 34160cbc53a50be458da5ab9c28c96cfcb23d4dd: 公開認識資産専用IndexedDB nuvell-preview-recognition-public-v2へ変更。所持個体等の既存DBとは独立、bytes/metaの2store、SHA256キー、毎回検証、256MiB/512件のFIFO上限・書込み/evictionを単一トランザクションで処理（複数タブも直列化）。open失敗/blocked/3秒timeout、quota/transaction失敗は通常の検証済み取得へfallback。旧CacheStorageは読み書きしない。個人データ不保存、認識判定・登録・本体不変。既存cross-release/破損/誤hash/容量例外テストをIndexedDBに対応させ、同hash取得0の要件を維持。CI未完、WebKit実際の改善は未確認。今後は初回の取得コストを過度に追わず、安定性・登録統合を優先。新規カタログ公開なし。

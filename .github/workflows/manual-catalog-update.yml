@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: '通常は update のまま開始'
+        description: '通常は update / 画像の補完だけなら images_only'
         type: choice
-        options: [update, reviewed_seed]
+        options: [update, images_only, reviewed_seed]
         default: update
       bwiki_urls:
         description: 'BWIKI詳細URL（一覧から見つからない場合のみ）'
@@ -61,12 +61,12 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        # A single explicit operator commit from the exact verified seed parent starts the first live check.
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '5f6ea9e06516788e3930359b95bd0f20cabd2229' && github.event.head_commit.message == 'Run first explicitly requested live catalog update [2026-12-19]'))
+        if: github.event_name == 'workflow_dispatch'
         id: lease
+        env:
+          UPDATE_MODE: ${{ inputs.mode }}
         run: |
           set -eu
-          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python - <<'PY'
@@ -75,14 +75,17 @@ jobs:
           p=Path('catalog/source-policy/manual-update.json')
           state=json.loads(p.read_text())
           if state.get('status')=='running':raise SystemExit('Previous run requires checkpoint recovery; no requests allowed.')
-          p.write_text(json.dumps({'schema':1,'status':'running','runId':os.environ['GITHUB_RUN_ID'],'startedAt':time.time()},indent=2)+'\n')
+          p.write_text(json.dumps({'schema':1,'status':'running','runId':os.environ['GITHUB_RUN_ID'],'mode':os.environ['UPDATE_MODE'],'startedAt':time.time()},indent=2)+'\n')
           PY
           git add catalog/source-policy/manual-update.json
           git commit -m 'Record explicitly initiated manual catalog update'
           git push origin HEAD:main
       - name: Stage known verified facts without network
+        env:
+          UPDATE_MODE: ${{ inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
+          if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
           python collector-source/scripts/source_sample_replay.py \
             --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
             --evidence collector-source/catalog/source-policy/sample-reviewed-evidence.json \
@@ -92,18 +95,21 @@ jobs:
             --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
             --bridge /tmp/reviewed-seed/bridge.json --reviewed-seed --result /tmp/seed-result.json
       - name: Owner-triggered live delta collection only
-        if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'update') || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '5f6ea9e06516788e3930359b95bd0f20cabd2229' && github.event.head_commit.message == 'Run first explicitly requested live catalog update [2026-12-19]')
+        if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
         env:
+          UPDATE_MODE: ${{ inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
-          python -u collector-source/scripts/source_manual_update.py \
-            --state catalog/source-policy/progress.json --catalog /tmp/terminal-stage \
-            --output /tmp/manual-collection --bwiki "$BWIKI_URLS" --gamewith "$GAMEWITH_URLS"
-          PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
-            --catalog /tmp/terminal-stage --review /tmp/manual-collection/merged.json \
-            --extraction /tmp/manual-collection/extraction.json --bridge /tmp/manual-collection/bridge.json \
-            --result /tmp/delta-result.json
+          if [ "$UPDATE_MODE" = update ]; then
+            python -u collector-source/scripts/source_manual_update.py \
+              --state catalog/source-policy/progress.json --catalog /tmp/terminal-stage \
+              --output /tmp/manual-collection --bwiki "$BWIKI_URLS" --gamewith "$GAMEWITH_URLS"
+            PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
+              --catalog /tmp/terminal-stage --review /tmp/manual-collection/merged.json \
+              --extraction /tmp/manual-collection/extraction.json --bridge /tmp/manual-collection/bridge.json \
+              --result /tmp/delta-result.json
+          fi
           PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
           from pathlib import Path
           from manual_catalog_apply import retrieve_icons,write
@@ -200,7 +206,7 @@ jobs:
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '5f6ea9e06516788e3930359b95bd0f20cabd2229' && github.event.head_commit.message == 'Run first explicitly requested live catalog update [2026-12-19]')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

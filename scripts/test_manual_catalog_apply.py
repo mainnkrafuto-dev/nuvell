@@ -51,6 +51,21 @@ class Apply(unittest.TestCase):
             ext={'formGroups':[{'dexNos':[9598,9599],'source_url':pre['source_url'],'method':'explicit_form_tabs'}],
                  'extracted':{'gamewith':[{'source_url':r['sourceEvidence']['gamewith']} for r in rows]}}
             self.assertEqual(apply(root,{'characters':rows},ext,{},lambda s:s)['added'],[9599])
+    def test_complementary_elements_require_explicit_family_and_provenance(self):
+        from manual_catalog_apply import groups
+        pre=source(9598,'新規','獣神化前');post=source(9599,'新規 勇者','獣神化')
+        for r in (pre,post):
+            r['identityVerification']='unique_exact_form_and_matching_abilities'
+            r['normalizationIssues']={'bwiki':['missing explicit attribute/hit type']}
+            r['fieldSources'].update({k:['bwiki','gamewith'] for k in ('race','battleType','rarity','abilityRows.アビリティ')},element=['gamewith'])
+            r['abilityRows']={'アビリティ':[{'label':'アビリティ','text':'アンチワープ','abilities':['アンチワープ']}]}
+        raw={'characters':[pre,post]}
+        ext={'formGroups':[{'dexNos':[9598,9599],'source_url':pre['source_url'],'method':'explicit_form_tabs'}],
+                 'extracted':{'gamewith':[{'source_url':r['sourceEvidence']['gamewith']} for r in (pre,post)]}}
+        self.assertEqual(groups(raw,ext,{}),[({9598,9599},'explicit_form_tabs')])
+        self.assertEqual(groups(raw,{},{}),[])
+        post['fieldSources']['race']=['gamewith']
+        self.assertEqual(groups(raw,ext,{}),[])
     def test_independent_exact_icon(self):
         from PIL import Image
         from io import BytesIO
@@ -76,6 +91,19 @@ class Apply(unittest.TestCase):
             self.assertEqual(net.calls,[url]);self.assertEqual(r['added'],[9599])
             self.assertEqual(read(root/'manifest.json')['missingIcons'],[])
             self.assertTrue((root/'icons/0095/9599.webp').exists())
+    def test_reviewed_local_icon_import(self):
+        from PIL import Image
+        from manual_catalog_apply import install_supplied_icon
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);fixture(root)
+            pre=source(9598,'新規','獣神化前');post=source(9599,'新規 鮮血','獣神化')
+            bridge={'relationshipIssues':[],'candidateReview':[{'dexNo':9598,'recognitionTargets':[9599],'mappingDecision':'single_target_review'}]}
+            apply(root,{'characters':[pre,post]},{},bridge,lambda s:s,reviewed_seed=True)
+            p=root/'reviewed.png';Image.new('RGBA',(70,70),'red').save(p)
+            with self.assertRaises(ValueError):install_supplied_icon(root,9599,'違う','獣神化',p)
+            self.assertEqual(install_supplied_icon(root,9599,post['name'],post['formation'],p)['added'],[9599])
+            self.assertEqual(read(root/'manifest.json')['missingIcons'],[])
+            with self.assertRaises(ValueError):install_supplied_icon(root,9599,post['name'],post['formation'],p)
     def test_blocked_image_does_not_contact_other_origins(self):
         from source_access import PolicyStop
         class Net:

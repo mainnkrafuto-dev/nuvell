@@ -43,7 +43,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mainnkrafuto-dev/nuvell-collector
-          ref: 34de0d7660d8305af6324b956c43a3a7e176362c
+          ref: 3f727e4651004080b086cd9aea4a2087801436fb
           path: collector-source
           sparse-checkout: |
             scripts
@@ -61,10 +61,10 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification'))
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'afa7ef9dd8ec6a12e65717153b20d0d8c59c908d' && github.event.head_commit.message == 'Import confirmed cached character forms offline and enable reviewed supplied icons'))
         id: lease
         env:
-          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') && 'images_only' || inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'afa7ef9dd8ec6a12e65717153b20d0d8c59c908d' && github.event.head_commit.message == 'Import confirmed cached character forms offline and enable reviewed supplied icons') && 'reviewed_seed' || inputs.mode }}
         run: |
           set -eu
           if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
@@ -83,7 +83,7 @@ jobs:
           git push origin HEAD:main
       - name: Stage known verified facts without network
         env:
-          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') && 'images_only' || inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'afa7ef9dd8ec6a12e65717153b20d0d8c59c908d' && github.event.head_commit.message == 'Import confirmed cached character forms offline and enable reviewed supplied icons') && 'reviewed_seed' || inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
           if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
@@ -95,10 +95,30 @@ jobs:
             --catalog /tmp/terminal-stage --review /tmp/reviewed-seed/merged.json \
             --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
             --bridge /tmp/reviewed-seed/bridge.json --reviewed-seed --result /tmp/seed-result.json
+      - name: Replay previously collected records offline
+        if: (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'afa7ef9dd8ec6a12e65717153b20d0d8c59c908d' && github.event.head_commit.message == 'Import confirmed cached character forms offline and enable reviewed supplied icons')
+        run: |
+          mkdir -p /tmp/saved-replay
+          PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
+          from pathlib import Path
+          from source_manual_update import stage
+          from manual_catalog_apply import read,write
+          root=Path('/tmp/terminal-stage')
+          extraction=read(Path('catalog/source-policy/manual-review/extraction.json'))
+          manifest=read(root/'manifest.json')
+          published=[r for p in sorted((root/'details').glob('*.json')) for r in read(p)['characters']]
+          merged,bridge=stage(extraction,manifest,published)
+          for name,data in [('merged',merged),('bridge',bridge),('extraction',extraction)]:
+              write(Path('/tmp/saved-replay')/(name+'.json'),data)
+          PY
+          PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
+            --catalog /tmp/terminal-stage --review /tmp/saved-replay/merged.json \
+            --extraction /tmp/saved-replay/extraction.json --bridge /tmp/saved-replay/bridge.json \
+            --result /tmp/delta-result.json
       - name: Owner-triggered live delta collection only
-        if: (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only'))
+        if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
         env:
-          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') && 'images_only' || inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'afa7ef9dd8ec6a12e65717153b20d0d8c59c908d' && github.event.head_commit.message == 'Import confirmed cached character forms offline and enable reviewed supplied icons') && 'reviewed_seed' || inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
@@ -208,7 +228,7 @@ jobs:
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'afa7ef9dd8ec6a12e65717153b20d0d8c59c908d' && github.event.head_commit.message == 'Import confirmed cached character forms offline and enable reviewed supplied icons')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

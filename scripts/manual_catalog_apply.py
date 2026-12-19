@@ -32,11 +32,23 @@ def valid_source(r):
     try:return set(e)=={'bwiki','gamewith'} and scope_url(e['bwiki'])[0]==BWIKI and scope_url(e['gamewith'])[0]==GAMEWITH and e['bwiki']==r['source_url']
     except (KeyError,TypeError,ValueError,PolicyStop):return False
 def acq(r):return tuple(r.get('pageMetadata',{}).get('入手方法',[]))
+def verified_element(r):
+    f=r.get('fieldSources',{})
+    if set(f.get('element',[]))=={'bwiki','gamewith'}:return True
+    return (r.get('identityVerification')=='unique_exact_form_and_matching_abilities'
+            and f.get('element')==['gamewith']
+            and all(set(f.get(k,[]))=={'bwiki','gamewith'} for k in
+                    ('race','battleType','rarity','abilityRows.アビリティ'))
+            and bool(r.get('abilityRows',{}).get('アビリティ'))
+            and r.get('normalizationIssues',{}).get('bwiki') is not None
+            and 'missing explicit attribute/hit type' in r['normalizationIssues']['bwiki'])
+
+
 def eligible(r):
     return (r.get('status')=='staged' and r.get('publishable') is False and valid_source(r)
             and type(r.get('dexNo')) is int and r['dexNo']>0
             and r.get('element') in ELEMENTS and r.get('formation') in RANK
-            and {'bwiki','gamewith'}<=set(r.get('fieldSources',{}).get('element',[]))
+            and verified_element(r)
             and isinstance(r.get('name'),str) and r['name'].strip()
             and isinstance(r.get('race'),str) and r['race'] not in ('','不明')
             and r.get('shot') in ('反射','貫通') and r.get('battleType') in ('パワー','バランス','スピード','砲撃','超パワー','超バランス','超スピード','超砲撃')
@@ -81,7 +93,7 @@ def groups(merged, extraction, bridge, reviewed_seed=False):
             if c.get('mappingDecision') not in ('single_target_review','choose_target_review') or not validated_group(ids,rows) or ids&used:continue
             result.append((ids,'reviewed_branch_evidence'));used|=ids
     for n,r in rows.items():
-        if n in used or not eligible(r) or RANK[r['formation']] not in (1,2):continue
+        if n in used or not eligible(r) or r.get('identityVerification') or RANK[r['formation']] not in (1,2):continue
         e=r['sourceEvidence'];raw=extraction.get('extracted',{})
         if all(sum(x.get('source_url')==e[s] for x in raw.get(s,[]))==1 for s in ('bwiki','gamewith')):
             result.append(({n},'single_form_both_sources'));used.add(n)
@@ -109,6 +121,7 @@ def detail(r, image=False):
             'statTotalAvailability':{},'abilityRows':abilities,'pageMetadata':copy.deepcopy(r['pageMetadata']),
             'image_source':r.get('image_source'),'abilities':{v:[a for z in abilities.get(k,[]) for a in z['abilities']] for k,v in KEYS.items()},
             'skillFacts':copy.deepcopy(facts),'provenance':{'type':'dual_source','sources':r['sourceEvidence'],'fields':r['fieldSources'],'reviewedSourceFields':r.get('reviewedSourceFields',{})}}
+    if r.get('identityVerification'):result['provenance']['identityVerification']=r['identityVerification']
     for level,x in p['levels'].items():
         result['statAvailability'][level]='present' if x['raw'] else 'required_missing' if x['withTasu'] else 'not_listed'
         result['statTotalAvailability'][level]=x['totalAvailability']
@@ -269,6 +282,41 @@ def retrieve_icons(root,state,network=None,extraction=None):
         m['localIcons']=sorted(local);m['missingIcons']=sorted(missing)
         revision(root,m)
     return result
+
+
+def install_supplied_icon(root,n,full_name,formation,image_path):
+    """Offline only: accept a reviewed, permission-cleared supplied square
+    icon for an already published exact form. The operator must verify
+    the depicted character; the filename alone is never identity evidence."""
+    from PIL import Image
+    m=read(root/'manifest.json')
+    if n not in m.get('missingIcons',[]) or n in m['localIcons']:
+        raise ValueError('not a missing published icon')
+    if indexed(m['additions']).get(n,{}).get('kind')!='dual_source_character':
+        raise ValueError('not a dual-source addition')
+    p=root/'details'/f'{n//100:04d}.json';shard=read(p)
+    d=next(x for x in shard['characters'] if x['dexNo']==n)
+    if norm(full_name)!=norm(d['fullName']) or formation!=d['formation']:
+        raise ValueError('supplied identity does not match catalog')
+    dest=root/'icons'/f'{n//100:04d}'/f'{n}.webp'
+    if dest.exists():raise ValueError('refusing to overwrite existing icon')
+    body=image_path.read_bytes()
+    if len(body)>2*1024*1024:raise ValueError('supplied image too large')
+    with Image.open(BytesIO(body)) as im:
+        if im.format not in ('JPEG','PNG','WEBP') or im.width!=im.height or not 48<=im.width<=512:
+            raise ValueError('invalid square icon')
+        im.load()
+        out=BytesIO();im.convert('RGBA').save(out,'WEBP',lossless=True)
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    dest.write_bytes(out.getvalue())
+    d['missingFields']=[x for x in d.get('missingFields',[]) if x not in ('local icon not verified','画像未取得')]
+    d['provenance']['icon']={'source':'operator_supplied_reviewed_icon',
+        'inputSha256':hashlib.sha256(body).hexdigest(),'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()}
+    write(p,shard)
+    m['missingIcons']=sorted(set(m['missingIcons'])-{n})
+    m['localIcons']=sorted(set(m['localIcons'])|{n})
+    revision(root,m)
+    return {'added':[n],'held':[]}
 
 
 def main():

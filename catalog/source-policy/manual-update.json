@@ -1,6 +1,28 @@
 {
   "schema": 1,
-  "status": "running",
+  "status": "validated_commit",
   "runId": "50466048816",
-  "startedAt": 1797669427.365186
+  "startedAt": 1797669427.365186,
+  "endedAt": 1797671458.5752995,
+  "results": {
+    "seed": {
+      "added": [],
+      "held": [],
+      "retired": []
+    },
+    "delta": {
+      "added": [],
+      "held": [],
+      "retired": []
+    },
+    "icon": {
+      "added": [],
+      "held": [
+        {
+          "dexNo": 9599,
+          "reason": "origin cooldown active"
+        }
+      ]
+    }
+  }
 }

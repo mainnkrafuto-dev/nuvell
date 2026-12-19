@@ -1,0 +1,736 @@
+{
+  "mode": "manual_delta_review",
+  "publishable": false,
+  "indexCoverageComplete": false,
+  "pages": [
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E9%A6%96%E9%A1%B5",
+      "kind": "index",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E5%AE%AB%E6%9C%AC%E6%AD%A6%E8%97%8F",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%C2%B7%E5%AE%AB%E6%9C%AC%E6%AD%A6%E8%97%8F",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%CE%B1",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%CE%B1",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%89%E7%8E%96%CE%B1",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%8F%B6%CE%B1",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%94%E6%9C%88%CE%B1",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E5%AE%B6%E7%9A%84%E4%BA%94%E8%83%9E%E8%83%8E",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%EF%BC%86%E5%9B%9B%E5%8F%B6",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%94%E6%9C%88%EF%BC%86%E4%B8%8A%E6%9D%89%E6%BF%91%E5%8F%B6",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%EF%BC%86%E4%B8%89%E7%8E%96",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%E8%8A%82%C2%B7%E4%B8%8A%E6%9D%89%E9%A3%8E%E5%A4%AA%E9%83%8E%26%E6%BF%91%E5%8F%B6",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E6%9C%B1%E4%B8%BD%E5%8F%B6",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%C2%B7%E6%9C%B1%E4%B8%BD%E5%8F%B6",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/26730",
+      "kind": "index",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/284",
+      "kind": "index",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596019",
+      "kind": "detail",
+      "status": "parsed"
+    },
+    {
+      "url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593",
+      "kind": "detail",
+      "status": "parsed"
+    }
+  ],
+  "deferredPages": [],
+  "unmatchedGameWithLabels": [
+    {
+      "dexNo": 9614,
+      "name": "中野一花＆四葉",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9615,
+      "name": "ゲレンデを駆ける五つ子 中野一花＆四葉",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9616,
+      "name": "中野五月＆上杉らいは",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9617,
+      "name": "二人で作る冬の思い出 中野五月＆上杉らいは",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9618,
+      "name": "中野二乃＆三玖",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9619,
+      "name": "氷上で煌めく五つ子 中野二乃＆三玖",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9620,
+      "name": "仲良し兄妹のクリスマス 上杉風太郎＆らいは",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 1196,
+      "name": "ラブゾンビ・ジュリエット",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9621,
+      "name": "ネクロマンス・ジュリエット",
+      "reason": "no unique exact GameWith index label"
+    },
+    {
+      "dexNo": 9622,
+      "name": "ネクロプレゼント・ジュリエット",
+      "reason": "no unique exact GameWith index label"
+    }
+  ],
+  "formGroups": [
+    {
+      "dexNos": [
+        1860,
+        1861,
+        1862,
+        5977,
+        9601
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E5%AE%AB%E6%9C%AC%E6%AD%A6%E8%97%8F",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        2392,
+        5978,
+        9602
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%C2%B7%E5%AE%AB%E6%9C%AC%E6%AD%A6%E8%97%8F",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9603,
+        9604
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%CE%B1",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9605,
+        9606
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%CE%B1",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9607,
+        9608
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%89%E7%8E%96%CE%B1",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9609,
+        9610
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%8F%B6%CE%B1",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9611,
+        9612
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%94%E6%9C%88%CE%B1",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9614,
+        9615
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%EF%BC%86%E5%9B%9B%E5%8F%B6",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9616,
+        9617
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%94%E6%9C%88%EF%BC%86%E4%B8%8A%E6%9D%89%E6%BF%91%E5%8F%B6",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        9618,
+        9619
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%EF%BC%86%E4%B8%89%E7%8E%96",
+      "method": "explicit_form_tabs"
+    },
+    {
+      "dexNos": [
+        1194,
+        1195,
+        1196,
+        3174,
+        6143,
+        9621
+      ],
+      "source_url": "https://wiki.biligame.com/gwdz/%E6%9C%B1%E4%B8%BD%E5%8F%B6",
+      "method": "explicit_form_tabs"
+    }
+  ],
+  "assetsFetched": false,
+  "requests": 27,
+  "contentRequests": 25,
+  "observedNewDexNos": [
+    1194,
+    1195,
+    1196,
+    1860,
+    1861,
+    1862,
+    2392,
+    3174,
+    3807,
+    9601,
+    9602,
+    9603,
+    9604,
+    9605,
+    9606,
+    9607,
+    9608,
+    9609,
+    9610,
+    9611,
+    9612,
+    9613,
+    9614,
+    9615,
+    9616,
+    9617,
+    9618,
+    9619,
+    9620,
+    9621,
+    9622
+  ],
+  "stagedNewDexNos": [],
+  "preservedActiveCount": 4487,
+  "preservedHistoricalCount": 1,
+  "normalizationErrors": {
+    "bwiki": [
+      {
+        "dexNo": 1860,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1861,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1862,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 5977,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9601,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 2392,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 5978,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9602,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9603,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9604,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9605,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9606,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9607,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9608,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9609,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9610,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9611,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9612,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9613,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9614,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9615,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9616,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9617,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9618,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9619,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9620,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1194,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1195,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1196,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 3174,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 6143,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9621,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 3807,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 6144,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9622,
+        "reason": "missing or invalid element"
+      }
+    ],
+    "gamewith": []
+  },
+  "review": [],
+  "upstreamReview": [
+    {
+      "name": "ジュリエット",
+      "formation": "進化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "ネクロプリンセスジュリエット",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "ネクロマンス・ジュリエット",
+      "formation": "真獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "ラブゾンビ・ジュリエット",
+      "formation": "神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野一花α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野三玖α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野二乃α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野五月α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野四葉α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "二天一流の剣士宮本武蔵",
+      "formation": "進化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "二天一流を極めし花婿剣聖宮本武蔵",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "宮本武蔵",
+      "formation": "進化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "恋に囚われしゾンビプリンセスジュリエット",
+      "formation": "獣神化・改",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "悲劇の乙女ジュリエット",
+      "formation": "進化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "生涯無敗の剣聖宮本武蔵",
+      "formation": "神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "笑顔届けるちびっこサンタ中野家の五つ子",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596019"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜に弾ける五つ子の四女中野四葉α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜に微笑む五つ子の三女中野三玖α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜に華やぐ五つ子の五女中野五月α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜を彩る五つ子の長女中野一花α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜を飾る五つ子の次女中野二乃α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "開眼せし二天一流の剣聖宮本武蔵",
+      "formation": "獣神化・改",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    }
+  ],
+  "status": "review",
+  "updatedAt": 1797671455.2975676
+}

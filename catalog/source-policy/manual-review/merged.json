@@ -1,0 +1,594 @@
+{
+  "schema": 1,
+  "mode": "offline_source_review",
+  "publishable": false,
+  "characters": [],
+  "review": [
+    {
+      "name": "ジュリエット",
+      "formation": "進化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "ネクロプリンセスジュリエット",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "ネクロマンス・ジュリエット",
+      "formation": "真獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "ラブゾンビ・ジュリエット",
+      "formation": "神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野一花α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野三玖α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野二乃α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野五月α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "中野四葉α",
+      "formation": "獣神化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "二天一流の剣士宮本武蔵",
+      "formation": "進化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "二天一流を極めし花婿剣聖宮本武蔵",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "宮本武蔵",
+      "formation": "進化前",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "恋に囚われしゾンビプリンセスジュリエット",
+      "formation": "獣神化・改",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "悲劇の乙女ジュリエット",
+      "formation": "進化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "生涯無敗の剣聖宮本武蔵",
+      "formation": "神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "笑顔届けるちびっこサンタ中野家の五つ子",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596019"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜に弾ける五つ子の四女中野四葉α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜に微笑む五つ子の三女中野三玖α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜に華やぐ五つ子の五女中野五月α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜を彩る五つ子の長女中野一花α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "聖夜を飾る五つ子の次女中野二乃α",
+      "formation": "獣神化",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    },
+    {
+      "name": "開眼せし二天一流の剣聖宮本武蔵",
+      "formation": "獣神化・改",
+      "dexNos": [],
+      "sourceEvidence": {
+        "bwiki": [],
+        "gamewith": [
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
+        ]
+      },
+      "reason": "ambiguous or unmatched source identity"
+    }
+  ],
+  "errors": [
+    {
+      "source": "bwiki",
+      "dexNo": 1860,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 1861,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 1862,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 5977,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9601,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 2392,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 5978,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9602,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9603,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9604,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9605,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9606,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9607,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9608,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9609,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9610,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9611,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9612,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9613,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9614,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9615,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9616,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9617,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9618,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9619,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9620,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 1194,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 1195,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 1196,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 3174,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 6143,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9621,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 3807,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 6144,
+      "reason": "missing or invalid element"
+    },
+    {
+      "source": "bwiki",
+      "dexNo": 9622,
+      "reason": "missing or invalid element"
+    }
+  ],
+  "normalizationErrors": {
+    "bwiki": [
+      {
+        "dexNo": 1860,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1861,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1862,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 5977,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9601,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 2392,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 5978,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9602,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9603,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9604,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9605,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9606,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9607,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9608,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9609,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9610,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9611,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9612,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9613,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9614,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9615,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9616,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9617,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9618,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9619,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9620,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1194,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1195,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 1196,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 3174,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 6143,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9621,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 3807,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 6144,
+        "reason": "missing or invalid element"
+      },
+      {
+        "dexNo": 9622,
+        "reason": "missing or invalid element"
+      }
+    ],
+    "gamewith": []
+  }
+}

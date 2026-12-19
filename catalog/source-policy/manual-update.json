@@ -1,4 +1,6 @@
 {
   "schema": 1,
-  "status": "ready"
+  "status": "running",
+  "runId": "50465835817",
+  "startedAt": 1797669222.0618913
 }

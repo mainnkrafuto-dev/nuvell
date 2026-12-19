@@ -62,12 +62,13 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '9842cdc7fd6d54e4cd83a772241befa2ef119f39' && github.event.head_commit.message == 'Import seven reviewed catalog icons supplied by the operator')
         id: lease
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '9842cdc7fd6d54e4cd83a772241befa2ef119f39' && github.event.head_commit.message == 'Import seven reviewed catalog icons supplied by the operator') && 'images_only' || inputs.mode }}
         run: |
           set -eu
+          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python - <<'PY'
@@ -83,7 +84,7 @@ jobs:
           git push origin HEAD:main
       - name: Stage known verified facts without network
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '9842cdc7fd6d54e4cd83a772241befa2ef119f39' && github.event.head_commit.message == 'Import seven reviewed catalog icons supplied by the operator') && 'images_only' || inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
           if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
@@ -116,12 +117,30 @@ jobs:
             --extraction /tmp/saved-replay/extraction.json --bridge /tmp/saved-replay/bridge.json \
             --result /tmp/delta-result.json
       - name: Owner-triggered live delta collection only
-        if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
+        if: (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '9842cdc7fd6d54e4cd83a772241befa2ef119f39' && github.event.head_commit.message == 'Import seven reviewed catalog icons supplied by the operator') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only'))
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '9842cdc7fd6d54e4cd83a772241befa2ef119f39' && github.event.head_commit.message == 'Import seven reviewed catalog icons supplied by the operator') && 'images_only' || inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
+          from pathlib import Path
+          from manual_catalog_apply import install_supplied_icon,read,write
+          root=Path('/tmp/terminal-stage')
+          inputs=Path('catalog/source-policy/supplied-icons')
+          rows=read(inputs/'identities.json')
+          added=[]
+          for row in rows:
+              n=row['dexNo']
+              matches=[d for d in read(root/'details'/f'{n//100:04d}.json')['characters'] if d['dexNo']==n]
+              assert len(matches)==1
+              added.extend(install_supplied_icon(root,n,row['fullName'],row['formation'],inputs/f'{n}.webp')['added'])
+          assert len(set(added))==len(rows)==7
+          write(Path('/tmp/icon-result.json'),{'added':added,'held':[]})
+          PY
+            exit 0
+          fi
           if [ "$UPDATE_MODE" = update ]; then
             python -u collector-source/scripts/source_manual_update.py \
               --state catalog/source-policy/progress.json --catalog /tmp/terminal-stage \
@@ -223,12 +242,13 @@ jobs:
                   if f.is_file():(out/name).write_bytes(f.read_bytes())
           print(json.dumps(s,ensure_ascii=False,indent=2))
           PY
+          if [ "$VERIFIED" = success ] && [ "$GITHUB_EVENT_NAME" = push ]; then git rm -r catalog/source-policy/supplied-icons; fi
           git add catalog/source-policy
           if [ "$VERIFIED" = success ]; then git add catalog/terminal-candidate; fi
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '9842cdc7fd6d54e4cd83a772241befa2ef119f39' && github.event.head_commit.message == 'Import seven reviewed catalog icons supplied by the operator')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -1,17 +1,6 @@
 {
   "schema": 1,
-  "status": "validated_commit",
-  "runId": "50465835817",
-  "startedAt": 1797669222.0618913,
-  "endedAt": 1797669286.0013294,
-  "results": {
-    "seed": {
-      "added": [
-        9599,
-        9600
-      ],
-      "held": [],
-      "retired": []
-    }
-  }
+  "status": "running",
+  "runId": "50466048816",
+  "startedAt": 1797669427.365186
 }

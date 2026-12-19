@@ -1,7 +1,19 @@
 {
   "schema": 1,
-  "status": "running",
+  "status": "validated_commit",
   "runId": "50474592247",
   "mode": "images_only",
-  "startedAt": 1797674998.001202
+  "startedAt": 1797674998.001202,
+  "endedAt": 1797675002.6997414,
+  "results": {
+    "icon": {
+      "added": [],
+      "held": [
+        {
+          "dexNo": 9599,
+          "reason": "HTTP access denied"
+        }
+      ]
+    }
+  }
 }

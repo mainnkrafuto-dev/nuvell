@@ -32,5 +32,12 @@
       "sampleAllowed": true
     },
     "minimumIntervalSeconds": 80.0
+  },
+  "img.gamewith.jp": {
+    "nextRequestAt": 1797675080.0964742,
+    "lastRequestAt": 1797674999.6894102,
+    "lastError": "HTTP access denied",
+    "notBefore": 1797761400.0970604,
+    "manualReview": true
   }
 }

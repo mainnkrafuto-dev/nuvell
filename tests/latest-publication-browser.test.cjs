@@ -4,7 +4,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const manifest=require('../catalog/terminal-candidate/manifest.json');
 const active=manifest.activeDexNos.slice().sort((a,b)=>b-a);
-const additions=manifest.additions.filter(a=>active.includes(a.dexNo)&&['new_character','higher_stage'].includes(a.kind)).sort((a,b)=>b.dexNo-a.dexNo).slice(0,12);
+const additions=manifest.additions.filter(a=>active.includes(a.dexNo)&&['new_character','higher_stage','dual_source_character'].includes(a.kind)).sort((a,b)=>b.dexNo-a.dexNo).slice(0,12);
 const total=active.length+manifest.historicalDexNos.length;
 (async()=>{for(const engine of [chromium,webkit]){
  const browser=await engine.launch();

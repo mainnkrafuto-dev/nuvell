@@ -1112,3 +1112,10 @@
 - preview 358c8929c0ef9010bc7ddfce5cc22abf3f0cccbb：終端catalogの定期公開を停止、必要なオフライン監査/明示公開ルートは保持。守護獣の旧定期GameWith収集と公式/画像CDNの自動取得も止め、既存枠付きローカル素材の手動監査のみ。次回追加の正式データ/画像の許可付き収集は新ルートに接続が必要。productionの定期公開を撤去、明示的な公開と既存検証を保持。旧収集の手動実行入口は無通信に変更。既存アプリ・認識pack・カタログデータ・個体保存データは未変更。
 
 - CI実測追記：Collector [50462148638](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50462148638) のジョブログを確認し、全150件単体テスト（新規7件）合格、既存監査3987件/欠損0。モニター回帰50462148624とPages 50462147915成功。追加の既存→新規索引→両ソース詳細→統合候補作成の正方向fixtureを追加（eada7daab8ed8f34517f454631d023e8f0ac8646）、ローカルsource系107件成功、CI [50462340601](https://github.com/mainnkrafuto-dev/nuvell-collector/actions/runs/50462340601) は確認時に待機中。preview Pages 50462182483、本番Pages 50462246561成功、preview監査50462183855実行中。新しい実地取得を自動起動せず、手動収集は未実行のため実サイト索引・画像・新キャラの本番反映は未確認。利用入口：https://github.com/mainnkrafuto-dev/nuvell-collector/actions/workflows/collect-full.yml 。
+
+
+### 2026-12-19 手動更新の公開経路接続（ユーザー「そこまでもってって」）
+- 収集〜本番公開を同じ手動Actionsに接続するため、リポジトリ間書込トークンを使わず本番の `manual-catalog-update.yml` を唯一の通信・増分公開入口とした。Collector cf3bc7cf5b244f20ae2540ca32c14b5272e5eaaa の旧入口を無通信にし、既存のアクセス状態を本番 catalog/source-policy/progress.json にコピー。毎回実行前にrun IDマーカーをコミットし、終了時に状態と候補、検証成功時のみ公開データを保存。途中失敗・中断時は次回の通信を止める。定期実行なし、pushは実データのオフライン回帰のみ、再実行からの通信なし。
+- BWIKIのトップページ（首页、最新角色）に最新形態の番号付きjpgと詳細リンクがあることを確認。動的一覧のHTMLに依存しない入口に変更。番号は詳細のNo.で再検証し、GameWithの最新評価一覧（26730）とガチャ一覧（284）の一意ラベルから記事候補を取得し、正式名・形態・属性の厳密照合を維持。16詳細/サイト上限・80秒以上・429等の停止規則は維持。実地での新parserは未確認。既存base最大以降の欠番を将来の最大No.上昇によって落とさないため dualSourceFrontierFloor を記録。
+- 本番用 manual_catalog_apply.py は明示され検証されたBWIKI形態タブとGameWith全該当形態、または既にレビュー確認済みの進化辺を使用。既存No.の誤置換禁止、確定した一対一の上位進化のみ履歴保持の上で置換、曖昧・欠損・既存との同名衝突は保留。既存master/分類/詳細・画像バイトの維持を検証し、暫定仕様を再利用してタス後直接掲載値/ゲージ値/SSの名前とターン・友情名を出典付きで記録。タス前や効果説明は未取得のまま。CDNのrobots404・24h待機は継続、画像は許可されたQ番号の実物のみWebP化、未取得時は既存の暫定画像なし扱いで別キャラへの代用なし。既存認識packと監修済みUIは変更しない。現時点で本番のみの増分経路、testerは認識packとの版整合を別途検証するまで未変更。
+- スカーレット活性形態9599/9600は過去の実地データとレビュー証拠をオフラインで再検査する初回種として利用、進化前9598は終端カタログへ登録せず。Pythonローカルsource109件、公開スクリプト4件合格。実本番への追加と新しい手動CI・実地索引/画像取得は未確認。今後の入口：https://github.com/mainnkrafuto-dev/nuvell/actions/workflows/manual-catalog-update.yml 。

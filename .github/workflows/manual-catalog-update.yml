@@ -1,0 +1,230 @@
+name: 新キャラ手動更新
+run-name: 新キャラ手動更新
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '通常は update のまま開始'
+        type: choice
+        options: [update, reviewed_seed]
+        default: update
+      bwiki_urls:
+        description: 'BWIKI詳細URL（一覧から見つからない場合のみ）'
+        type: string
+        required: false
+      gamewith_urls:
+        description: 'GameWith詳細URL（一覧から見つからない場合のみ）'
+        type: string
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/manual-catalog-update.yml'
+      - 'scripts/manual_catalog_apply.py'
+      - 'scripts/test_manual_catalog_apply.py'
+      - 'terminal-catalog.js'
+      - 'tests/latest-publication-browser.test.cjs'
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: production-catalog-publication
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.run_attempt == 1)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: mainnkrafuto-dev/nuvell-collector
+          ref: cf3bc7cf5b244f20ae2540ca32c14b5272e5eaaa
+          path: collector-source
+          sparse-checkout: |
+            scripts
+            catalog/source-policy
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install lxml pillow sudachipy==0.6.10 sudachidict_core==20250129
+      - name: Offline regression before requests
+        run: |
+          python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
+          PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
+      - name: Acquire durable access/publication marker
+        if: github.event_name == 'workflow_dispatch'
+        id: lease
+        run: |
+          set -eu
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python - <<'PY'
+          import json,os,time
+          from pathlib import Path
+          p=Path('catalog/source-policy/manual-update.json')
+          state=json.loads(p.read_text())
+          if state.get('status')=='running':raise SystemExit('Previous run requires checkpoint recovery; no requests allowed.')
+          p.write_text(json.dumps({'schema':1,'status':'running','runId':os.environ['GITHUB_RUN_ID'],'startedAt':time.time()},indent=2)+'\n')
+          PY
+          git add catalog/source-policy/manual-update.json
+          git commit -m 'Record explicitly initiated manual catalog update'
+          git push origin HEAD:main
+      - name: Stage known verified facts without network
+        run: |
+          cp -a catalog/terminal-candidate /tmp/terminal-stage
+          python collector-source/scripts/source_sample_replay.py \
+            --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
+            --evidence collector-source/catalog/source-policy/sample-reviewed-evidence.json \
+            --catalog /tmp/terminal-stage --output /tmp/reviewed-seed
+          PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
+            --catalog /tmp/terminal-stage --review /tmp/reviewed-seed/merged.json \
+            --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
+            --bridge /tmp/reviewed-seed/bridge.json --reviewed-seed --result /tmp/seed-result.json
+      - name: Owner-triggered live delta collection only
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'update'
+        env:
+          BWIKI_URLS: ${{ inputs.bwiki_urls }}
+          GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
+        run: |
+          python -u collector-source/scripts/source_manual_update.py \
+            --state catalog/source-policy/progress.json --catalog /tmp/terminal-stage \
+            --output /tmp/manual-collection --bwiki "$BWIKI_URLS" --gamewith "$GAMEWITH_URLS"
+          PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
+            --catalog /tmp/terminal-stage --review /tmp/manual-collection/merged.json \
+            --extraction /tmp/manual-collection/extraction.json --bridge /tmp/manual-collection/bridge.json \
+            --result /tmp/delta-result.json
+          PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
+          from pathlib import Path
+          from manual_catalog_apply import retrieve_icons,write
+          write(Path('/tmp/icon-result.json'),retrieve_icons(Path('/tmp/terminal-stage'),Path('catalog/source-policy/progress.json')))
+          PY
+      - name: Validate preservation, details and local image coverage
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          from PIL import Image
+          o=Path('catalog/terminal-candidate');p=Path('/tmp/terminal-stage')
+          def read(f):return json.loads(f.read_text())
+          old=read(o/'manifest.json');new=read(p/'manifest.json')
+          a=set(new['activeDexNos']);h=set(new['historicalDexNos']);expected=a|h
+          assert not a&h and len(a)==len(new['activeDexNos']) and len(h)==len(new['historicalDexNos'])
+          assert set(old['activeDexNos']+old['historicalDexNos'])<=expected
+          assert set(map(int,new['retiredTo']))==h and set(new['retiredTo'].values())<=a
+          local=set(new['localIcons']);missing=set(new.get('missingIcons',[]))
+          assert not local&missing and local|missing==expected and missing<=set(new.get('provisionalDexNos',[]))
+          assert set(old['localIcons'])<=local
+          for n in old['localIcons']:
+              f=Path('icons')/f'{n//100:04d}'/f'{n}.webp'
+              assert (o/f).read_bytes()==(p/f).read_bytes(),n
+          for n in local-set(old['localIcons']):
+              with Image.open(p/'icons'/f'{n//100:04d}'/f'{n}.webp') as im:
+                  im.load();assert im.format=='WEBP' and im.width==im.height,n
+          for root in (o,p):
+              ds=[r for f in (root/'details').glob('*.json') for r in read(f)['characters']]
+              assert len(ds)==len({r['dexNo'] for r in ds})
+              if root==o:before={r['dexNo']:r for r in ds}
+              else:after={r['dexNo']:r for r in ds}
+          assert set(after)==expected
+          for n,r in before.items():
+              if n in old.get('missingIcons',[]) and n in local:
+                  # The only permitted refresh is a newly verified missing local icon.
+                  fixed=dict(after[n]);original=dict(r)
+                  fixed.pop('missingFields',None);original.pop('missingFields',None)
+                  f=dict(fixed.pop('provenance'));b=dict(original.pop('provenance'));f.pop('icon',None)
+                  assert fixed==original and f==b,n
+              else:assert after[n]==r,n
+          for file in ('master.json','classification.json'):
+              prior={r['dexNo']:r for r in read(o/file)['characters']}
+              current={r['dexNo']:r for r in read(p/file)['characters']}
+              assert set(current)==expected and all(current[n]==r for n,r in prior.items()),file
+          print('Preserved all previous records and local icons:',len(before),'New:',len(expected)-len(before),'Missing provisional icons:',len(missing))
+          PY
+          node tests/terminal-invalid.test.cjs
+          node tests/terminal-catalog.test.cjs /tmp/terminal-stage
+          node tests/classification.test.cjs /tmp/terminal-stage
+      - name: Browser-test staged catalog without external source requests
+        id: verify
+        run: |
+          set -euo pipefail
+          cp -a /tmp/terminal-stage/. catalog/terminal-candidate/
+          if git diff --quiet -- catalog/terminal-candidate && test -z "$(git ls-files --others --exclude-standard catalog/terminal-candidate)"; then
+            echo 'No candidate changes'
+            exit 0
+          fi
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium webkit
+          python3 -m http.server 8765 > /tmp/nuvell-http.log 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
+          node tests/latest-publication-browser.test.cjs
+      - name: Save checkpoint and publish only verified catalog
+        if: always() && steps.lease.outcome == 'success'
+        id: commit
+        env:
+          VERIFIED: ${{ steps.verify.outcome }}
+        run: |
+          set -eu
+          python - <<'PY'
+          import json,os,time
+          from pathlib import Path
+          root=Path('catalog/source-policy');p=root/'manual-update.json';s=json.loads(p.read_text())
+          assert s['runId']==os.environ['GITHUB_RUN_ID'] and s['status']=='running'
+          results={}
+          for k in ('seed','delta','icon'):
+              f=Path('/tmp/'+k+'-result.json')
+              if f.is_file():results[k]=json.loads(f.read_text())
+          verified=os.environ['VERIFIED']=='success'
+          s.update(status='validated_commit' if verified else 'failed',endedAt=time.time(),results=results)
+          p.write_text(json.dumps(s,ensure_ascii=False,indent=2)+'\n')
+          review=Path('/tmp/manual-collection')
+          if review.exists():
+              out=root/'manual-review';out.mkdir(exist_ok=True)
+              for name in ('summary.json','extraction.json','merged.json','bridge.json','detail-projection.json'):
+                  f=review/name
+                  if f.is_file():(out/name).write_bytes(f.read_bytes())
+          print(json.dumps(s,ensure_ascii=False,indent=2))
+          PY
+          git add catalog/source-policy
+          if [ "$VERIFIED" = success ]; then git add catalog/terminal-candidate; fi
+          git commit -m 'Save manual catalog checkpoint and validated data'
+          git push origin HEAD:main
+      - name: Request and verify live Pages catalog
+        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          hash=$(sha256sum catalog/terminal-candidate/manifest.json | cut -d' ' -f1)
+          url='https://mainnkrafuto-dev.github.io/nuvell/catalog/terminal-candidate/manifest.json'
+          live() { curl --fail --silent --show-error --max-time 30 "$url?v=$(git rev-parse HEAD)" | sha256sum | cut -d' ' -f1; }
+          if [ "$(live || true)" != "$hash" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+            for i in $(seq 1 18); do
+              sleep 10
+              if [ "$(live || true)" = "$hash" ]; then echo 'Catalog live'; exit 0; fi
+            done
+            echo 'Committed, but Pages deployment not yet verified'; exit 1
+          fi
+          echo 'Catalog live'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: manual-update-report-${{ github.run_id }}
+          path: |
+            /tmp/seed-result.json
+            /tmp/delta-result.json
+            /tmp/icon-result.json
+            /tmp/manual-collection/
+            catalog/source-policy/progress.json
+            catalog/source-policy/manual-update.json
+          if-no-files-found: ignore
+          retention-days: 30

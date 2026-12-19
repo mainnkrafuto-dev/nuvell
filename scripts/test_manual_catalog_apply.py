@@ -51,6 +51,31 @@ class Apply(unittest.TestCase):
             ext={'formGroups':[{'dexNos':[9598,9599],'source_url':pre['source_url'],'method':'explicit_form_tabs'}],
                  'extracted':{'gamewith':[{'source_url':r['sourceEvidence']['gamewith']} for r in rows]}}
             self.assertEqual(apply(root,{'characters':rows},ext,{},lambda s:s)['added'],[9599])
+    def test_independent_exact_icon(self):
+        from PIL import Image
+        from io import BytesIO
+        from manual_catalog_apply import exact_gamewith_icon
+        buf=BytesIO();Image.new('RGB',(70,70),'red').save(buf,'JPEG')
+        class Net:
+            def __init__(self):self.calls=[]
+            def fetch(self,u):self.calls.append(u);return buf.getvalue()
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);fixture(root)
+            pre=source(9598,'新規','獣神化前');post=source(9599,'新規 鮮血','獣神化')
+            bridge={'relationshipIssues':[],'candidateReview':[{'dexNo':9598,'recognitionTargets':[9599],'mappingDecision':'single_target_review'}]}
+            apply(root,{'characters':[pre,post]},{},bridge,lambda s:s,reviewed_seed=True)
+            url='https://img.gamewith.jp/article_tools/monst/gacha/9599.jpg'
+            ref={'dexNo':9599,'fullName':post['name'],'formation':post['formation'],'source_url':post['sourceEvidence']['gamewith'],'url':url,'label':post['name']+'アイコン'}
+            d=read(root/'details/0095.json')['characters'][-1]
+            self.assertIsNone(exact_gamewith_icon(d,[{**ref,'dexNo':9600}]))
+            self.assertIsNone(exact_gamewith_icon(d,[{**ref,'url':url.replace('9599','9600')}]))
+            self.assertIsNone(exact_gamewith_icon(d,[{**ref,'fullName':'違う'}]))
+            state=root/'progress.json'
+            write(state.with_name('approved-icon-references.json'),{'references':[ref]})
+            net=Net();r=retrieve_icons(root,state,network=net)
+            self.assertEqual(net.calls,[url]);self.assertEqual(r['added'],[9599])
+            self.assertEqual(read(root/'manifest.json')['missingIcons'],[])
+            self.assertTrue((root/'icons/0095/9599.webp').exists())
     def test_blocked_image_does_not_contact_other_origins(self):
         from source_access import PolicyStop
         class Net:

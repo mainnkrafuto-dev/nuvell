@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "references": [
+    {
+      "dexNo": 9599,
+      "fullName": "「鮮血」の魔砲少女 スカーレット",
+      "formation": "獣神化",
+      "source_url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+      "label": "「鮮血」の魔砲少女 スカーレットアイコン",
+      "url": "https://img.gamewith.jp/article_tools/monst/gacha/9599.jpg"
+    },
+    {
+      "dexNo": 9600,
+      "fullName": "「誓い」の魔砲少女 スカーレット",
+      "formation": "獣神化",
+      "source_url": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/595121",
+      "label": "「誓い」の魔砲少女 スカーレットアイコン",
+      "url": "https://img.gamewith.jp/article_tools/monst/gacha/9600.jpg"
+    }
+  ]
+}

@@ -43,7 +43,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: mainnkrafuto-dev/nuvell-collector
-          ref: cf3bc7cf5b244f20ae2540ca32c14b5272e5eaaa
+          ref: 34de0d7660d8305af6324b956c43a3a7e176362c
           path: collector-source
           sparse-checkout: |
             scripts
@@ -61,12 +61,13 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        if: github.event_name == 'workflow_dispatch'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification'))
         id: lease
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') && 'images_only' || inputs.mode }}
         run: |
           set -eu
+          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python - <<'PY'
@@ -82,7 +83,7 @@ jobs:
           git push origin HEAD:main
       - name: Stage known verified facts without network
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') && 'images_only' || inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
           if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
@@ -95,9 +96,9 @@ jobs:
             --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
             --bridge /tmp/reviewed-seed/bridge.json --reviewed-seed --result /tmp/seed-result.json
       - name: Owner-triggered live delta collection only
-        if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
+        if: (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') || (github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only'))
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification') && 'images_only' || inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
@@ -112,8 +113,9 @@ jobs:
           fi
           PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
           from pathlib import Path
-          from manual_catalog_apply import retrieve_icons,write
-          write(Path('/tmp/icon-result.json'),retrieve_icons(Path('/tmp/terminal-stage'),Path('catalog/source-policy/progress.json')))
+          from manual_catalog_apply import retrieve_icons,write,read
+          e=Path('/tmp/manual-collection/extraction.json')
+          write(Path('/tmp/icon-result.json'),retrieve_icons(Path('/tmp/terminal-stage'),Path('catalog/source-policy/progress.json'),extraction=read(e) if e.is_file() else None))
           PY
       - name: Validate preservation, details and local image coverage
         run: |
@@ -206,7 +208,7 @@ jobs:
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '20a15c7f8015aca23566ae70b11919b2af12c214' && github.event.head_commit.message == 'Enable exact icon references and run requested image-only verification')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

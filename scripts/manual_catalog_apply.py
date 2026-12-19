@@ -206,30 +206,61 @@ def revision(root,m):
     write(root/'manifest.json',m)
 
 
-def retrieve_icons(root,state,network=None):
-    """Only fetch the exact Q-number reference through the persistent policy.
-    Previous cooldown, robots denials and old icons are never bypassed.
-    """
-    from source_access import Network,scope_url,BWIKI_IMAGE,PolicyStop
+def exact_gamewith_icon(d,references):
+    from source_access import GAMEWITH_IMAGE,GAMEWITH,scope_url,PolicyStop
+    source=d.get('provenance',{}).get('sources',{}).get('gamewith')
+    candidates=set()
+    for r in references:
+        if (r.get('dexNo')!=d['dexNo'] or r.get('source_url')!=source or
+            norm(r.get('fullName',''))!=norm(d['fullName']) or r.get('formation')!=d['formation'] or
+            norm(r.get('label',''))!=norm(d['fullName']+'アイコン')):continue
+        try:
+            host,url=scope_url(r['url'])
+            if scope_url(source)[0]!=GAMEWITH or host!=GAMEWITH_IMAGE or urlsplit(url).path!=f"/article_tools/monst/gacha/{d['dexNo']}.jpg":continue
+            candidates.add(url)
+        except (KeyError,TypeError,PolicyStop):continue
+    return next(iter(candidates)) if len(candidates)==1 else None
+
+
+def retrieve_icons(root,state,network=None,extraction=None):
+    """Only explicitly observed, exact-number icons; preserve existing art
+    and every origin's independent policy, including cooldowns."""
+    from source_access import Network,scope_url,BWIKI_IMAGE,GAMEWITH_IMAGE,PolicyStop
     from PIL import Image
+    references=[]
+    if state is not None:
+        f=state.with_name('approved-icon-references.json')
+        if f.is_file():references.extend(read(f)['references'])
+        if extraction is None:
+            f=state.parent/'manual-review/extraction.json'
+            if f.is_file():extraction=read(f)
+    for r in (extraction or {}).get('extracted',{}).get('gamewith',[]):
+        if r.get('iconEvidence'):
+            references.append({**r['iconEvidence'],'fullName':r.get('name_ja'),
+                               'formation':r.get('formation'),'source_url':r.get('source_url')})
     m=read(root/'manifest.json');local=set(m['localIcons']);missing=set(m.get('missingIcons',[]))
     additions=indexed(m['additions']);net=network or Network(('bwiki','gamewith'),state,deadline=time.time()+1500)
     result={'added':[],'held':[]}
     for n in sorted(missing):
         if additions.get(n,{}).get('kind')!='dual_source_character':continue
         p=root/'details'/f'{n//100:04d}.json';shard=read(p);d=next(x for x in shard['characters'] if x['dexNo']==n)
-        u=d.get('image_source')
+        alternative=exact_gamewith_icon(d,references)
+        u=alternative or d.get('image_source')
         try:
             host,url=scope_url(u)
-            if host!=BWIKI_IMAGE or not re.fullmatch(r'(?:\d+px-)?Q'+str(n)+r'\.png',unquote(urlsplit(url).path.rsplit('/',1)[-1]),re.I):raise ValueError('no exact Q icon reference')
+            gw=alternative is not None
+            if gw:
+                if host!=GAMEWITH_IMAGE:raise ValueError('invalid independent icon reference')
+            elif host!=BWIKI_IMAGE or not re.fullmatch(r'(?:\d+px-)?Q'+str(n)+r'\.png',unquote(urlsplit(url).path.rsplit('/',1)[-1]),re.I):raise ValueError('no exact Q icon reference')
             body=net.fetch(url)
             with Image.open(BytesIO(body)) as im:
-                if im.format not in ('PNG','WEBP') or im.width!=im.height or not 48<=im.width<=512:raise ValueError('invalid square icon')
+                if im.format not in (('JPEG',) if gw else ('PNG','WEBP')) or im.width!=im.height or not 48<=im.width<=512:raise ValueError('invalid square icon')
                 im.load();dest=root/'icons'/f'{n//100:04d}'/f'{n}.webp'
                 if dest.exists():raise ValueError('refusing to overwrite existing icon')
                 dest.parent.mkdir(parents=True,exist_ok=True);im.convert('RGBA').save(dest,'WEBP',lossless=True)
             d['missingFields']=[x for x in d.get('missingFields',[]) if x not in ('local icon not verified','画像未取得')]
             d['provenance']['icon']={'source':url,'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()}
+            if gw:d['provenance']['icon']['sourcePage']=d['provenance']['sources']['gamewith']
             write(p,shard);local.add(n);missing.remove(n);result['added'].append(n)
         except PolicyStop as exc:
             result['held'].append({'dexNo':n,'reason':str(exc)});break
@@ -255,7 +286,7 @@ def main():
     result=apply(a.catalog,read(a.review),read(a.extraction),read(a.bridge),reading,reviewed_seed=a.reviewed_seed)
     if a.icons:
         if not a.state or not a.state.is_file():raise ValueError('persistent source state required')
-        result['icons']=retrieve_icons(a.catalog,a.state)
+        result['icons']=retrieve_icons(a.catalog,a.state,extraction=read(a.extraction))
     write(a.result,result);print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':main()

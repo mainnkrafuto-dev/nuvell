@@ -1,39 +1,7 @@
 {
   "schema": 1,
-  "status": "validated_commit",
-  "runId": "50474897011",
-  "mode": "reviewed_seed",
-  "startedAt": 1797675186.529929,
-  "endedAt": 1797675255.1287694,
-  "results": {
-    "seed": {
-      "added": [],
-      "held": [],
-      "retired": []
-    },
-    "delta": {
-      "added": [
-        9604,
-        9606,
-        9608,
-        9610,
-        9612
-      ],
-      "held": [
-        {
-          "dexNos": [
-            1196
-          ],
-          "reason": "family, acquisition or source identity not fully verified"
-        },
-        {
-          "dexNos": [
-            3174
-          ],
-          "reason": "family, acquisition or source identity not fully verified"
-        }
-      ],
-      "retired": []
-    }
-  }
+  "status": "running",
+  "runId": "50477041819",
+  "mode": "images_only",
+  "startedAt": 1797676592.5295963
 }

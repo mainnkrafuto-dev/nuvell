@@ -61,8 +61,8 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        # One explicit operator commit publishes the already-tested offline seed only.
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.head_commit.message == 'Publish verified Scarlet 9599 and 9600 once, offline [2026-12-19]'))
+        # A single explicit operator commit from the exact verified seed parent starts the first live check.
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '5f6ea9e06516788e3930359b95bd0f20cabd2229' && github.event.head_commit.message == 'Run first explicitly requested live catalog update [2026-12-19]'))
         id: lease
         run: |
           set -eu
@@ -92,7 +92,7 @@ jobs:
             --extraction collector-source/catalog/source-policy/sample-retry-extraction.json \
             --bridge /tmp/reviewed-seed/bridge.json --reviewed-seed --result /tmp/seed-result.json
       - name: Owner-triggered live delta collection only
-        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'update'
+        if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'update') || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '5f6ea9e06516788e3930359b95bd0f20cabd2229' && github.event.head_commit.message == 'Run first explicitly requested live catalog update [2026-12-19]')
         env:
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
@@ -200,7 +200,7 @@ jobs:
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.head_commit.message == 'Publish verified Scarlet 9599 and 9600 once, offline [2026-12-19]')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '5f6ea9e06516788e3930359b95bd0f20cabd2229' && github.event.head_commit.message == 'Run first explicitly requested live catalog update [2026-12-19]')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

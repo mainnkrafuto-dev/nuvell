@@ -1,11 +1,5 @@
 name: Publish validated character catalog
 on:
-  push:
-    paths:
-      - '.github/workflows/publish-catalog.yml'
-      - 'tests/latest-publication-browser.test.cjs'
-  schedule:
-    - cron: '53 3,9,15,21 * * *'
   workflow_dispatch:
 permissions:
   contents: write

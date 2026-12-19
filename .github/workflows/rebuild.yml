@@ -1,32 +1,10 @@
-name: Rebuild catalog
+name: Rebuild catalog (retired source)
 on:
   workflow_dispatch:
-    inputs:
-      listing_only:
-        description: 'Collect listing only (no image downloads)'
-        type: boolean
-        default: true
 permissions:
-  contents: write
-concurrency:
-  group: catalog-rebuild
-  cancel-in-progress: false
+  contents: read
 jobs:
-  rebuild:
+  retired:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install requests beautifulsoup4
-      - run: timeout 300m python -u scripts/rebuild.py ${{ inputs.listing_only && '--listing-only' || '' }}
-
-      - if: always()
-        run: |
-          git config user.name github-actions
-          git config user.email github-actions@users.noreply.github.com
-          git add catalog
-          git diff --cached --quiet || git commit -m "Rebuild catalog from source"
-          git push
+      - run: echo 'Retired source. Use the Collector manual delta review instead; no external requests.'

@@ -1,43 +1,10 @@
-name: Download icons
+name: Download icons (retired source)
 on:
   workflow_dispatch:
-    inputs:
-      recovery_run_id:
-        description: 'Optional previous run ID to restore images from'
-        required: false
-        type: string
 permissions:
-  contents: write
-  actions: read
-concurrency:
-  group: icon-download
-  cancel-in-progress: false
+  contents: read
 jobs:
-  test:
+  retired:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install requests pillow
-      - uses: actions/download-artifact@v4
-        if: inputs.recovery_run_id != ''
-        with:
-          name: downloaded-icons-${{ inputs.recovery_run_id }}
-          run-id: ${{ inputs.recovery_run_id }}
-          github-token: ${{ github.token }}
-          path: catalog/icons/
-      - if: inputs.recovery_run_id != ''
-        run: python scripts/reindex_icons.py
-      - run: python -u scripts/download_icons.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: downloaded-icons-${{ github.run_id }}
-          path: catalog/icons/
-          retention-days: 7
-          if-no-files-found: warn
-      - if: always()
-        run: bash scripts/publish_icons.sh
+      - run: echo 'Retired source. Use the Collector manual delta review instead; no external requests.'

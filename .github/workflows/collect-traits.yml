@@ -1,39 +1,10 @@
-name: Collect character traits
+name: Collect character traits (retired source)
 on:
   workflow_dispatch:
 permissions:
-  contents: write
-concurrency:
-  group: trait-collection
-  cancel-in-progress: false
+  contents: read
 jobs:
-  collect:
+  retired:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install requests beautifulsoup4
-      - run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-      - run: timeout 19500 python -u scripts/collect_traits.py
-      - if: always()
-        run: |
-          if test -f catalog/traits-collected.json; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add catalog/traits-collected.json
-            if ! git diff --cached --quiet; then
-              git commit -m 'Checkpoint character trait collection'
-              git pull --rebase
-              git push
-            fi
-          fi
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: character-traits
-          path: catalog/traits-collected.json
+      - run: echo 'Retired source. Use the Collector manual delta review instead; no external requests.'

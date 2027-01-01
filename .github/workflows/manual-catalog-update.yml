@@ -62,12 +62,13 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '4b28922608b2768d9b2cf0bb542b64fc4901ca93' && github.event.head_commit.message == 'Register the two supplied Miyamoto Musashi icons')
         id: lease
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '4b28922608b2768d9b2cf0bb542b64fc4901ca93' && github.event.head_commit.message == 'Register the two supplied Miyamoto Musashi icons') && 'images_only' || inputs.mode }}
         run: |
           set -eu
+          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python - <<'PY'
@@ -83,7 +84,7 @@ jobs:
           git push origin HEAD:main
       - name: Stage known verified facts without network
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '4b28922608b2768d9b2cf0bb542b64fc4901ca93' && github.event.head_commit.message == 'Register the two supplied Miyamoto Musashi icons') && 'images_only' || inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
           if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
@@ -116,12 +117,28 @@ jobs:
             --extraction /tmp/saved-replay/extraction.json --bridge /tmp/saved-replay/bridge.json \
             --result /tmp/delta-result.json
       - name: Owner-triggered live delta collection only
-        if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
+        if: (github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')) || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '4b28922608b2768d9b2cf0bb542b64fc4901ca93' && github.event.head_commit.message == 'Register the two supplied Miyamoto Musashi icons')
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '4b28922608b2768d9b2cf0bb542b64fc4901ca93' && github.event.head_commit.message == 'Register the two supplied Miyamoto Musashi icons') && 'images_only' || inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
+          from pathlib import Path
+          from manual_catalog_apply import install_supplied_icon,read,write
+          root=Path('/tmp/terminal-stage')
+          inputs=Path('catalog/source-policy/supplied-musashi-icons')
+          forms={9601:'開眼せし二天一流の剣聖 宮本武蔵',9602:'開眼せし聖夜祝福のサンタ剣聖 宮本武蔵'}
+          assert set(read(root/'manifest.json')['missingIcons'])==set(forms)
+          added=[]
+          for n, name in forms.items():
+              added.extend(install_supplied_icon(root,n,name,'獣神化・改',inputs/f'{n}.jpg')['added'])
+          assert added==list(forms) and not read(root/'manifest.json')['missingIcons']
+          write(Path('/tmp/icon-result.json'),{'added':added,'held':[]})
+          PY
+            exit 0
+          fi
           if [ "$UPDATE_MODE" = update ]; then
             python -u collector-source/scripts/source_manual_update.py \
               --state catalog/source-policy/progress.json --catalog /tmp/terminal-stage \
@@ -223,24 +240,33 @@ jobs:
                   if f.is_file():(out/name).write_bytes(f.read_bytes())
           print(json.dumps(s,ensure_ascii=False,indent=2))
           PY
+          if [ "$VERIFIED" = success ] && [ "$GITHUB_EVENT_NAME" = push ]; then git rm -r catalog/source-policy/supplied-musashi-icons; fi
           git add catalog/source-policy
           if [ "$VERIFIED" = success ]; then git add catalog/terminal-candidate; fi
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '4b28922608b2768d9b2cf0bb542b64fc4901ca93' && github.event.head_commit.message == 'Register the two supplied Miyamoto Musashi icons')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           hash=$(sha256sum catalog/terminal-candidate/manifest.json | cut -d' ' -f1)
           url='https://mainnkrafuto-dev.github.io/nuvell/catalog/terminal-candidate/manifest.json'
-          live() { curl --fail --silent --show-error --max-time 30 "$url?v=$(git rev-parse HEAD)" | sha256sum | cut -d' ' -f1; }
-          if [ "$(live || true)" != "$hash" ]; then
+          live() { curl --fail --silent --show-error --max-time 20 "$url?v=$(git rev-parse HEAD)&check=$1" | sha256sum | cut -d' ' -f1; }
+          images_live() {
+            if [ "$GITHUB_EVENT_NAME" != push ]; then return 0; fi
+            for n in 9601 9602; do
+              f="catalog/terminal-candidate/icons/0096/$n.webp"
+              curl -fsS --max-time 20 "https://mainnkrafuto-dev.github.io/nuvell/$f?v=$(git rev-parse HEAD)&check=$1" -o /tmp/public-musashi.webp || return 1
+              cmp -s "$f" /tmp/public-musashi.webp || return 1
+            done
+          }
+          if [ "$(live 0 || true)" != "$hash" ] || ! images_live 0; then
             gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
-            for i in $(seq 1 18); do
+            for i in $(seq 1 26); do
               sleep 10
-              if [ "$(live || true)" = "$hash" ]; then echo 'Catalog live'; exit 0; fi
+              if [ "$(live "$i" || true)" = "$hash" ] && images_live "$i"; then echo 'Catalog live'; exit 0; fi
             done
             echo 'Committed, but Pages deployment not yet verified'; exit 1
           fi

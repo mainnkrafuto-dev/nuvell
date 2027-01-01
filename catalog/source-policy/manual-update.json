@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "status": "running",
+  "status": "validated_commit",
   "runId": "53110930124",
   "mode": "images_only",
-  "startedAt": 1798790859.704723
+  "startedAt": 1798790859.704723,
+  "endedAt": 1798790932.2737634,
+  "results": {
+    "icon": {
+      "added": [
+        9601,
+        9602
+      ],
+      "held": []
+    }
+  }
 }

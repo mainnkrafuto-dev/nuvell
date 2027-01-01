@@ -1,0 +1,910 @@
+[
+  {
+    "n": 9601,
+    "name": "開眼せし二天一流の剣聖 宮本武蔵",
+    "display": "宮本武蔵",
+    "form": "獣神化・改",
+    "element": "光",
+    "shot": "貫通",
+    "race": "サムライ",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "25859",
+      "attack": "30874",
+      "speed": "406.33"
+    },
+    "abilities": {
+      "base": [
+        "超AW",
+        "反減速壁",
+        "神王封じ"
+      ],
+      "connect": [
+        "超AGB",
+        "反風",
+        "闇属性キラー"
+      ]
+    },
+    "ss": {
+      "name": "二天一流ノ境地・両天両断",
+      "turns": "8+8"
+    },
+    "friendships": [
+      {
+        "name": "超絶長薙ぎ払い",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "787500"
+        }
+      },
+      {
+        "name": "爆絶斬撃",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "14940"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%AE%AB%E6%9C%AC%E6%AD%A6%E8%97%8F",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781",
+    "acq": "ガチャ（恒常）",
+    "prior": [
+      {
+        "dexNo": 5977,
+        "fullName": "二天一流を極めし花婿剣聖 宮本武蔵"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9602,
+    "name": "開眼せし聖夜祝福のサンタ剣聖 宮本武蔵",
+    "display": "宮本武蔵（クリスマス）",
+    "form": "獣神化・改",
+    "element": "光",
+    "shot": "貫通",
+    "race": "サムライ",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "25859",
+      "attack": "30874",
+      "speed": "406.33"
+    },
+    "abilities": {
+      "base": [
+        "超AW",
+        "反減速壁",
+        "神王封じ"
+      ],
+      "connect": [
+        "超AGB",
+        "反風",
+        "闇属性キラー"
+      ]
+    },
+    "ss": {
+      "name": "聖夜満喫ノ境地・けぇき両断",
+      "turns": "8+8"
+    },
+    "friendships": [
+      {
+        "name": "超絶長薙ぎ払い",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "787500"
+        }
+      },
+      {
+        "name": "爆絶斬撃",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "14940"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%C2%B7%E5%AE%AB%E6%9C%AC%E6%AD%A6%E8%97%8F",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/47155",
+    "acq": "ガチャ（期間限定）",
+    "prior": [
+      {
+        "dexNo": 5978,
+        "fullName": "プレゼントを届けしサンタ剣聖 宮本武蔵"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9621,
+    "name": "ネクロマンス・ジュリエット",
+    "display": "ジュリエット",
+    "form": "真獣神化",
+    "element": "光",
+    "shot": "貫通",
+    "race": "魔王",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "22378",
+      "attack": "35787",
+      "speed": "385.40"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "超ADW",
+        "MSM",
+        "超反風",
+        "SS短縮",
+        "超SSアクセル"
+      ],
+      "shot": [
+        "弱点にふれた敵の弱点倍率が1.15倍"
+      ],
+      "assist": [
+        "画面上の弱点1つにつき攻撃力が1.1倍"
+      ]
+    },
+    "ss": {
+      "name": "葬思葬愛性ラブロマンスシンドローム",
+      "turns": "12+8"
+    },
+    "friendships": [
+      {
+        "name": "爆絶ソリッドバレット",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "212625"
+        }
+      },
+      {
+        "name": "反射ウォールボム",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "115875"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E6%9C%B1%E4%B8%BD%E5%8F%B6",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593",
+    "acq": "ガチャ（恒常）",
+    "prior": [
+      {
+        "dexNo": 6143,
+        "fullName": "恋に囚われしゾンビプリンセス ジュリエット"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9622,
+    "name": "ネクロプレゼント・ジュリエット",
+    "display": "ジュリエット（クリスマス）",
+    "form": "真獣神化",
+    "element": "光",
+    "shot": "貫通",
+    "race": "魔王",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "22378",
+      "attack": "35787",
+      "speed": "385.40"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "超ADW",
+        "MSM",
+        "超反風",
+        "SS短縮",
+        "超SSアクセル"
+      ],
+      "shot": [
+        "弱点にふれた敵の弱点倍率が1.15倍"
+      ],
+      "assist": [
+        "画面上の弱点1つにつき攻撃力が1.1倍"
+      ]
+    },
+    "ss": {
+      "name": "葬思葬愛聖メリーロマンスシンドローム",
+      "turns": "12+8"
+    },
+    "friendships": [
+      {
+        "name": "爆絶ソリッドバレット",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "212625"
+        }
+      },
+      {
+        "name": "反射ウォールボム",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "115875"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%C2%B7%E6%9C%B1%E4%B8%BD%E5%8F%B6",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/135189",
+    "acq": "ガチャ（期間限定）",
+    "prior": [
+      {
+        "dexNo": 6144,
+        "fullName": "愛情を届けしサンタプリンセス ジュリエット"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9623,
+    "name": "九尾の妖狐姫 妲己",
+    "display": "妲己",
+    "form": "真獣神化",
+    "element": "闇",
+    "shot": "貫通",
+    "race": "魔人",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "28021",
+      "attack": "27532",
+      "speed": "400.45"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "超MSM",
+        "反転送壁",
+        "毒キラーM",
+        "光属性耐性",
+        "ソウルスティールEL"
+      ],
+      "gauge": [
+        "超AW"
+      ],
+      "shot": [
+        "稀にクリティカルで攻撃"
+      ],
+      "assist": [
+        "ゲーム開始時にSSを3ターン短縮"
+      ]
+    },
+    "ss": {
+      "name": "傾国終戯 魂魄解放之刑",
+      "turns": "16+8"
+    },
+    "friendships": [
+      {
+        "name": "超強ランページ反射レーザーEL1",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "47812"
+        }
+      },
+      {
+        "name": "反射ウォールボム",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "115875"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%A6%B2%E5%B7%B1",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/17382",
+    "acq": "ガチャ（限定）",
+    "prior": [
+      {
+        "dexNo": 7280,
+        "fullName": "天地を惑わす傾国の妖狐姫 妲己"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9624,
+    "name": "九尾のサンタ姫 妲己",
+    "display": "妲己（クリスマス）",
+    "form": "真獣神化",
+    "element": "闇",
+    "shot": "貫通",
+    "race": "魔人",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "28021",
+      "attack": "27532",
+      "speed": "400.45"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "超MSM",
+        "反転送壁",
+        "毒キラーM",
+        "光属性耐性",
+        "ソウルスティールEL"
+      ],
+      "gauge": [
+        "超AW"
+      ],
+      "shot": [
+        "稀にクリティカルで攻撃"
+      ],
+      "assist": [
+        "ゲーム開始時にSSを3ターン短縮"
+      ]
+    },
+    "ss": {
+      "name": "聖夜終戯 甘味褒美之刑",
+      "turns": "16+8"
+    },
+    "friendships": [
+      {
+        "name": "超強ランページ反射レーザーEL1",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "47812"
+        }
+      },
+      {
+        "name": "反射ウォールボム",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "115875"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%9C%A3%E8%AF%9E%C2%B7%E5%A6%B2%E5%B7%B1",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/133411",
+    "acq": "ガチャ（期間限定）",
+    "prior": [
+      {
+        "dexNo": 7281,
+        "fullName": "聖夜を惑わす傾国のサンタ姫 妲己"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9625,
+    "name": "五人で過ごすクリスマス 中野家の五つ子",
+    "display": "中野家の五つ子（光）",
+    "form": "進化",
+    "element": "光",
+    "shot": "貫通",
+    "race": "亜人",
+    "battleType": "バランス",
+    "stats": {
+      "level": "Lv極",
+      "hp": "23516",
+      "attack": "25628",
+      "speed": "383.83"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "反魔法陣",
+        "反減速床",
+        "友情ブーストL"
+      ],
+      "gauge": [
+        "AB",
+        "攻撃力チャージ"
+      ]
+    },
+    "ss": {
+      "name": "五等分のメリークリスマス",
+      "turns": "21"
+    },
+    "friendships": [
+      {
+        "name": "爆絶全属性ホーミング25",
+        "slot": "メイン",
+        "powers": {
+          "Lv99威力": "59778"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E9%A6%96%E9%A1%B5",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596826",
+    "acq": "ドロップ（期間限定）",
+    "prior": [],
+    "artOf": null
+  },
+  {
+    "n": 9627,
+    "name": "傾ク曖昧ノ幻像 アンビリデ",
+    "display": "アンビリデ",
+    "form": "真獣神化",
+    "element": "木",
+    "shot": "反射",
+    "race": "幻妖",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "24220",
+      "attack": "25895",
+      "speed": "390.00"
+    },
+    "abilities": {
+      "base": [
+        "AGB",
+        "超MSM",
+        "超反減速壁",
+        "ソウルスティールL"
+      ],
+      "gauge": [
+        "AB",
+        "フェイタルキラー"
+      ],
+      "shot": [
+        "2つ目の壁面にふれると防御力が1.5倍"
+      ],
+      "assist": [
+        "ボス戦時にHP80%以上で攻撃力1.15倍"
+      ]
+    },
+    "ss": {
+      "name": "生命ハ溶ケ合イ、世界ト共ニ混ザリ合イ",
+      "turns": "12+8"
+    },
+    "friendships": [
+      {
+        "name": "オートジャベリンバースト",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "142773"
+        }
+      },
+      {
+        "name": "超強回復弾",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "385715"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%AE%89%E6%AF%94%E5%88%A9%E5%BE%B7",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596009",
+    "acq": "ドロップ（恒常）",
+    "prior": [],
+    "artOf": null
+  },
+  {
+    "n": 9629,
+    "name": "年末年始を騒がす福泥棒 ねこまつ",
+    "display": "ねこまつ",
+    "form": "進化",
+    "element": "木",
+    "shot": "反射",
+    "race": "亜人",
+    "battleType": "スピード",
+    "stats": {
+      "level": "Lv極",
+      "hp": "24524",
+      "attack": "22822",
+      "speed": "491.97"
+    },
+    "abilities": {
+      "base": [
+        "AW",
+        "反減速床"
+      ],
+      "gauge": [
+        "AB",
+        "ソウルスティール"
+      ]
+    },
+    "ss": {
+      "name": "ニャンでも吸引！招福大掃除",
+      "turns": "16"
+    },
+    "friendships": [
+      {
+        "name": "超絶全方位ショットガン",
+        "slot": "メイン",
+        "powers": {
+          "Lv99威力": "31631"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E7%8C%AB%E6%9C%AB",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596828",
+    "acq": "ドロップ（期間限定）",
+    "prior": [],
+    "artOf": null
+  },
+  {
+    "n": 9630,
+    "name": "深淵へ絡めし決意の大歌仙 小野小町",
+    "display": "小野小町",
+    "form": "獣神化・改",
+    "element": "火",
+    "shot": "貫通",
+    "race": "魔人",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "27003",
+      "attack": "28592",
+      "speed": "415.65"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "超AW",
+        "無属性耐性M",
+        "ドレインM"
+      ],
+      "gauge": [
+        "AB"
+      ],
+      "connect": [
+        "反減速床",
+        "毒キラーM",
+        "幻妖キラーM"
+      ]
+    },
+    "ss": {
+      "name": "百歌妖乱あやかし歌合-題不知-",
+      "turns": "16+8"
+    },
+    "friendships": [
+      {
+        "name": "超絶ハイクロススティンガー",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "90000"
+        }
+      },
+      {
+        "name": "爆絶爆発",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "193495"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%B0%8F%E9%87%8E%E5%B0%8F%E7%94%BA",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/123341",
+    "acq": "ガチャ（限定）",
+    "prior": [
+      {
+        "dexNo": 5847,
+        "fullName": "艶麗なる誘いの大歌仙 小野小町"
+      },
+      {
+        "dexNo": 5848,
+        "fullName": "想いを織り成す紅蜘蛛 小野小町"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9631,
+    "name": "仏力を解放せし飛鳥の守護者 小野妹子",
+    "display": "小野妹子",
+    "form": "獣神化・改",
+    "element": "闇",
+    "shot": "貫通",
+    "race": "亜人",
+    "battleType": "超スピード",
+    "stats": {
+      "level": "Lv120",
+      "hp": "24120",
+      "attack": "29204",
+      "speed": "519.73"
+    },
+    "abilities": {
+      "base": [
+        "超AW",
+        "反風",
+        "反減速床",
+        "友情×2"
+      ],
+      "connect": [
+        "超ADW",
+        "機鉱封じEL"
+      ]
+    },
+    "ss": {
+      "name": "大邪滅仏具 馬頭観音憤怒之大斧",
+      "turns": "8+8"
+    },
+    "friendships": [
+      {
+        "name": "爆絶電撃",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "793800"
+        }
+      },
+      {
+        "name": "超強ウォールボム",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "787500"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%B0%8F%E9%87%8E%E5%A6%B9%E5%AD%90",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/343780",
+    "acq": "ガチャ（恒常）",
+    "prior": [
+      {
+        "dexNo": 6264,
+        "fullName": "天魔を斬りし飛鳥の守護者 小野妹子"
+      }
+    ],
+    "artOf": null
+  },
+  {
+    "n": 9635,
+    "name": "初夢世界の「縁起屋」 メビウス",
+    "display": "メビウス（新春）",
+    "form": "真獣神化",
+    "element": "火",
+    "shot": "反射",
+    "race": "亜人",
+    "battleType": "超スピード",
+    "stats": {
+      "level": "Lv120",
+      "hp": "23888",
+      "attack": "25990",
+      "speed": "504.88"
+    },
+    "abilities": {
+      "base": [
+        "超AW",
+        "MSL",
+        "超反減速壁",
+        "壁ブーストM"
+      ],
+      "gauge": [
+        "AB",
+        "壁SS短縮"
+      ],
+      "shot": [
+        "3つ目の壁面にふれた際に加速壁を張る"
+      ],
+      "assist": [
+        "各マップ開始時にガイド付与"
+      ]
+    },
+    "ss": {
+      "name": "ファーストドリーム・オブ・ニューイヤー",
+      "turns": "20+4"
+    },
+    "friendships": [
+      {
+        "name": "超強クイックチャージショット",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "393750"
+        }
+      },
+      {
+        "name": "超絶防御ダウンブラスト",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "110250"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E6%96%B0%E6%98%A5%C2%B7%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597261",
+    "acq": "ガチャ（期間限定）",
+    "prior": [],
+    "artOf": 8530
+  },
+  {
+    "n": 9636,
+    "name": "久遠：迎春＜ハッピーニューイヤー＞",
+    "display": "久遠（新春）",
+    "form": "真獣神化",
+    "element": "水",
+    "shot": "貫通",
+    "race": "亜人",
+    "battleType": "超砲撃",
+    "stats": {
+      "level": "Lv120",
+      "hp": "23092",
+      "attack": "27511",
+      "speed": "451.32"
+    },
+    "abilities": {
+      "base": [
+        "超ADW",
+        "超AW",
+        "回復L",
+        "状態異常レジスト"
+      ],
+      "gauge": [
+        "反減速壁",
+        "超反転送壁"
+      ],
+      "shot": [
+        "最初にふれた敵の弱点倍率20％UP"
+      ],
+      "assist": [
+        "ボス戦はHP80％以上で攻撃力20％UP"
+      ]
+    },
+    "ss": {
+      "name": "ハネツキゲーム",
+      "turns": "8+8"
+    },
+    "friendships": [
+      {
+        "name": "クロススパイラルレイ",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "220500"
+        }
+      },
+      {
+        "name": "超強全敵貫通ロックオン衝撃波3",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "192213"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E6%96%B0%E6%98%A5%C2%B7%E4%B9%85%E8%BF%9C",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597260",
+    "acq": "ガチャ（期間限定）",
+    "prior": [],
+    "artOf": 7993
+  },
+  {
+    "n": 9638,
+    "name": "ひつじガール 丁未めぇめ姫",
+    "display": "丁未めぇめ姫",
+    "form": "進化",
+    "element": "水",
+    "shot": "貫通",
+    "race": "亜人",
+    "battleType": "バランス",
+    "stats": {
+      "level": "Lv極",
+      "hp": "24021",
+      "attack": "23654",
+      "speed": "366.25"
+    },
+    "abilities": {
+      "base": [
+        "AGB",
+        "AW",
+        "反減速壁"
+      ],
+      "gauge": [
+        "AB"
+      ]
+    },
+    "ss": {
+      "name": "メェいっぱいの大宴舞ショット",
+      "turns": "12"
+    },
+    "friendships": [
+      {
+        "name": "白爆発EL",
+        "slot": "メイン",
+        "powers": {
+          "Lv99威力": "3751"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E4%B8%81%E6%9C%AA%E5%92%A9%E5%92%A9%E5%A7%AC",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597279",
+    "acq": "ドロップ（期間限定）",
+    "prior": [],
+    "artOf": null
+  },
+  {
+    "n": 9639,
+    "name": "お食事処「めしや」の看板娘 燎ミズキ",
+    "display": "燎ミズキ",
+    "form": "進化",
+    "element": "光",
+    "shot": "貫通",
+    "race": "亜人",
+    "battleType": "バランス",
+    "stats": {
+      "level": "Lv極",
+      "hp": "21757",
+      "attack": "25121",
+      "speed": "357.23"
+    },
+    "abilities": {
+      "base": [
+        "AW",
+        "MSM"
+      ],
+      "gauge": [
+        "AB",
+        "弱点キラー"
+      ]
+    },
+    "ss": {
+      "name": "積み重なる思い出",
+      "turns": "12"
+    },
+    "friendships": [
+      {
+        "name": "超強エナジーボール",
+        "slot": "メイン",
+        "powers": {
+          "Lv99威力": "768750"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E7%87%8E%E7%91%9E%E5%B8%8C",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597278",
+    "acq": "イベント報酬（期間限定）",
+    "prior": [],
+    "artOf": null
+  },
+  {
+    "n": 9641,
+    "name": "終炎のカタルシス",
+    "display": "カタルシス",
+    "form": "真獣神化",
+    "element": "火",
+    "shot": "貫通",
+    "race": "魔人",
+    "battleType": "超バランス",
+    "stats": {
+      "level": "Lv120",
+      "hp": "24035",
+      "attack": "28443",
+      "speed": "303.02"
+    },
+    "abilities": {
+      "base": [
+        "超AGB",
+        "超AW",
+        "反減速床",
+        "W破壊"
+      ],
+      "gauge": [
+        "AB",
+        "敵多底力"
+      ],
+      "shot": [
+        "ふれた敵の防御力10%ダウン＆稀に弱点露出/弱点倍率20%アップ"
+      ],
+      "assist": [
+        "毒/攻撃変化状態の敵が3体以上で攻撃力25%アップ"
+      ]
+    },
+    "ss": {
+      "name": "王命「ヴォルカニック・キャッスル」",
+      "turns": "16+8"
+    },
+    "friendships": [
+      {
+        "name": "トライデントウォールスルーバレット",
+        "slot": "メイン",
+        "powers": {
+          "Lv120威力": "259875"
+        }
+      },
+      {
+        "name": "剛毒メテオ",
+        "slot": "サブ",
+        "powers": {
+          "Lv120威力": "270000"
+        }
+      }
+    ],
+    "bw": "https://wiki.biligame.com/gwdz/%E5%8D%A1%E5%A1%94%E5%B0%94%E8%A5%BF%E6%96%AF",
+    "gw": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597269",
+    "acq": "ドロップ（恒常）",
+    "prior": [],
+    "artOf": null
+  }
+]

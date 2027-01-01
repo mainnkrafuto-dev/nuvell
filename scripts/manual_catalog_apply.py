@@ -35,11 +35,13 @@ def acq(r):return tuple(r.get('pageMetadata',{}).get('入手方法',[]))
 def verified_element(r):
     f=r.get('fieldSources',{})
     if set(f.get('element',[]))=={'bwiki','gamewith'}:return True
-    if r.get('identityVerification')=='reviewed_january_form':
+    if r.get('identityVerification') in ('reviewed_january_form','reviewed_year_end_form'):
         evidence=r.get('reviewedSourceFields',{}).get('identity')
         return (f.get('element')==['gamewith'] and set(f.get('name',[]))=={'bwiki','gamewith'} and
                 ((evidence=='number_and_name' and set(f.get('dexNo',[]))=={'bwiki','gamewith'}) or
-                 (evidence=='explicit_pre_form' and RANK.get(r.get('formation'))==0)))
+                 (evidence=='explicit_pre_form' and RANK.get(r.get('formation'))==0) or
+                 (evidence=='bwiki_number_and_exact_form' and r.get('identityVerification')=='reviewed_year_end_form'
+                  and f.get('dexNo')==['bwiki'] and set(f.get('formation',[]))=={'bwiki','gamewith'})))
     return (r.get('identityVerification')=='unique_exact_form_and_matching_abilities'
             and f.get('element')==['gamewith']
             and all(set(f.get(k,[]))=={'bwiki','gamewith'} for k in
@@ -154,7 +156,16 @@ def apply(root, merged, extraction, bridge, reading, *, reviewed_seed=False):
     floor=m.get('dualSourceFrontierFloor',max(known,default=0))
     added=[];held=[];replaced=[];touch=set()
     names={norm(r.get('displayName') or r['fullName']) for r in rows.values()}|{norm(r['fullName']) for r in rows.values()}
-    for ids,method in groups(merged,extraction,bridge,reviewed_seed):
+    linked={}
+    if reviewed_seed:
+        linked={r['dexNo']:r for r in bridge.get('reviewedCatalogEntries',[])}
+    ordinary=groups(merged,extraction,bridge,reviewed_seed)
+    for n in linked:
+        if n not in proposed or not eligible(proposed[n]) or proposed[n].get('identityVerification')!='reviewed_year_end_form':
+            raise ValueError(f'Invalid reviewed catalog record {n}')
+        if any(n in ids for ids,_ in ordinary):raise ValueError(f'Duplicate reviewed group {n}')
+    batch_groups=ordinary+[({n},'reviewed_catalog_entry') for n in linked]
+    for ids,method in batch_groups:
         vals=[proposed[n] for n in ids];highest=max(RANK[r['formation']] for r in vals)
         terminal={r['dexNo'] for r in vals if RANK[r['formation']]==highest}
         # All terminal forms must be known or newer. Exclude lower forms from active list.
@@ -162,27 +173,40 @@ def apply(root, merged, extraction, bridge, reading, *, reviewed_seed=False):
         if not new or highest==0:continue
         if any(n<=floor for n in new):
             held.append({'dexNos':sorted(new),'reason':'older unmapped dex'});continue
+        reviewed=linked.get(next(iter(ids))) if method=='reviewed_catalog_entry' else None
         old=ids&active
+        art=None
+        if reviewed:
+            old=set()
+            for identity in reviewed.get('prior',[]):
+                previous=identity['dexNo'];r=rows.get(previous)
+                if previous not in active or r['fullName']!=identity['fullName'] or r['element']!=vals[0]['element']:
+                    raise ValueError(f'Unverified predecessor {previous}')
+                old.add(previous)
+            art=reviewed.get('artOf')
+            if art is not None and (old or art not in active or
+                rows[art]['element']!=vals[0]['element'] or RANK[rows[art]['formation']]!=highest):
+                raise ValueError(f'Unverified artwork relation {art}')
         earlier=[r for r in vals if RANK[r['formation']]==0]
         base=earlier[0]['name'] if len(earlier)==1 else None
         # Existing exact-name/short-name match without explicit identity = review,
         # never silently create a duplicate family or retire the wrong character.
         new_true_family=highest==4 and base and method=='reviewed_branch_evidence' and all(r.get('identityVerification')=='reviewed_january_form' for r in vals)
-        if not old and ((highest>=3 and not new_true_family) or not base and len(ids)>1 or any(norm(r['name']) in names for r in vals) or (base and norm(base) in names)):
+        if not old and ((highest>=3 and not new_true_family and not reviewed) or not base and len(ids)>1 or any(norm(r['name']) in names for r in vals) or (base and norm(base) in names)):
             held.append({'dexNos':sorted(new),'reason':'existing family or no proven earlier form'});continue
         if old:
             from source_review_bridge import same_identity
-            if len(old)!=1 or len(new)!=1 or len(terminal)!=1 or any(same_identity(details[n],proposed[n]) for n in old) or any(RANK[details[n]['formation']]>=highest for n in old):
+            if ((not reviewed and len(old)!=1) or len({classes[n]['familyId'] for n in old})!=1 or len(new)!=1 or len(terminal)!=1 or any((n in proposed and same_identity(details[n],proposed[n])) or RANK[details[n]['formation']]>=highest for n in old)):
                 held.append({'dexNos':sorted(new),'reason':'ambiguous successor'});continue
             family=classes[next(iter(old))]['familyId']
         elif terminal&known:
             # Never extend an already-published branch without explicit reviewed
             # existing group mapping (avoid different family IDs).
             held.append({'dexNos':sorted(new),'reason':'partial prior group'});continue
-        else:family=min(terminal)
+        else:family=classes[art]['familyId'] if art is not None else min(terminal)
         for n in sorted(new):
             r=proposed[n];d=detail(r)
-            label=base if base and len(terminal)==1 else r['name']
+            label=reviewed['displayName'] if reviewed else base if base and len(terminal)==1 else r['name']
             reading_label=reading(label);full_reading=reading(r['name'])
             if not reading_label or not full_reading:raise ValueError('empty reading')
             rows[n]={'dexNo':n,'fullName':r['name'],**{k:r[k] for k in ('element','formation','race','shot','battleType','rarity')},
@@ -190,12 +214,14 @@ def apply(root, merged, extraction, bridge, reading, *, reviewed_seed=False):
             details[n]=d;classes[n]={'dexNo':n,'familyId':family,'artworkId':n,'displayNameOverride':None,'rarity':r['rarity'],
                                   'sourceAcquisition':list(acq(r)),'actualAcquisition':None,'legacyAcquisition':None,'series':None}
             additions[n]={'dexNo':n,'fullName':r['name'],'formation':r['formation'],'sourcePage':r['source_url'],
-                          'sourceEvidence':r['sourceEvidence'],'provenance':'dual_source','familyEvidence':method,'existingDexNos':sorted(old),
-                          'kind':'dual_source_character','artOf':None,'successorOf':sorted(old),'review':None,'acquisition':list(acq(r)),
+                          'sourceEvidence':r['sourceEvidence'],'provenance':'dual_source','familyEvidence':method,'existingDexNos':sorted(old|({art} if art is not None else set())),
+                          'kind':'dual_source_character','artOf':art,'successorOf':sorted(old),'review':None,'acquisition':list(acq(r)),
                           'correction':None,'displayName':label,'displayNameStatus':'dual_source','existingNames':[]}
             active.add(n);prov.add(n);missing.add(n);added.append(n);touch.add(n//100)
         if old:
-            a=next(iter(old));b=next(iter(new));active.remove(a);history.add(a);retired={k:b if v==a else v for k,v in retired.items()};retired[a]=b;replaced.append([a,b])
+            b=next(iter(new))
+            for a in sorted(old):
+                active.remove(a);history.add(a);retired={k:b if v==a else v for k,v in retired.items()};retired[a]=b;replaced.append([a,b])
     for n in sorted(set(proposed)-set(added)-known):
         if RANK.get(proposed[n].get('formation'),0)>0 and not any(n in v['dexNos'] for v in held):
             held.append({'dexNos':[n],'reason':'family, acquisition or source identity not fully verified'})

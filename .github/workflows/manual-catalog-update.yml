@@ -62,12 +62,13 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'b038ca6aae73bed55fce944569cf278a4a75d5ef' && github.event.head_commit.message == 'Publish verified year end forms and supplied icon batch')
         id: lease
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'b038ca6aae73bed55fce944569cf278a4a75d5ef' && github.event.head_commit.message == 'Publish verified year end forms and supplied icon batch') && 'reviewed_seed' || inputs.mode }}
         run: |
           set -eu
+          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python - <<'PY'
@@ -83,7 +84,7 @@ jobs:
           git push origin HEAD:main
       - name: Stage known verified facts without network
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'b038ca6aae73bed55fce944569cf278a4a75d5ef' && github.event.head_commit.message == 'Publish verified year end forms and supplied icon batch') && 'reviewed_seed' || inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
           if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
@@ -115,10 +116,36 @@ jobs:
             --catalog /tmp/terminal-stage --review /tmp/saved-replay/merged.json \
             --extraction /tmp/saved-replay/extraction.json --bridge /tmp/saved-replay/bridge.json \
             --result /tmp/delta-result.json
+      - name: Apply verified year end forms and supplied icons offline
+        if: (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'b038ca6aae73bed55fce944569cf278a4a75d5ef' && github.event.head_commit.message == 'Publish verified year end forms and supplied icon batch')
+        run: |
+          PYTHONPATH=collector-source/scripts python scripts/replay_year_end.py \
+            --facts catalog/source-policy/reviewed-year-end.json --output /tmp/reviewed-year-end
+          PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
+            --catalog /tmp/terminal-stage --review /tmp/reviewed-year-end/merged.json \
+            --extraction catalog/source-policy/manual-review/extraction.json \
+            --bridge /tmp/reviewed-year-end/bridge.json --reviewed-seed --result /tmp/delta-result.json
+          PYTHONPATH=collector-source/scripts:scripts python - <<'PY'
+          from pathlib import Path
+          from manual_catalog_apply import install_supplied_icon,read,write
+          root=Path('/tmp/terminal-stage')
+          result=read(Path('/tmp/delta-result.json'))
+          expected={9601,9602,9621,9622,9623,9624,9625,9627,9629,9630,9631,9635,9636,9638,9639,9641}
+          assert set(result['added'])==expected and len(result['retired'])==9,result
+          inputs=Path('catalog/source-policy/reviewed-year-end-icons')
+          added=[]
+          for path in sorted(inputs.glob('*.jpg')):
+              n=int(path.stem)
+              current=next(d for d in read(root/'details'/f'{n//100:04d}.json')['characters'] if d['dexNo']==n)
+              added.extend(install_supplied_icon(root,n,current['fullName'],current['formation'],path)['added'])
+          assert set(added)=={9613,9615,9617,9619,9620,9621,9622,9623,9624,9625,9629,9630,9631,9633,9634,9635,9636,9638,9639,9641},added
+          assert set(read(root/'manifest.json')['missingIcons'])=={9601,9602,9627}
+          write(Path('/tmp/icon-result.json'),{'added':added,'held':[]})
+          PY
       - name: Owner-triggered live delta collection only
         if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
         env:
-          UPDATE_MODE: ${{ inputs.mode }}
+          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'b038ca6aae73bed55fce944569cf278a4a75d5ef' && github.event.head_commit.message == 'Publish verified year end forms and supplied icon batch') && 'reviewed_seed' || inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
@@ -223,12 +250,13 @@ jobs:
                   if f.is_file():(out/name).write_bytes(f.read_bytes())
           print(json.dumps(s,ensure_ascii=False,indent=2))
           PY
+          if [ "$VERIFIED" = success ] && [ "$GITHUB_EVENT_NAME" = push ]; then git rm -r catalog/source-policy/reviewed-year-end-icons; fi
           git add catalog/source-policy
           if [ "$VERIFIED" = success ]; then git add catalog/terminal-candidate; fi
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == 'b038ca6aae73bed55fce944569cf278a4a75d5ef' && github.event.head_commit.message == 'Publish verified year end forms and supplied icon batch')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

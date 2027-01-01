@@ -49,5 +49,27 @@ function classify(base,classification){
  const characters=base.map(c=>{const r=rows.get(Number(c.dexNo));family.set(c.dexNo,r.familyId);artwork.set(c.dexNo,r.artworkId);return {...c,name:String(r.displayNameOverride||c.name).replace(/[（(]通常[）)]/g,''),rarity:r.rarity,familyId:r.familyId,artworkId:r.artworkId,sourceAcquisition:r.sourceAcquisition.slice(),actualAcquisition:r.actualAcquisition,series:r.series||c.subtype||null,...(r.series?{subtype:r.series}:{})}});
  return {ok:true,characters,family,artwork};
 }
-root.NuvellTerminalCatalog=Object.freeze({stage,classify});
+function migrateOwnedSuccessors(state,retiredTo){
+ if(!retiredTo||!Object.keys(retiredTo).length)return state;
+ const owned={...state.owned};
+ let changed=false;
+ for(const [key,count] of Object.entries(state.owned)){
+  const split=key.lastIndexOf(':');
+  const successor=retiredTo[key.slice(split+1)];
+  if(!count||!Number.isSafeInteger(successor))continue;
+  const nextKey=key.slice(0,split+1)+successor;
+  const nextCount=(owned[nextKey]||0)+count;
+  if(!Number.isSafeInteger(nextCount))throw new Error('Invalid merged owned count');
+  owned[nextKey]=nextCount;
+  delete owned[key];
+  changed=true;
+ }
+ if(!changed)return state;
+ const individuals=Object.fromEntries(Object.entries(state.individuals).map(([id,item])=>{
+  const successor=retiredTo[item.dexNo];
+  return [id,Number.isSafeInteger(successor)?{...item,dexNo:successor}:item];
+ }));
+ return {...state,owned,individuals};
+}
+root.NuvellTerminalCatalog=Object.freeze({stage,classify,migrateOwnedSuccessors});
 })(globalThis);

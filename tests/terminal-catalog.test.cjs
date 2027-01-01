@@ -19,6 +19,18 @@ assert.equal(catalog.get(5885).historical,true);assert.equal(saved.owned['a:5885
 const resolved=T.resolve(members,{owned:id=>saved.individuals[id],character:n=>catalog.get(n),mode:'current'});
 assert.equal(resolved[0].row.dexNo,5885);assert.equal(resolved[1].row.dexNo,5885);
 assert.equal(JSON.stringify(saved),savedBefore);I.assertState(saved);
-console.log('Owned historical dex, multiple accounts, fruits, goals, tags and team references preserved PASS');
+const moved=NuvellTerminalCatalog.migrateOwnedSuccessors(saved,updated.retiredTo);
+assert.equal(moved.owned['a:9591'],3);
+assert.equal(moved.owned['b:9591'],1);
+assert.equal(moved.owned['a:5885'],undefined);
+assert.equal(moved.owned['b:5885'],undefined);
+assert.deepEqual(Object.keys(moved.individuals),ids);
+assert.deepEqual(moved.individuals[x.id],{...x,dexNo:9591});
+assert.deepEqual(moved.teamPresets,saved.teamPresets);
+assert.equal(T.resolve(members,{owned:id=>moved.individuals[id],character:n=>catalog.get(n),mode:'current'})[0].row.dexNo,9591);
+assert.equal(NuvellTerminalCatalog.migrateOwnedSuccessors(moved,updated.retiredTo),moved);
+assert.equal(JSON.stringify(saved),savedBefore);
+I.assertState(moved);
+console.log('Owned successor migration preserves account totals, individual features and team references PASS');
 
 if(manifest.activeDexNos.includes(4143)){const nayuta=by.get(4143);assert.equal(nayuta.name,'那由他');assert.equal(nayuta.race,'魔王');assert.equal(nayuta.shot,'反射');assert.equal(nayuta.battleType,'スピード');assert.equal(nayuta.rarity,6);assert(NuvellSearch.matches(nayuta,NuvellSearch.normalize('なゆた')));assert(nayuta.icon.endsWith('/0041/4143.webp'));const detail=read(out+'/details/0041.json').characters.find(c=>c.dexNo===4143);assert.equal(detail.statsWithTasu['Lv極'].attack,'31303');assert.equal(detail.abilities.gauge[0],'超アンチ重力バリア');assert.match(detail.abilityRows['友情コンボ'][0].text,/友情アップ/);assert.equal(detail.provenance.type,'user_confirmed_game_screenshot');}

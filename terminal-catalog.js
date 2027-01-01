@@ -26,7 +26,18 @@ function stage(base,master,manifest){
   const fresh=a.kind==='new_character'&&a.displayNameStatus==='automatic_listing'&&Array.isArray(a.existingDexNos)&&a.existingDexNos.length===0&&Array.isArray(a.successorOf)&&a.successorOf.length===0&&typeof a.sourcePage==='string'&&/^https:\/\/game\.technophere\.com\/monst\/char\/\d+\/$/.test(a.sourcePage);
   const manual=a.kind==='manual_character'&&a.provenance==='user_confirmed_game_screenshot'&&a.displayNameStatus==='user_confirmed'&&a.sourcePage===null&&Array.isArray(a.existingDexNos)&&a.existingDexNos.length===0&&Array.isArray(a.successorOf)&&a.successorOf.length===0&&local.has(n);
   const sourceURL=(v,host,path)=>{try{const u=new URL(v);return u.protocol==='https:'&&u.hostname===host&&!u.port&&!u.username&&!u.password&&!u.search&&!u.hash&&path.test(u.pathname)}catch{return false}};
-  const dual=a.kind==='dual_source_character'&&a.provenance==='dual_source'&&a.displayNameStatus==='dual_source'&&['explicit_form_tabs','reviewed_branch_evidence','single_form_both_sources'].includes(a.familyEvidence)&&a.sourcePage===a.sourceEvidence?.bwiki&&sourceURL(a.sourceEvidence?.bwiki,'wiki.biligame.com',/^\/gwdz\/.+/)&&sourceURL(a.sourceEvidence?.gamewith,'xn--eckwa2aa3a9c8j8bve9d.gamewith.jp',/^\/article\/show\/\d+\/?$/)&&Array.isArray(a.existingDexNos)&&Array.isArray(a.successorOf)&&a.existingDexNos.length===a.successorOf.length&&a.existingDexNos.every(p=>p!==n&&rows.has(p)&&a.successorOf.includes(p))&&(local.has(n)||missingIcons.has(n));
+  const existing=a.existingDexNos,successors=a.successorOf;
+  const legacyLinks=Array.isArray(existing)&&Array.isArray(successors)&&existing.length===successors.length&&existing.every(p=>p!==n&&rows.has(p)&&successors.includes(p));
+  const reviewedLinks=()=>{
+   if(!Array.isArray(existing)||!Array.isArray(successors)||new Set(existing).size!==existing.length||new Set(successors).size!==successors.length)return false;
+   if(a.artOf!=null){
+    const other=rows.get(a.artOf);
+    return !successors.length&&existing.length===1&&existing[0]===a.artOf&&a.artOf!==n&&other?.element===row.element&&other.formation===row.formation;
+   }
+   const target=historical.has(n)?retired[n]:n;
+   return existing.length===successors.length&&existing.every(p=>p!==n&&historical.has(p)&&retired[p]===target&&successors.includes(p));
+  };
+  const dual=a.kind==='dual_source_character'&&a.provenance==='dual_source'&&a.displayNameStatus==='dual_source'&&['explicit_form_tabs','reviewed_branch_evidence','single_form_both_sources','reviewed_catalog_entry'].includes(a.familyEvidence)&&a.sourcePage===a.sourceEvidence?.bwiki&&sourceURL(a.sourceEvidence?.bwiki,'wiki.biligame.com',/^\/gwdz\/.+/)&&sourceURL(a.sourceEvidence?.gamewith,'xn--eckwa2aa3a9c8j8bve9d.gamewith.jp',/^\/article\/show\/\d+\/?$/)&&(a.familyEvidence==='reviewed_catalog_entry'?reviewedLinks():legacyLinks)&&(local.has(n)||missingIcons.has(n));
   if(!peer&&!fresh&&!manual&&!dual)return fail('missing source peer');
   if(a.kind==='dual_source_character'&&!dual)return fail('invalid dual source record');
   const acquisition=a.acquisition||[];

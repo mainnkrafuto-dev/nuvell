@@ -2,593 +2,775 @@
   "schema": 1,
   "mode": "offline_source_review",
   "publishable": false,
-  "characters": [],
+  "characters": [
+    {
+      "dexNo": 9614,
+      "name": "中野一花＆四葉",
+      "element": "火",
+      "formation": "進化前",
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%EF%BC%86%E5%9B%9B%E5%8F%B6",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/e/e3/8k9lth8pfluv778y81p0vycthdn88e0.png/70px-Q9614.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%EF%BC%86%E5%9B%9B%E5%8F%B6",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596029"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "missing stat: Lv極",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "missing acquisition",
+        "local icon not verified"
+      ],
+      "identityVerification": "unique_exact_form_and_matching_abilities",
+      "normalizationIssues": {
+        "bwiki": [
+          "missing explicit attribute/hit type"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": 5,
+      "stats": {},
+      "statsWithTasu": {},
+      "statsWithGauge": {},
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチ転送壁",
+            "abilities": [
+              "アンチ転送壁"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {},
+      "skillFacts": {
+        "ss": {
+          "name": "冬休みどうしよっか？",
+          "turns": "12"
+        }
+      }
+    },
+    {
+      "dexNo": 9615,
+      "name": "ゲレンデを駆ける五つ子 中野一花＆四葉",
+      "element": "火",
+      "formation": "進化",
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%EF%BC%86%E5%9B%9B%E5%8F%B6",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/8/8b/68im0nibtz31e9k8nypyvj76vxx9c7t.png/70px-Q9615.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%B8%80%E8%8A%B1%EF%BC%86%E5%9B%9B%E5%8F%B6",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596029"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv極": [
+          "gamewith"
+        ],
+        "statsWithGauge.Lv極": [
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.ゲージショット": [
+          "bwiki",
+          "gamewith"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: unreadable BWIKI stat Lv99",
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "missing stat: Lv極",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "missing acquisition",
+        "local icon not verified"
+      ],
+      "identityVerification": "unique_exact_form_and_matching_abilities",
+      "normalizationIssues": {
+        "bwiki": [
+          "unreadable BWIKI stat Lv99",
+          "missing explicit attribute/hit type"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "スピード",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv極": {
+          "hp": "23425",
+          "attack": "23825",
+          "speed": "431.22"
+        }
+      },
+      "statsWithGauge": {
+        "Lv極": {
+          "hp": "23425",
+          "attack": "28590",
+          "speed": "431.22"
+        }
+      },
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチダメージウォール / マインスイーパーM / アンチ転送壁",
+            "abilities": [
+              "アンチダメージウォール",
+              "マインスイーパーM",
+              "アンチ転送壁"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ],
+        "ゲージショット": [
+          {
+            "label": "ゲージショット",
+            "text": "アンチブロック",
+            "abilities": [
+              "アンチブロック"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {},
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "超強反射衝撃波12",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "126222"
+            }
+          }
+        ],
+        "ss": {
+          "name": "このまま一気に駆け抜けよう！",
+          "turns": "14"
+        }
+      }
+    },
+    {
+      "dexNo": 9617,
+      "name": "二人で作る冬の思い出 中野五月＆上杉らいは",
+      "element": "水",
+      "formation": "進化",
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%94%E6%9C%88%EF%BC%86%E4%B8%8A%E6%9D%89%E6%BF%91%E5%8F%B6",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/a/ad/kdoc3zut5v4rg91kngaa0gsgtpl7i7d.png/70px-Q9617.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%94%E6%9C%88%EF%BC%86%E4%B8%8A%E6%9D%89%E6%BF%91%E5%8F%B6",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596031"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv極": [
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "missing stat: Lv極",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "missing acquisition",
+        "local icon not verified"
+      ],
+      "identityVerification": "unique_exact_form_and_matching_abilities",
+      "normalizationIssues": {
+        "bwiki": [
+          "missing explicit attribute/hit type"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv極": {
+          "hp": "24625",
+          "attack": "29106",
+          "speed": "378.95"
+        }
+      },
+      "statsWithGauge": {},
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチ重力バリア / マインスイーパーM / アンチウィンド / アンチ減速壁",
+            "abilities": [
+              "アンチ重力バリア",
+              "マインスイーパーM",
+              "アンチウィンド",
+              "アンチ減速壁"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {},
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "回復拡大爆破弾",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "0"
+            }
+          }
+        ],
+        "ss": {
+          "name": "素敵な雪だるまにしましょう！",
+          "turns": "18"
+        }
+      }
+    },
+    {
+      "dexNo": 9618,
+      "name": "中野二乃＆三玖",
+      "element": "闇",
+      "formation": "進化前",
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%EF%BC%86%E4%B8%89%E7%8E%96",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/7/73/mr235gifu699u3dnsyx5onidvy6wdgh.png/70px-Q9618.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%EF%BC%86%E4%B8%89%E7%8E%96",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596030"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "missing stat: Lv極",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "missing acquisition",
+        "local icon not verified"
+      ],
+      "identityVerification": "unique_exact_form_and_matching_abilities",
+      "normalizationIssues": {
+        "bwiki": [
+          "missing explicit attribute/hit type"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": 5,
+      "stats": {},
+      "statsWithTasu": {},
+      "statsWithGauge": {},
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチ重力バリア",
+            "abilities": [
+              "アンチ重力バリア"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {},
+      "skillFacts": {
+        "ss": {
+          "name": "私はこっちがいい。",
+          "turns": "12"
+        }
+      }
+    },
+    {
+      "dexNo": 9619,
+      "name": "氷上で煌めく五つ子 中野二乃＆三玖",
+      "element": "闇",
+      "formation": "進化",
+      "source_url": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%EF%BC%86%E4%B8%89%E7%8E%96",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/c/c0/7g47tadz447nzd84qg0jesa9uxnv4qb.png/70px-Q9619.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/%E4%B8%AD%E9%87%8E%E4%BA%8C%E4%B9%83%EF%BC%86%E4%B8%89%E7%8E%96",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596030"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv極": [
+          "gamewith"
+        ],
+        "statsWithGauge.Lv極": [
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "abilityRows.ゲージショット": [
+          "bwiki",
+          "gamewith"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "missing stat: Lv極",
+        "missing stat: タス最大値",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "missing acquisition",
+        "local icon not verified"
+      ],
+      "identityVerification": "unique_exact_form_and_matching_abilities",
+      "normalizationIssues": {
+        "bwiki": [
+          "missing explicit attribute/hit type"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "反射",
+      "battleType": "バランス",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv極": {
+          "hp": "22590",
+          "attack": "24872",
+          "speed": "382.9"
+        }
+      },
+      "statsWithGauge": {
+        "Lv極": {
+          "hp": "22590",
+          "attack": "29846",
+          "speed": "382.9"
+        }
+      },
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチ重力バリア / アンチワープ / マインスイーパーM",
+            "abilities": [
+              "アンチ重力バリア",
+              "アンチワープ",
+              "マインスイーパーM"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ],
+        "ゲージショット": [
+          {
+            "label": "ゲージショット",
+            "text": "アンチブロック",
+            "abilities": [
+              "アンチブロック"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {},
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "超強ラウンドスパーク",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "308043"
+            }
+          }
+        ],
+        "ss": {
+          "name": "一緒なら怖くないでしょ？",
+          "turns": "20"
+        }
+      }
+    },
+    {
+      "dexNo": 9632,
+      "name": "サーティーン",
+      "element": "水",
+      "formation": "真獣神化前",
+      "source_url": "https://wiki.biligame.com/gwdz/%E6%AD%BC%E7%81%AD%E7%9A%84%E6%AD%BB%E7%A5%9E%C2%B7%E7%91%9F%E6%B1%80",
+      "image_source": "https://patchwiki.biligame.com/images/gwdz/thumb/8/86/smvr42f6bujopgzn6pj234kd5tcz5q5.png/70px-Q9632.png",
+      "sourceEvidence": {
+        "bwiki": "https://wiki.biligame.com/gwdz/%E6%AD%BC%E7%81%AD%E7%9A%84%E6%AD%BB%E7%A5%9E%C2%B7%E7%91%9F%E6%B1%80",
+        "gamewith": "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597250"
+      },
+      "fieldSources": {
+        "dexNo": [
+          "bwiki"
+        ],
+        "formation": [
+          "bwiki"
+        ],
+        "name": [
+          "bwiki",
+          "gamewith"
+        ],
+        "element": [
+          "gamewith"
+        ],
+        "image_source": [
+          "bwiki"
+        ],
+        "race": [
+          "bwiki",
+          "gamewith"
+        ],
+        "shot": [
+          "gamewith"
+        ],
+        "battleType": [
+          "bwiki",
+          "gamewith"
+        ],
+        "rarity": [
+          "bwiki",
+          "gamewith"
+        ],
+        "statsWithTasu.Lv極": [
+          "gamewith"
+        ],
+        "abilityRows.アビリティ": [
+          "bwiki",
+          "gamewith"
+        ],
+        "pageMetadata.入手方法": [
+          "bwiki"
+        ],
+        "skillFacts.friendships": [
+          "gamewith"
+        ],
+        "skillFacts.ss": [
+          "gamewith"
+        ]
+      },
+      "status": "staged",
+      "publishable": false,
+      "issues": [
+        "normalization: bwiki: missing explicit attribute/hit type",
+        "missing stat: Lv極",
+        "missing row: ストライクショット",
+        "missing row: 友情コンボ",
+        "local icon not verified"
+      ],
+      "identityVerification": "unique_exact_form_and_matching_abilities",
+      "normalizationIssues": {
+        "bwiki": [
+          "missing explicit attribute/hit type"
+        ],
+        "gamewith": []
+      },
+      "race": "亜人",
+      "shot": "貫通",
+      "battleType": "バランス",
+      "rarity": 6,
+      "stats": {},
+      "statsWithTasu": {
+        "Lv極": {
+          "hp": "17747",
+          "attack": "31807",
+          "speed": "385.23"
+        }
+      },
+      "statsWithGauge": {},
+      "abilityRows": {
+        "アビリティ": [
+          {
+            "label": "アビリティ",
+            "text": "アンチ減速床",
+            "abilities": [
+              "アンチ減速床"
+            ],
+            "subtexts": [],
+            "lines": []
+          }
+        ]
+      },
+      "pageMetadata": {
+        "入手方法": [
+          "ガチャ（限定）"
+        ]
+      },
+      "skillFacts": {
+        "friendships": [
+          {
+            "name": "リコイルブレイド",
+            "slot": "メイン",
+            "powers": {
+              "Lv99威力": "102500"
+            }
+          }
+        ],
+        "ss": {
+          "name": "エクスヒューマニアの死神",
+          "turns": "12"
+        }
+      }
+    }
+  ],
   "review": [
     {
-      "name": "ジュリエット",
-      "formation": "進化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
+      "dexNo": 9633,
+      "reason": "conflicting dex or element"
     },
     {
-      "name": "ネクロプリンセスジュリエット",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
+      "dexNo": 9634,
+      "reason": "conflicting dex or element"
     },
     {
-      "name": "ネクロマンス・ジュリエット",
+      "dexNo": 9616,
+      "reason": "conflicting dex or element"
+    },
+    {
+      "name": "久遠:迎春<ハッピーニューイヤー>",
       "formation": "真獣神化",
       "dexNos": [],
       "sourceEvidence": {
         "bwiki": [],
         "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
+          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/597260"
         ]
       },
       "reason": "ambiguous or unmatched source identity"
     },
     {
-      "name": "ラブゾンビ・ジュリエット",
-      "formation": "神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "中野一花α",
-      "formation": "獣神化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "中野三玖α",
-      "formation": "獣神化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "中野二乃α",
-      "formation": "獣神化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "中野五月α",
-      "formation": "獣神化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "中野四葉α",
-      "formation": "獣神化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "二天一流の剣士宮本武蔵",
-      "formation": "進化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "二天一流を極めし花婿剣聖宮本武蔵",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "宮本武蔵",
-      "formation": "進化前",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "恋に囚われしゾンビプリンセスジュリエット",
-      "formation": "獣神化・改",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "悲劇の乙女ジュリエット",
-      "formation": "進化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/11593"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "生涯無敗の剣聖宮本武蔵",
-      "formation": "神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "笑顔届けるちびっこサンタ中野家の五つ子",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596019"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "聖夜に弾ける五つ子の四女中野四葉α",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596024"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "聖夜に微笑む五つ子の三女中野三玖α",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596022"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "聖夜に華やぐ五つ子の五女中野五月α",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596023"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "聖夜を彩る五つ子の長女中野一花α",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596020"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "聖夜を飾る五つ子の次女中野二乃α",
-      "formation": "獣神化",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/596021"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    },
-    {
-      "name": "開眼せし二天一流の剣聖宮本武蔵",
-      "formation": "獣神化・改",
-      "dexNos": [],
-      "sourceEvidence": {
-        "bwiki": [],
-        "gamewith": [
-          "https://xn--eckwa2aa3a9c8j8bve9d.gamewith.jp/article/show/24781"
-        ]
-      },
-      "reason": "ambiguous or unmatched source identity"
-    }
-  ],
-  "errors": [
-    {
-      "source": "bwiki",
-      "dexNo": 1860,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 1861,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 1862,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 5977,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9601,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 2392,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 5978,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9602,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9603,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9604,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9605,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9606,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9607,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9608,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9609,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9610,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9611,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9612,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9613,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9614,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9615,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9616,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9617,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9618,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9619,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
       "dexNo": 9620,
-      "reason": "missing or invalid element"
+      "reason": "conflicting dex or element"
     },
     {
-      "source": "bwiki",
-      "dexNo": 1194,
-      "reason": "missing or invalid element"
+      "dexNo": 9635,
+      "reason": "conflicting dex or element"
     },
     {
-      "source": "bwiki",
-      "dexNo": 1195,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 1196,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 3174,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 6143,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9621,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 3807,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 6144,
-      "reason": "missing or invalid element"
-    },
-    {
-      "source": "bwiki",
-      "dexNo": 9622,
-      "reason": "missing or invalid element"
+      "dexNo": 9613,
+      "reason": "conflicting dex or element"
     }
   ],
+  "errors": [],
   "normalizationErrors": {
-    "bwiki": [
-      {
-        "dexNo": 1860,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 1861,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 1862,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 5977,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9601,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 2392,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 5978,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9602,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9603,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9604,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9605,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9606,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9607,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9608,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9609,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9610,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9611,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9612,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9613,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9614,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9615,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9616,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9617,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9618,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9619,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9620,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 1194,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 1195,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 1196,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 3174,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 6143,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9621,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 3807,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 6144,
-        "reason": "missing or invalid element"
-      },
-      {
-        "dexNo": 9622,
-        "reason": "missing or invalid element"
-      }
-    ],
+    "bwiki": [],
     "gamewith": []
   }
 }

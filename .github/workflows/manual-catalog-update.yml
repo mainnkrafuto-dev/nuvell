@@ -62,13 +62,12 @@ jobs:
           python -m unittest discover -s collector-source/scripts -p 'test_full_source*.py'
           PYTHONPATH=collector-source/scripts python -m unittest discover -s scripts -p 'test_manual_catalog_apply.py'
       - name: Acquire durable access/publication marker
-        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '825dc0427b69efa63eee0b06bcf3ef8aed4af265' && github.event.head_commit.message == 'Publish seven reviewed January catalog forms from saved evidence')
+        if: github.event_name == 'workflow_dispatch'
         id: lease
         env:
-          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '825dc0427b69efa63eee0b06bcf3ef8aed4af265' && github.event.head_commit.message == 'Publish seven reviewed January catalog forms from saved evidence') && 'reviewed_seed' || inputs.mode }}
+          UPDATE_MODE: ${{ inputs.mode }}
         run: |
           set -eu
-          if [ "$GITHUB_EVENT_NAME" = push ]; then test "$(git rev-parse HEAD)" = "$GITHUB_SHA"; fi
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python - <<'PY'
@@ -84,7 +83,7 @@ jobs:
           git push origin HEAD:main
       - name: Stage known verified facts without network
         env:
-          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '825dc0427b69efa63eee0b06bcf3ef8aed4af265' && github.event.head_commit.message == 'Publish seven reviewed January catalog forms from saved evidence') && 'reviewed_seed' || inputs.mode }}
+          UPDATE_MODE: ${{ inputs.mode }}
         run: |
           cp -a catalog/terminal-candidate /tmp/terminal-stage
           if [ "$UPDATE_MODE" = images_only ]; then exit 0; fi
@@ -116,26 +115,10 @@ jobs:
             --catalog /tmp/terminal-stage --review /tmp/saved-replay/merged.json \
             --extraction /tmp/saved-replay/extraction.json --bridge /tmp/saved-replay/bridge.json \
             --result /tmp/delta-result.json
-      - name: Apply reviewed January records offline
-        if: (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '825dc0427b69efa63eee0b06bcf3ef8aed4af265' && github.event.head_commit.message == 'Publish seven reviewed January catalog forms from saved evidence')
-        run: |
-          PYTHONPATH=collector-source/scripts python scripts/replay_reviewed_january.py \
-            --extraction catalog/source-policy/manual-review/extraction.json --output /tmp/reviewed-january
-          PYTHONPATH=collector-source/scripts python scripts/manual_catalog_apply.py \
-            --catalog /tmp/terminal-stage --review /tmp/reviewed-january/merged.json \
-            --extraction catalog/source-policy/manual-review/extraction.json \
-            --bridge /tmp/reviewed-january/bridge.json --reviewed-seed --result /tmp/delta-result.json
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          r=json.loads(Path('/tmp/delta-result.json').read_text())
-          assert set(r['added'])=={9613,9615,9617,9619,9620,9633,9634},r
-          assert not r['retired'],r
-          PY
       - name: Owner-triggered live delta collection only
         if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'update' || inputs.mode == 'images_only')
         env:
-          UPDATE_MODE: ${{ (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '825dc0427b69efa63eee0b06bcf3ef8aed4af265' && github.event.head_commit.message == 'Publish seven reviewed January catalog forms from saved evidence') && 'reviewed_seed' || inputs.mode }}
+          UPDATE_MODE: ${{ inputs.mode }}
           BWIKI_URLS: ${{ inputs.bwiki_urls }}
           GAMEWITH_URLS: ${{ inputs.gamewith_urls }}
         run: |
@@ -245,7 +228,7 @@ jobs:
           git commit -m 'Save manual catalog checkpoint and validated data'
           git push origin HEAD:main
       - name: Request and verify live Pages catalog
-        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.run_attempt == 1 && github.event.before == '825dc0427b69efa63eee0b06bcf3ef8aed4af265' && github.event.head_commit.message == 'Publish seven reviewed January catalog forms from saved evidence')) && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
+        if: github.event_name == 'workflow_dispatch' && steps.commit.outcome == 'success' && steps.verify.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

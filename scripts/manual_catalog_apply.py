@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 RANK={'進化前':0,'未進化':0,'獣神化前':0,'真獣神化前':0,'進化':1,'神化':1,
       '獣神化':2,'獣神化・改':3,'真獣神化':4}
 ELEMENTS={'火','水','木','光','闇'}
-ACQ={'ガチャ（恒常）','ガチャ（限定）','ガチャ（期間限定）','ドロップ（恒常）','ドロップ（期間限定）'}
+ACQ={'ガチャ（恒常）','ガチャ（限定）','ガチャ（期間限定）','ドロップ（恒常）','ドロップ（期間限定）','パック（期間限定）','イベント報酬（期間限定）'}
 KEYS={'アビリティ':'base','ゲージショット':'gauge','コネクトスキル':'connect','ショットスキル':'shot','アシストスキル':'assist'}
 
 
@@ -35,6 +35,11 @@ def acq(r):return tuple(r.get('pageMetadata',{}).get('入手方法',[]))
 def verified_element(r):
     f=r.get('fieldSources',{})
     if set(f.get('element',[]))=={'bwiki','gamewith'}:return True
+    if r.get('identityVerification')=='reviewed_january_form':
+        evidence=r.get('reviewedSourceFields',{}).get('identity')
+        return (f.get('element')==['gamewith'] and set(f.get('name',[]))=={'bwiki','gamewith'} and
+                ((evidence=='number_and_name' and set(f.get('dexNo',[]))=={'bwiki','gamewith'}) or
+                 (evidence=='explicit_pre_form' and RANK.get(r.get('formation'))==0)))
     return (r.get('identityVerification')=='unique_exact_form_and_matching_abilities'
             and f.get('element')==['gamewith']
             and all(set(f.get(k,[]))=={'bwiki','gamewith'} for k in
@@ -93,7 +98,8 @@ def groups(merged, extraction, bridge, reviewed_seed=False):
             if c.get('mappingDecision') not in ('single_target_review','choose_target_review') or not validated_group(ids,rows) or ids&used:continue
             result.append((ids,'reviewed_branch_evidence'));used|=ids
     for n,r in rows.items():
-        if n in used or not eligible(r) or r.get('identityVerification') or RANK[r['formation']] not in (1,2):continue
+        if n in used or not eligible(r) or RANK[r['formation']] not in (1,2):continue
+        if r.get('identityVerification') and not (reviewed_seed and r['identityVerification']=='reviewed_january_form'):continue
         e=r['sourceEvidence'];raw=extraction.get('extracted',{})
         if all(sum(x.get('source_url')==e[s] for x in raw.get(s,[]))==1 for s in ('bwiki','gamewith')):
             result.append(({n},'single_form_both_sources'));used.add(n)
@@ -161,7 +167,8 @@ def apply(root, merged, extraction, bridge, reading, *, reviewed_seed=False):
         base=earlier[0]['name'] if len(earlier)==1 else None
         # Existing exact-name/short-name match without explicit identity = review,
         # never silently create a duplicate family or retire the wrong character.
-        if not old and (highest>=3 or not base and len(ids)>1 or any(norm(r['name']) in names for r in vals) or (base and norm(base) in names)):
+        new_true_family=highest==4 and base and method=='reviewed_branch_evidence' and all(r.get('identityVerification')=='reviewed_january_form' for r in vals)
+        if not old and ((highest>=3 and not new_true_family) or not base and len(ids)>1 or any(norm(r['name']) in names for r in vals) or (base and norm(base) in names)):
             held.append({'dexNos':sorted(new),'reason':'existing family or no proven earlier form'});continue
         if old:
             from source_review_bridge import same_identity

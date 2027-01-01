@@ -1,28 +1,7 @@
 {
   "schema": 1,
-  "status": "validated_commit",
-  "runId": "53104691007",
+  "status": "running",
+  "runId": "53108434527",
   "mode": "reviewed_seed",
-  "startedAt": 1798787224.7654052,
-  "endedAt": 1798787286.7302136,
-  "results": {
-    "seed": {
-      "added": [],
-      "held": [],
-      "retired": []
-    },
-    "delta": {
-      "added": [
-        9615,
-        9617,
-        9619,
-        9633,
-        9634,
-        9613,
-        9620
-      ],
-      "held": [],
-      "retired": []
-    }
-  }
+  "startedAt": 1798789375.7819977
 }
